@@ -219,6 +219,22 @@ LEXICON V_ALENDUA/ELLENDIÄ_01 !!≈ * **@CODE@** ellendiä:ellendä alendua:ale
 : ACT-PRFPRC_nnUH ;!alendannuh/ellendännyh is correct
 INF_A ;
 
+LEXICON V_ELLENDIÄ-SG3 !!≈ * **@CODE@** čihmerdiä:čihmerdä
+!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
+ V_ELLENDIÄ ;
+
+LEXICON V_LIIKUTTUA-SG3 !!≈ * **@CODE@** himoittua:himoitta
+!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
+ V_LIIKUTTUA ;
+
+LEXICON V_LIIKUTTUA-3 !!≈ * **@CODE@** hierattua:hieratta
+!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
+ V_LIIKUTTUA ;
+
+LEXICON V_MENETTIÄ-SG3 !!≈ * **@CODE@** čipettiä:čipettä
+!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
+ V_MENETTIÄ ;
+
 LEXICON V_LIIKUTTUA !!≈ * **@CODE@** liikuttua:liikutta
 !! Harmony: Back
 :%{back%} V_LIIKUTTUA/MENETTIÄ_01 ;
@@ -355,6 +371,18 @@ LEXICON V_SUALISTUO/PEZEVYÖ_01 !!≈ * **@CODE@** valuo:valu
 :%^WGStem  V-VV_01_Harm-Neutr_USUALLY-STRONG-VOWEL-LOSS ;
 ACT-PRFPRC_nnuH ; ! pezevynnyh, not pezevynyh
 INF_A ;
+
+LEXICON V_SUALISTUO-SG3 !!≈ * **@CODE@** pakastuo:pakastu
+!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
+ V_SUALISTUO ;
+
+LEXICON V_PEZEVYÖ-SG3 !!≈ * **@CODE@** tyynistyö:tyynisty
+!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
+ V_PEZEVYÖ ;
+
+LEXICON V_PEZEVYÖ-3 !!≈ * **@CODE@** hämärdyö:hämärdy
+!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
+ V_PEZEVYÖ ;
 
 ! V1i
 !! ie
@@ -622,11 +650,9 @@ LEXICON V_ALLATA !!≈ * **@CODE@** allata:alga
 :%{back%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{back%}%^WGStem V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
-!LEXICON V_ALLATA-SG3 !!≈ * __@CODE@__ allata:alga
-!! gradation: yes
-!:%^A2U%>a V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
-!: V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-!:%^WGStem V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+LEXICON V_ALLATA-SG3 !!≈ * **@CODE@** tuučata:tuučča
+!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
+ V_ALLATA ;
 
 LEXICON V_AVATA !!≈ * **@CODE@** avata:ava
 ! gradation: no
@@ -1099,6 +1125,9 @@ INF-RC_Akseh ;
 
 LEXICON VR_POTKIE !!≈ * **@CODE@** potkiekseh:potki
 :%{back%} VR_POTKIE/EČČIE_01 ; 
+
+LEXICON VR_EČČIE !!≈ * **@CODE@** kiäriekseh:kiäri
+:%{front%} VR_POTKIE/EČČIE_01 ;
 
 
 LEXICON VR_PIDIÄ !!≈ * **@CODE@** pidiäkseh:pidä
