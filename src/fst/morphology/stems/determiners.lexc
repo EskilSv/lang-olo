@@ -2,5 +2,5 @@
 LEXICON determiners
 
 toine+A:to ORD_TOINE  "toinen" ;
-enzimäine+A:enzimä ORD_KARJALAINE  "" ;
-ezmäine+A:ezmä ORD_KARJALAINE  "" ;
+enzimäine+A:enzimä ORD_LIYGILÄINE  "" ;
+ezmäine+A:ezmä ORD_LIYGILÄINE  "" ;
