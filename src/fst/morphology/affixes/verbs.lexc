@@ -1198,10 +1198,10 @@ LEXICON VR_TULLA !!≈ * **@CODE@** tuliekseh:tul !this will need work 2013-10-2
 LEXICON VR_PESTÄ !!≈ * **@CODE@** tuliekseh:tul !this will need work 2013-10-23
 :%{front%}	VR_03 ;
 
-LEXICON VR_KUVITELLA !!≈ * **@CODE@** kuvitellakseh:kuvittel !this will need work 2016-08-17
+LEXICON VR_KUVITELLA !!≈ * **@CODE@** kuvitellakseh:kuvittel
 :%{back%}	VR_03_KUVITELLAKSEH ;
 
-LEXICON VR_EBAEILLAE !!≈ * **@CODE@** kuvitellakseh:kuvittel !this will need work 2016-08-17
+LEXICON VR_EBAEILLAE !!≈ * **@CODE@** kuvitellakseh:kuvittel
 :%{front%}	VR_03_KUVITELLAKSEH ;
 
 LEXICON VR_AVATA !!≈ * **@CODE@** avatakseh:ava (typätäkseh:typpä)
@@ -2206,8 +2206,21 @@ LEXICON VR_03-SHORTSTEM_
 +Inf+Rfl:%>t%{aä%}kseh K ;
 
 LEXICON VR_03_KUVITELLAKSEH 
-:e     VR_03-LONGSTEM_ ;
-     VR_03-SHORTSTEM_LNRS ;
+!! As the active V-VV_KUVITELLA/EZITELLAE: e in the present only (panettelemmos, panettelimmos, panettelizimmos),
+!! weak grade in the short stem (panetelkahes, panetellehes, panetellakseh; VepKar).
+:%^VOICEe VR_INDPRSSG1 ;
+:%^VOICEe VR_INDPRSSG2 ;
+:%^VOICEe VR_INDPRSSG3 ;
+:%^VOICEe VR_INDPRSPL1 ;
+:%^VOICEe VR_INDPRSPL2 ;
+:%^VOICEe VR_INDPRSCONNEG_WEAK ;
+:%^VOICE VR_INDPRTSG1 ;
+:%^VOICE VR_INDPRTSG2 ;
+:%^VOICE VR_INDPRTSG3 ;
+:%^VOICE VR_INDPRTPL1 ;
+:%^VOICE VR_INDPRTPL2 ;
+:%^VOICE VR_CONDPRS_IZ ;
+:%^WGStem VR_03-SHORTSTEM_LNRS ;
 
 !!
 LEXICON VR_03-SHORTSTEM_LNRS
