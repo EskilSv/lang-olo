@@ -2392,7 +2392,7 @@ panetellakseh+V:panettel VR_KUVITELLA  "kiirehtiä" ;
 panettua+V:panetta V_LIIKUTTUA  "panettaa" ;
 paniruija+V:panirui V_SUVAIJA  "jauhottaa" ;
 panna+V:pan V_TULLA  "panna" ;
-pannakseh+V:pan VR_KUVITELLA  "asett(aut)ua jhk tilaan" ;
+pannakseh+V:pan VR_TULLA  "asett(aut)ua jhk tilaan" ;
 paralizuija+V:paralizui V_SUVAIJA-SG3  "saada halvaus" ;
 parandella+V:parandel V_KUVITELLA  "parannella" ;
 parandua+V:paranda V_ALENDUA  "parantaa" ;

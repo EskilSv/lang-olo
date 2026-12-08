@@ -1192,10 +1192,10 @@ LEXICON VR_NÄHTÄ !!≈ * **@CODE@** nähtä:nä
 :%{front%}	VR-SHORTSTEM_ ;
 
 
-LEXICON VR_TULLA !!≈ * **@CODE@** tuliekseh:tul !this will need work 2013-10-23
+LEXICON VR_TULLA !!≈ * **@CODE@** pannakseh:pan
 :%{back%}	VR_03 ;
 
-LEXICON VR_PESTÄ !!≈ * **@CODE@** tuliekseh:tul !this will need work 2013-10-23
+LEXICON VR_PESTÄ !!≈ * **@CODE@** pestäkseh:pes
 :%{front%}	VR_03 ;
 
 LEXICON VR_KUVITELLA !!≈ * **@CODE@** kuvitellakseh:kuvittel
@@ -2169,7 +2169,10 @@ LEXICON VR_01-FRONT-SHORTSTEM-USUALLY-WEAK_
 !4!4
 
 LEXICON VR_03
+!! As the active V-VV_03_Harm-Neutr (panna, pestä): e in the present only (panemmos, pezemmös), none in the imperfect
+!! and conditional (panimmos, panih, panizimmos; pezimmös, pezizimmös), as in VepKar and text (panih, panihes).
 :%^VOICEe	VR_03-LONGSTEM_ ;
+:%^VOICE	VR_03-LONGSTEM-I_ ;
 :	VR_03-SHORTSTEM_ ;
 LEXICON VR_03-LONGSTEM_
  VR_INDPRSSG1 ;
@@ -2177,33 +2180,34 @@ LEXICON VR_03-LONGSTEM_
  VR_INDPRSSG3 ;
  VR_INDPRSPL1 ;
  VR_INDPRSPL2 ;
+ VR_INDPRSCONNEG_WEAK ;
 
+LEXICON VR_03-LONGSTEM-I_
  VR_INDPRTSG1 ;
  VR_INDPRTSG2 ;
  VR_INDPRTSG3 ;
  VR_INDPRTPL1 ;
  VR_INDPRTPL2 ;
-
  VR_CONDPRS_IZ ;
- VR_INDPRSCONNEG_WEAK ;
 
 LEXICON VR_03-SHORTSTEM_
- VR_INDPRSPL3_dAhes ;
+!! Pl3 as the active (pannah, pandih; pestäh, pestih): pannahes, pandihes, pestähes, pestihes (VepKar; pannahes in text).
+ VR_INDPRSPL3_DAhes ;
 
- VR_INDPRTPL3_tihes ;
+ VR_INDPRTPL3_dihes ;
  VR_INDPRTCONNEG_nUhes ;
  VR_INDPRTCONNEGPL3_DUhes ;
 
  VR_CONDPRSPL3_DAzihes ;
  VR_CONDPRT_nUs ;
- VR_CONDPRTPL3_DAhUzihes ;
+ VR_CONDPRTPL3_DAnUzihes ; ! pandanuzihes, pestänyzihes (VepKar)
  VR_POT_N ;
  VR_POTPL3_DAnehes ;
  VR_IMPRT_KA ;
  VR_IMPRTPL3_DAhes ;
 
  RCPRFPRC_nUHes ;
-+Inf+Rfl:%>t%{aä%}kseh K ;
++Inf+Rfl:%>%{dtlnr%}%{aä%}kseh K ; ! pannakseh, pestäkseh (as the active +Inf)
 
 LEXICON VR_03_KUVITELLAKSEH 
 !! As the active V-VV_KUVITELLA/EZITELLAE: e in the present only (panettelemmos, panettelimmos, panettelizimmos),
@@ -2398,6 +2402,9 @@ LEXICON VR_INDPRSPL2_FRONT
 !+Rfl+Ind+Prs+Pl3:%>jähes K ;
 !+Rfl+Ind+Prs+ConNeg+Pl3:%>jähes K ;
 
+LEXICON VR_INDPRSPL3_DAhes
++Rfl+Ind+Prs+Pl3:%>%{dtlnr%}%{aä%}%^WGStemhes K ;
++Rfl+Ind+Prs+ConNeg+Pl3:%>%{dtlnr%}%{aä%}%^WGStemhes K ;
 LEXICON VR_INDPRSPL3_dAhes
 +Rfl+Ind+Prs+Pl3:%>d%{aä%}%^WGStemhes K ;
 +Rfl+Ind+Prs+ConNeg+Pl3:%>d%{aä%}%^WGStemhes K ;
@@ -2538,8 +2545,8 @@ LEXICON VR_INDPRTPL2_BACK
 +Rfl+Ind+Prt+Pl2:%>i%^WGStem%>ttokseh K ;
 LEXICON VR_INDPRTPL2_FRONT
 +Rfl+Ind+Prt+Pl2:%>i%^WGStem%>ttökseh K ;
-!LEXICON VR_INDPRTPL3_dihes
-!+Rfl+Ind+Prt+Pl3:%>dihes K ;
+LEXICON VR_INDPRTPL3_dihes
++Rfl+Ind+Prt+Pl3:%>dihes K ;
 LEXICON VR_INDPRTPL3_tihes
 +Rfl+Ind+Prt+Pl3:%^WGStem%>tihes K ;
 !LEXICON VR_INDPRTPL3_Etihes
@@ -2861,6 +2868,10 @@ LEXICON VR_CONDPRT_nys
 +Rfl+Cond+Prt+ConNeg+Sg:%>%{lnrs%}y%^WGStem%>zihes K ;
 +Rfl+Cond+Prt+ConNeg+Pl1:%>%{lnrs%}y%^WGStem%>zihes K ;
 +Rfl+Cond+Prt+ConNeg+Pl2:%>%{lnrs%}y%^WGStem%>zihes K ;
+
+LEXICON VR_CONDPRTPL3_DAnUzihes
++Rfl+Cond+Prt+Pl3:%>d%{aä%}n%{uy%}zihes K ;
++Rfl+Cond+Prt+ConNeg+Pl3:%>d%{aä%}n%{uy%}zihes K ;
 
 LEXICON VR_CONDPRTPL3_DAhUzihes
 +Rfl+Cond+Prt+Pl3:%>d%{aä%}h%{uy%}zihes K ;
