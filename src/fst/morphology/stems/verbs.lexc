@@ -1448,7 +1448,7 @@ kuuloitellakseh+V:kuuloittel VR_KUVITELLA  "kuulostella" ;
 kuuloittua+V:kuuloitta V_LIIKUTTUA  "kuuluttaa" ;
 kuuluo+V:kuulu V_VALUO  "kuulua" ;
 kuunella+V:kuunel V_KUVITELLA  "kuunnella" ;
-kuunnella+V:kuunnel V_KUVITELLA  "kuunnella" ;
+kuunnella+V:kuundel V_KUVITELLA  "kuunnella" ;
 kuurnistuo+V:kuurnistu V_SUALISTUO  "kuuroutua" ;
 kuurnistuttua+V:kuurnistutta V_LIIKUTTUA  "kuurouttaa" ;
 kuuvittua+V:kuuvitta V_LIIKUTTUA  "kaventaa" ;
