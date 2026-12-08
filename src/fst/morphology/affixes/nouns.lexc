@@ -716,10 +716,10 @@ LEXICON N_PEZII !!≈ @CODE@ pezii:pezi
         N_PEZII-PL ;
 
 LEXICON N_PEZII-SG
-:%>%{ijPRC%} NMN_PEZII-SG        ;
+:%{front%}%>%{ijPRC%} NMN_PEZII-SG        ;
 
 LEXICON N_PEZII-PL
-:%>%{ijPRC%} NMN_PEZII-PL        ;
+:%{front%}%>%{ijPRC%} NMN_PEZII-PL        ;
 
 
 LEXICON N_KESTÄY !!≈ @CODE@ kestäy:kestä
@@ -919,17 +919,27 @@ LEXICON N_KANDAI-SG
 LEXICON N_KANDAI-PL
 :%{back%} NMN_KANDAI-PL ;
 
-LEXICON  N_AVUAJU !!≈ @CODE@ 
+LEXICON  N_AVUAJU !!≈ @CODE@ kuvuaju:kuvua
 !! Gradation NA
 !! Harmony: Back
-!!!:%^A2U ATTESTED-NOUN-STEM ; Work needed
-:%{back%}%>%{ijPRC%}a NMN_AVUAJU/KERIÄJY ;
+!! Agent noun in -ju: inflects as N_KANDAI (kuvuaju/kuvuai, kuvuajan, kuvuajua, kuvuajat, kuvuajien, kuvuajii;
+!! Pyöli, Livvinkarjalan kielioppi p. 129). Stem without -ja.
+ N_KANDAI-SG ;
+ N_KANDAI-PL ;
 
 LEXICON  N_KERIÄJY !!≈ @CODE@ piästäjy:piästä
 !! Gradation NA
 !! Harmony: Front
-!!:%^A2U ATTESTED-NOUN-STEM ; Work needed
-:%{front%}%>%{ijPRC%}ä NMN_AVUAJU/KERIÄJY ;
+!! Agent noun in -jy / -äi: front twin of N_KANDAI (keriäjy/keriäi, keriäjän, keriäjiä, keriäjät, keriäjien, keriäjii;
+!! Pyöli pp. 23, 129-130: süöjü, kiändäi). Stem without -jä.
+ N_KERIÄJY-SG ;
+ N_KERIÄJY-PL ;
+
+LEXICON N_KERIÄJY-SG
+:%{front%} NMN_KANDAI-SG ;
+
+LEXICON N_KERIÄJY-PL
+:%{front%} NMN_KANDAI-PL ;
 
 
 LEXICON N_PAGIZII !!≈ @CODE@ pagizii:pagizi
@@ -2025,19 +2035,21 @@ LEXICON NMN_PAGIZII-SG !!≈ @CODE@
  SGNOMSUF ;
 :%{aä%} SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :%{ui%} SGPARSUF_A2 ;
++Sg:%{aä%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_PAGIZII-PL !!≈ @CODE@ 
+!! Plural stem -joi- (Pyöli, Livvinkarjalan kielioppi pp. 129-130: tutkijoin, tutkijoi, tutkijois); the -ji- forms
+!! (pagizijien, pagizijii, pagizijis) are attested (VepKar, Yle) but not normative, so analysed only.
 :%>%{aä%} PLNOMSUF-USUALLY-WEAK ;
-:%>%{oö%}i PL-GEN/COM/APRSUF_N ;
-:%>%{oö%}i PLPARSUF_i ;
-:%>%{oö%}i PLINSSUF ;
-!:A2 OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ; !CHECKME 2016-08-18 ! Trond removed until A2 fixed.
-:%>%{oö%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+:%>%{oö%}%>i PL-GEN/COM/APRSUF_N ;
+:%>%{oö%}%>i PLPARSUF_Zero ; ! pagizijoi
+:%>%{oö%}%>i PLINSSUF ;
++Pl:%>%{oö%}%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
-:%>ii PL-GEN/COM/APRSUF_N ;
-:%>ii PLPARSUF_i ;
-:%>ii PLINSSUF ;
-:%>ii OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
++Use/NG:%>i PL-GEN/COM/APRSUF_EN ; ! pagizijien
++Use/NG:%>i PLPARSUF_i ; ! pagizijii
++Use/NG:%>i PLINSSUF ;
++Use/NG+Pl:%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ; ! pagizijis
 
 LEXICON NMN_HUOLETOI/JIÄTÖI !!≈ @CODE@ huoletoi: huolet
  NMN_HUOLETOI/JIÄTÖI-SG ;
@@ -2115,29 +2127,6 @@ LEXICON NMN_KOIRU/PÄIVY-PL
 :%^RmVow%>i PLPARSUF_i ;
 :%^RmVow%>i PLINSSUF ;
 +Pl:%^RmVow%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_AVUAJU/KERIÄJY !!≈ @CODE@ päivy:päivä
-!! Gradation NA
- NMN_AVUAJU/KERIÄJY-SG ;
- NMN_AVUAJU/KERIÄJY-PL ;
-
-LEXICON NMN_AVUAJU/KERIÄJY-SG
-:%^A2UÄ2Y SGNOMSUF ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_A2 ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_AVUAJU/KERIÄJY-PL
- PLNOMSUF-USUALLY-WEAK ;
-:%^RmVow%>i PL-GEN/COM/APRSUF_EN ; 
-:%^RmVow%>i PLPARSUF_i ;
-:%^RmVow%>i PLINSSUF ;
-+Pl:%^RmVow%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-:%^RmVow%>%{oö%}i PL-GEN/COM/APRSUF_EN ; 
-:%^RmVow%>%{oö%}i PLPARSUF_i ;
-:%^RmVow%>%{oö%}i PLINSSUF ;
-+Pl:%^RmVow%>%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 !LEXICON NMN_MEČČY !!≈ @CODE@ meččy:meččä
 !! gradation Yes
@@ -2375,6 +2364,11 @@ LEXICON NMN_KANDAI-PL
 :%>%{ijPRC%}%>i PLPARSUF_i ; ! kandajii
 :%>%{ijPRC%}%>i PLINSSUF ;
 +Pl:%>%{ijPRC%}%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+!! -joi- / -jöi- plural (kandajoin, keriäjöi): attested (VepKar) but not in Pyöli and not used on Yle, so analysed only.
++Use/NG:%>%{ijPRC%}%>%{oö%}%>i PL-GEN/COM/APRSUF_N ; ! kandajoin
++Use/NG:%>%{ijPRC%}%>%{oö%}%>i PLPARSUF_Zero ; ! kandajoi
++Use/NG:%>%{ijPRC%}%>%{oö%}%>i PLINSSUF ;
++Use/NG+Pl:%>%{ijPRC%}%>%{oö%}%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ; ! kandajois
 
 LEXICON NMN_PEZII !!≈ @CODE@ pestä:pezi%>j
  NMN_PEZII-SG ;
@@ -2387,11 +2381,17 @@ LEXICON NMN_PEZII-SG
 +Sg:%>%{aä%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_PEZII-PL
+!! As NMN_PAGIZII-PL: plural stem -jöi- (Pyöli pp. 129-130, -ii nouns such as eččii); -ji- forms (eččijien, eččijii) analysed only.
 :%>%{aä%} PLNOMSUF-USUALLY-WEAK ;
-:%>%{oö%}%>i PL-GEN/COM/APRSUF_N ; 
+:%>%{oö%}%>i PL-GEN/COM/APRSUF_N ;
 :%>%{oö%}%>i PLPARSUF_Zero ; ! pezijöi
 :%>%{oö%}%>i PLINSSUF ;
 +Pl:%>%{oö%}%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+
++Use/NG:%>i PL-GEN/COM/APRSUF_EN ; ! pezijien
++Use/NG:%>i PLPARSUF_i ; ! pezijii
++Use/NG:%>i PLINSSUF ;
++Use/NG+Pl:%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ; ! pezijis
 
 !:%>i PL-GEN/COM/APRSUF_N ; 
 !:%>ii PLPARSUF_Zero ;
