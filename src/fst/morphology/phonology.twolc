@@ -561,7 +561,11 @@ o:u <=> Cns (ʼ) _ (%{back%}:) %> [ %{oö%}: | %{aäoeö%}: |%{aäoeöuiy%}: | o
          ä [ g: | d: ] (%{front%}:) _ (%{front%}:) %^WGStem: %> Cns: ;
 !!€ väge%{front%}%^WGStem>n
 !!€ vä0i00%>n
+         a g: %{back%}: _ %^WGStem: %> Cns: ; ! lagi: lain (noun stem lag{back}e; verbs such as paita: page are not affected)
+!!€ lag%{back%}e%^WGStem>n
+!!€ la00i0%>n
         (HarmDummy:) _ (HarmDummy:) %> %{ijPRC%}: ;
+         #: Cns* _ [ d: | g: ] HarmDummy: e (HarmDummy:) %^WGStem: %> ; ! ee > ie: vezi vien, regi rien (noun stems: ved{front}e)
 !!€# luge>%{ijPRC%}
 !!€0 lugi%>j
 
@@ -733,7 +737,7 @@ g:v <=> [ o | u ] _ (HarmDummy:) [e|u] (HarmDummy:) %^WGStem:0 ;
 
 "g:l"
 !! **@RULENAME@**  
-g:l <=> l _ [[ a: ] (HarmDummy:) ((%^A2O:|%^RmVow:) %> i )| i | e | u ] (HarmDummy:) %^WGStem:0 ;
+g:l <=> l _ (HarmDummy:) [[ a: ] (HarmDummy:) ((%^A2O:|%^RmVow:) %> i )| i | e | u ] (HarmDummy:) %^WGStem:0 ;
 !!€ sulga%^WGStem%>n
 !!€ sulla0%>n
 !!€ jalga%^A2O%>i%^WGStem%>s
@@ -741,11 +745,13 @@ g:l <=> l _ [[ a: ] (HarmDummy:) ((%^A2O:|%^RmVow:) %> i )| i | e | u ] (HarmDum
 !! sulgu+N+Pl+Ins **feather/sulka**
 !!€ sulga%^RmVow%>i%^WGStem%>n
 !!€ sull0%>i0%>n
+!!€ jälg%{front%}e%^WGStem%>l
+!!€ jäll0e0%>l
 
 "g:r"
 !! **@RULENAME@**  
 !! ```
-g:r <=> r _ [[ a: ] (HarmDummy:) ( %> i )| i | e |ä|ö:] (HarmDummy:) %^WGStem:0 ;
+g:r <=> r _ (HarmDummy:) [[ a: ] (HarmDummy:) ( %> i )| i | e |ä|ö:] (HarmDummy:) %^WGStem:0 ;
 !!€# särge%^WGStem%>n
 !!€0 särre0%>n
 !!€# kergi%^WGStem%>t%{aäPar%}
@@ -840,7 +846,7 @@ k:g <=> [ n | l |r ] (HarmDummy:) %> _ (%{ui%}:) %{aä%}: ;
 "rd:rr weakening"
 !! **@RULENAME@**  
 d:r <=>
-     Vow: r _ Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ;
+     Vow: r _ (HarmDummy:) Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ; ! virzi: virren
    Vow r (HarmDummy:) %> _ [ GRC | e %^WGStem: ] ; 
 !!purra+Ind+Prs+ScPl3: purrah
 
@@ -854,7 +860,7 @@ d:l <=>
 "nd:nn weakening"
 !! **@RULENAME@** 
 d:n <=>
-     Vow: n _ Vow: (HarmDummy:) %^WGStem: [(%^A2O:) %> i| (%^E1:) %> | # ] ;
+     Vow: n _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: [(%^A2O:) %> i| (%^E1:) %> | # ] ; ! kynzi: kynnen
      #: Cns* Vow (Vow) n _ e l (HarmDummy:) %^WGStem: ; ! kuundel- : kuunnella, kandel- : kannella (root -nd-, not derived -ndel-: juoksendella)
 !     Vow: n _ Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ;
   Vow (HarmDummy:) ( %^WGStem:0 %> ) n %> _ [ GRC | e %^WGStem: ] ;
@@ -994,7 +1000,8 @@ p:0 <=> Vow _ s  (HarmDummy:) %^KS2S:0  ;
 !! ## Consonant loss
 "d:0"
 !! **@RULENAME@**   pidiä:piän
- d:0 <=>  # Cns* [ i | a: | o | ä ] _ [ ä: | a: | e: | i ] (HarmDummy:) %^WGStem:0  ;
+ d:0 <=>  # Cns* [ i | a: | o | ä ] _ (HarmDummy:) [ ä: | a: | e: | i ] (HarmDummy:) %^WGStem:0  ; ! käzi: käis
+         # Cns* e: _ HarmDummy: e (HarmDummy:) %^WGStem:0  ; ! vezi: vien; the harmony marker between d and e keeps verbs (vediä, edetä) out
 !!€# pidä%^WGStem%>n
 !!€0 pi0ä0%>n
 
