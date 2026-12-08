@@ -1067,7 +1067,7 @@ LEXICON VR_VALUO/PYZYÖ !!≈ * **@CODE@** valuokseh:valu
 :     VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK_ ;  
 :     VR_01-Harm-Neutr-LONGSTEM-USUALLY-STRONG-VOWEL-LOSS ;  
 :     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-STRONG_ ;
-:     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-WEAK_ ;
+:%^WGStem     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-WEAK_ ; ! weak grade passed in, as in VR_OTTUA (kačotahes, kačottazihes)
 INF-RC_Akseh ;
 
 LEXICON VR_PYZYÖ !!≈ * **@CODE@** valuokseh:valu
@@ -1081,7 +1081,7 @@ LEXICON VR_PUNUO/XX_01 !!≈ * **@CODE@** punuokseh:puno
 :     VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK_ ;  
 :     VR_01-Harm-Neutr-LONGSTEM-USUALLY-STRONG-VOWEL-LOSS ;  
 :     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-STRONG_ ;
-:     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-WEAK_ ;
+:%^WGStem     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-WEAK_ ; ! weak grade passed in, as in VR_OTTUA (kačotahes, kačottazihes)
 INF-RC_Akseh ;
 
 LEXICON VR_IMIE !!≈ * **@CODE@** imiekseh:ime
@@ -1147,12 +1147,16 @@ INF-RC_Akseh ;
 
 LEXICON VR_LIIKUTTUA !!≈ * **@CODE@** kirjuttuakseh:kirjutta
 :%{back%} VR_LIIKUTTUA/XX_01 ;
+LEXICON VR_MENETTIÄ !!≈ * **@CODE@** menettiäkseh:menettä
+:%{front%} VR_LIIKUTTUA/XX_01 ;
 LEXICON VR_LIIKUTTUA/XX_01 !!≈ * **@CODE@** kirjuttuakseh:kirjutta
+!! As VR_OTTUA, but like the active V_LIIKUTTUA/MENETTIÄ_01 the n-forms take weak grade and -nn- (kirjutannemmos,
+!! kirjutannuzihes, kirjutannuhes; VepKar).
 :     VR_01-Harm-Neutr-LONGSTEM-USUALLY-STRONG_ ;
 :%^WGStem     VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK ;  
 :%^WGStem%^RmVow     VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK-VOWEL-LOSS ;  
 :%^RmVow     VR_01-Harm-Neutr-LONGSTEM-USUALLY-STRONG-VOWEL-LOSS ;  
-:     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-STRONG_ ;
+:%^WGStem     VR_01-Harm-Neutr-SHORTSTEM-nnU_ ;
 :%^WGStem     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-WEAK_ ;
 INF-RC_Akseh ;
 
@@ -2010,7 +2014,7 @@ LEXICON VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK_
 LEXICON VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK
  VR_INDPRSSG1 ;	! ammummos
  VR_INDPRSSG2 ;	! ammuttos
- VR_INDPRSSG3 ;	! ammuh
+ VR_INDPRSSG3 ;	! ozutahes (weak grade, as in text; the strong one is +Use/NG)
  VR_INDPRSPL1 ;	! ammummokseh
  VR_INDPRSPL2 ;	! ammuttokseh
 
@@ -2019,10 +2023,13 @@ LEXICON VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK-VOWEL-LOSS
  VR_INDPRTSG2 ;
  VR_INDPRTPL1 ;
  VR_INDPRTPL2 ;
- VR_INDPRSCONNEG ;
 
 LEXICON VR_01-Harm-Neutr-LONGSTEM-USUALLY-STRONG_
- VR_CONDPRS_IZ ;
+!! As the active (V-VV_01_Harm-Neutr_USUALLY-STRONG): Prs Sg3 and the conditional on the strong stem, and the
+!! connegative / imperative Sg2 is strong stem + i (ottah, ottazihes, ottai; Pyöli pp. 113-121, VepKar).
+ VR_INDPRSSG3_STRONG ;	! ottahes, +Use/NG
+ VR_CONDPRS_Z ;	! ottazimmos
+ VR_INDPRSCONNEG ;	! ottai
 
 LEXICON VR_01-Harm-Neutr-SHORTSTEM-USUALLY-STRONG_
  VR_INDPRTCONNEG_nUhes ;
@@ -2032,6 +2039,13 @@ LEXICON VR_01-Harm-Neutr-SHORTSTEM-USUALLY-STRONG_
 +Err/Orth: VR_IMPRT_kkA ;! move to VR_01-Harm-Neutr-SHORTSTEM-USUALLY-WEAK_ 2024-08-21
  RCPRFPRC_nUHes ;
  INF-RC_tAkseh ;
+
+LEXICON VR_01-Harm-Neutr-SHORTSTEM-nnU_
+!! as ACT-PRFPRC_nnUH
+:n VR_INDPRTCONNEG_nUhes ;
+:n VR_CONDPRT_nUs ;
+:n VR_POT_N ;
+:n RCPRFPRC_nUHes ;
 
 LEXICON VR_01-Harm-Neutr-LONGSTEM-USUALLY-STRONG-VOWEL-LOSS
  VR_INDPRTSG3 ;
@@ -2339,6 +2353,12 @@ LEXICON VR_INDPRSSG2_BACK
 +Rfl+Ind+Prs+Sg2:%^WGStem%>ttos K ;
 LEXICON VR_INDPRSSG2_FRONT
 +Rfl+Ind+Prs+Sg2:%^WGStem%>ttoös K ;
+LEXICON VR_INDPRSSG3_STRONG
+!! Strong-grade Prs Sg3 (ozuttahes): in VepKar's tables, but text has the weak one (ozutahes 126, ozuttahes 27 in our
+!! corpora), which VR_INDPRSSG3 generates; so this one is analysed only.
++Rfl+Use/NG+Ind+Prs+Sg3:%>h K ;
++Rfl+Use/NG+Ind+Prs+Sg3:%>hes K ;
+
 LEXICON VR_INDPRSSG3
 +Rfl+Ind+Prs+Sg3:%^WGStem%>h K ;
 +Rfl+Ind+Prs+Sg3:%^WGStem%>hes K ;
@@ -2651,6 +2671,17 @@ LEXICON CONDPRSPL3_Ettas
 !+Cond+Prs+Pl3:%^E1%>ttäs K ;
 !+Cond+Prs+ConNeg+Pl3:%^E1%>ttäs K ;
 
+LEXICON VR_CONDPRS_Z
+!! as CONDPRS_S
++Rfl+Cond+Prs+Sg1:%>zimm%{oö%}s K ;
++Rfl+Cond+Prs+Sg2:%>zitt%{oö%}s K ;
++Rfl+Cond+Prs+Sg3:%>zihes K ;
++Rfl+Cond+Prs+Pl1:%>zimm%{oö%}kseh K ;
++Rfl+Cond+Prs+Pl2:%>zitt%{oö%}kseh K ;
++Rfl+Cond+Prs+ConNeg+Sg:%>zihes K ;
++Rfl+Cond+Prs+ConNeg+Pl1:%>zihes K ;
++Rfl+Cond+Prs+ConNeg+Pl2:%>zihes K ;
+
 LEXICON VR_CONDPRS_IZ
 +Rfl+Cond+Prs+Sg1:%>i%>zimm%{oö%}s K ;
 +Rfl+Cond+Prs+Sg2:%>izitt%{oö%}s K ;
@@ -2690,8 +2721,8 @@ LEXICON VR_CONDPRSPL3_DAzihes
 !+Rfl+Cond+Prs+ConNeg+Pl3:%>däzihes K ;
 
 LEXICON VR_CONDPRSPL3_EttAzihes
-+Rfl+Cond+Prs+Pl3:%^WGStem%^E1%>tt%{aä%}zihes K ;
-+Rfl+Cond+Prs+ConNeg+Pl3:%^WGStem%^E1%>tt%{aä%}zihes K ;
++Rfl+Cond+Prs+Pl3:%^E1%>tt%{aä%}zihes K ; ! otettazihes
++Rfl+Cond+Prs+ConNeg+Pl3:%^E1%>tt%{aä%}zihes K ;
 LEXICON VR_CONDPRSPL3_Ettazihes
 +Rfl+Cond+Prs+Pl3:%^E1%>ttazihes K ;
 +Rfl+Cond+Prs+ConNeg+Pl3:%^E1%>ttazihes K ;
@@ -2823,8 +2854,8 @@ LEXICON VR_CONDPRTPL3_DAhUzihes
 +Rfl+Cond+Prt+ConNeg+Pl3:%>d%{aä%}h%{uy%}zihes K ;
 
 LEXICON VR_CONDPRTPL3_EtAhUzihes
-+Rfl+Cond+Prt+Pl3:%^E1%>t%{aä%}h%{uy%}zihes K ;
-+Rfl+Cond+Prt+ConNeg+Pl3:%^E1%>t%{aä%}h%{uy%}zihes K ;
++Rfl+Cond+Prt+Pl3:%^E1%>t%{aä%}n%{lnrs%}%{uy%}zihes K ; ! otetannuzihes
++Rfl+Cond+Prt+ConNeg+Pl3:%^E1%>t%{aä%}n%{lnrs%}%{uy%}zihes K ;
 LEXICON VR_CONDPRTPL3_Etahuzihes
 +Rfl+Cond+Prt+Pl3:%^E1%>tahuzihes K ;
 +Rfl+Cond+Prt+ConNeg+Pl3:%^E1%>tahuzihes K ;
@@ -2919,14 +2950,14 @@ LEXICON POTPL3_Etänneh
 +Pot+ConNeg+Pl3:%^WGStem%^E1%>tänne K ;
 
 LEXICON VR_POT_N
-+Rfl+Pot+Sg1:%>n%^WGStememm%{oö%}s K ;
-+Rfl+Pot+Sg2:%>n%^WGStemett%{oö%}s K ;
-+Rfl+Pot+Sg3:%>n%^WGStemehes K ;
-+Rfl+Pot+Pl1:%>n%^WGStememm%{oö%}kseh K ;
-+Rfl+Pot+Pl2:%>n%^WGStemett%{oö%}kseh K ;
-+Rfl+Pot+ConNeg+Sg:%>n%^WGStemehes K ;
-+Rfl+Pot+ConNeg+Pl1:%>n%^WGStemehes K ;
-+Rfl+Pot+ConNeg+Pl2:%>n%^WGStemehes K ;
++Rfl+Pot+Sg1:%>%{lnrs%}emm%{oö%}s K ;
++Rfl+Pot+Sg2:%>%{lnrs%}ett%{oö%}s K ;
++Rfl+Pot+Sg3:%>%{lnrs%}ehes K ;
++Rfl+Pot+Pl1:%>%{lnrs%}emm%{oö%}kseh K ;
++Rfl+Pot+Pl2:%>%{lnrs%}ett%{oö%}kseh K ;
++Rfl+Pot+ConNeg+Sg:%>%{lnrs%}ehes K ;
++Rfl+Pot+ConNeg+Pl1:%>%{lnrs%}ehes K ;
++Rfl+Pot+ConNeg+Pl2:%>%{lnrs%}ehes K ;
 LEXICON VR_POT_N_BACK
 +Rfl+Pot+Sg1:%>n%^WGStememmos K ;
 +Rfl+Pot+Sg2:%>n%^WGStemettos K ;
@@ -2960,8 +2991,8 @@ LEXICON VR_POTPL3_DAnehes
 !+Rfl+Pot+ConNeg+Pl3:%>dä%>nehes K ;
 
 LEXICON VR_POTPL3_EtAnehes
-+Rfl+Pot+Pl3:%^WGStem%^E1%>t%{aä%}nehes K ;
-+Rfl+Pot+ConNeg+Pl3:%^WGStem%^E1%>t%{aä%}nehes K ;
++Rfl+Pot+Pl3:%^E1%>t%{aä%}nnehes K ; ! otetannehes
++Rfl+Pot+ConNeg+Pl3:%^E1%>t%{aä%}nnehes K ;
 LEXICON VR_POTPL3_Etanehes
 +Rfl+Pot+Pl3:%^E1%>tanehes K ;
 +Rfl+Pot+ConNeg+Pl3:%^E1%>tanehes K ;
