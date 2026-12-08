@@ -3129,8 +3129,10 @@ LEXICON IMPRT_WEAK-kkä
 +Imprt+ConNeg+Pl2:%^WGStem%>kkiättö K ;
 
 LEXICON IMPRTPL3_DAhes
-+Imprt+Pl3:%>%{dtlnr%}%{aä%}hes K ;
-+Imprt+ConNeg+Pl3:%>%{dtlnr%}%{aä%}hes K ;
+!! Plain d, not assimilated as in the present (pannah, tullah): pandahes, tuldahes, oldahes, mendähes (text: oldahes 17,
+!! mendähes 6, tuldahes 2, none with -ll-/-nn-; VR_IMPRTPL3_DAhes likewise).
++Imprt+Pl3:%>d%{aä%}hes K ;
++Imprt+ConNeg+Pl3:%>d%{aä%}hes K ;
 LEXICON IMPRTPL3_Dahes
 +Imprt+Pl3:%>dahes K ;
 +Imprt+ConNeg+Pl3:%>dahes K ;
