@@ -854,7 +854,7 @@ d:z <=> [Vow | r | n ] _ (HarmDummy:) %^D2Z:0 %> i ;
 ! vuozi:vuod+d%{uy%}, armas:armas+d%{uy%}
 "d:t in partitive"
 !! **@RULENAME@**  
-d:t <=> [ d: | h | :t | (HarmDummy:) [ s | z:s ] ] (HarmDummy:) ( %^KS2S:0 ) %> _ ;
+d:t <=> [ d: | h | :t | (HarmDummy:) [ s | z:s ] ] (HarmDummy:) ( %^KS2S:0 ) (%^WGStem:) %> _ ; ! ^WGStem: V-VV_03 weak slots, paistih
          [Vow | r | n ] _ (HarmDummy:) %> [ d: %{uy%}: | t y | t u ] ;
 !!€# pagis%>d%{aä%}%^WGStemh
 !!€0 pa0is%>ta0h
@@ -983,7 +983,7 @@ g:0 <=>
         [ Vow - [ o | u ] ] _ (HarmDummy:) e: (HarmDummy:) %^WGStem:0 %> ;
 !!€ väge%{front%}%^WGStem>n
 !!€ vä0i00%>n
-        [ Vow: - [ o | u ] ] _ i Cns:+ (HarmDummy:) %^Pen: %^WGStem: ;
+        [ Vow: - [ o | u ] ] _ i Cns:+ (HarmDummy:) (%^Pen:) %^WGStem: ; ! V-VV_03 weak slots: paista, paistah (2026-12-09: without ^Pen)
 !!€ pagis%{back%}%^Pen%^WGStem%>%{dtlnr%}%{aä%}h
 !!€ pa0is000%>tah
 

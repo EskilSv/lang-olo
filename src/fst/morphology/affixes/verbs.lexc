@@ -744,47 +744,6 @@ LEXICON V_NÄHTÄ_01 !!≈ * **@CODE@** nähtä:nä
 LEXICON V_EZITELLAE !!≈ * **@CODE@** ezitellä:ezittel
 :%{H%} V-VV_KUVITELLA/EZITELLAE ;
 
-LEXICON V_PAISTA !!≈ * **@CODE@** paista:pagis
-:%{H%} V_PAISTA_01 ;
-LEXICON V_PAISTA_01 !!≈ * **@CODE@** paista:pagis
-
-!: V-VV_03_Harm-Neutr_VOWEL-STEM ;
-!: V-VV_03_Harm-Neutr_CONSONANT-STEM ;
-
-+Act:%^VOICE%>e INDPRSSG1 ;
-+Act:%^VOICE%>e INDPRSSG2 ;
-+Act:%^VOICE%>o INDPRSSG3_BACK ; ! pagizou
-+Act:%^VOICE%>e INDPRSPL1_BACK ;
-+Act:%^VOICE%>e INDPRSPL2_BACK ;
-+Act:%^Pen%^WGStem%> INDPRSPL3_tah ; ! paistah
-+Act:%^VOICE%>e INDPRSCONNEG ;
-! MORE WORK NEEDED 2015-11
-+Act:%^VOICE INDPRTSG1     ;
-+Act:%^VOICE INDPRTSG2     ;
-+Act:%^VOICE INDPRTSG3     ;
-+Act:%^VOICE INDPRTPL1_BACK     ;
-+Act:%^VOICE INDPRTPL2_BACK     ;
-+Act:%^Pen%^WGStem%> INDPRTPL3_tih     ; ! paistih
-+Act: INDPRTCONNEG_nuh ; 
-+Act:%^Pen%^WGStem INDPRTCONNEGPL3_tu ; ! paistu
-
-+Act:%^VOICE CONDPRS_IS_BACK ;
-+Act:%^Pen%^WGStem CONDPRSPL3_tas ; ! paistas
-+Act: CONDPRT_nus ; ! paistanus
-+Act:%^Pen%^WGStem CONDPRTPL3_tannus ; ! paistannus
-+Act: POT_N_BACK ;
-+Act:%^Pen%^WGStem POTPL3_tanneh ; ! paistanneh
-+Act: IMPRT_Ga ;
-+Act:%^Pen%^WGStem IMPRTPL3_tahes ; ! paistahes
-
-:%^VOICEi ACT-PRSPRC_OSTAI ;
-:%^Pen%^WGStem ACT-PRFPRC_nuH ; ! paissuh
-:%^Pen%^WGStem PSS-PRSPRC_tavu ; ! paistavu
-:%^Pen%^WGStem PSS-PRFPRC_tu ;  ! paistu
-:%^VOICEe M-INF_BACK ; ! pagizemas/pagizemah/pagizemal/pagizemattah...
-+Inf:%>d%{aä%}%^WGStem K ;
-+Ger+Temp:%^Pen%^WGStem%>te K ;
-
 !LEXICON V_SUVATA !!≈ * **@CODE@** suvata:suva
 !:%{H%} V-VV_04_BACK ;
 
@@ -1147,7 +1106,7 @@ LEXICON V-VV_03_Harm-Neutr_VOWEL-STEM
 +Act:%^VOICE%{oö%} INDPRSSG3 ;
 +Act:%^VOICEe INDPRSPL1 ;
 +Act:%^VOICEe INDPRSPL2 ;
-+Act: INDPRSPL3_DAh ;
++Act:%^WGStem INDPRSPL3_DAh ; ! weak grade in the closed syllable: paistah (pagis-)
 +Act:%^VOICEe INDPRSCONNEG ;
 
 +Act:%^VOICE INDPRTSG1     ;
@@ -1161,24 +1120,24 @@ LEXICON V-VV_03_Harm-Neutr_VOWEL-STEM
 +Use/NG+Inf:%^WGStem%>tä K ;
 
 LEXICON  V-VV_03_Harm-Neutr_CONSONANT-STEM
-+Act: INDPRTPL3_dih     ;
++Act:%^WGStem INDPRTPL3_dih     ;
 +Act: INDPRTCONNEG_nUh ;
-+Act: INDPRTCONNEGPL3_DU ;
++Act:%^WGStem INDPRTCONNEGPL3_DU ;
 
 +Act:%^VOICE CONDPRS_IS ;
-+Act: CONDPRSPL3_DAs ;
++Act:%^WGStem CONDPRSPL3_DAs ;
 +Act: CONDPRT_nUs ;
-+Act: CONDPRTPL3_DAnnUs ;
++Act:%^WGStem CONDPRTPL3_DAnnUs ;
 +Act: POT_N ;
-+Act: POTPL3_DAnneh ;
++Act:%^WGStem POTPL3_DAnneh ;
 +Act: IMPRT_GA ;
-+Act: IMPRTPL3_DAhes ;
++Act:%^WGStem IMPRTPL3_DAhes ;
 
-: ACT-PRFPRC_nUH ;
-: PSS-PRSPRC_DAvU ;
-: PSS-PRFPRC_DU ;
-+Inf:%>%{dtlnr%}%{aä%} K ;
-+Ger+Temp:%>%{dtlnr%}es K ;
+:%^WGStem ACT-PRFPRC_nUH ;
+:%^WGStem PSS-PRSPRC_DAvU ;
+:%^WGStem PSS-PRFPRC_DU ;
++Inf:%^WGStem%>%{dtlnr%}%{aä%} K ;
++Ger+Temp:%^WGStem%>%{dtlnr%}es K ;
 
 
 
