@@ -176,34 +176,12 @@ LEXICON V_LIIKUTTUA/MENETTIÄ_01 !!≈ * **@CODE@** liikuttua:liikutta, menetti�
 :%^WGStem ACT-PRFPRC_nnUH ;!2025-09-05 liikutannuh is correct
 INF_A ;
 
-!CHECK THESE 2024-11-04
-+Act: INDPRSSG3 ;
+!! The lines once here ("CHECK THESE 2024-11-04") repeated the sublexicons above with back-vowel endings: front verbs
+!! got junk (birbetätanneh), back verbs an a-variant the text lacks (kirjutattu 0, kirjutettu 581). Kept: weak -nnU-, and the past in -ai (ahnastai,
+!! alistai) that INDPRTSG3 adds.
 +Act: INDPRTSG3 ;
-+Act: CONDPRS_S  ;
-
-+Act:%^WGStem INDPRTPL3_Ettih ;
 +Act:%^WGStem INDPRTCONNEG_nnuh ;
-+Act:%^WGStem INDPRTCONNEGPL3_Ettu ;
-
-+Act:%^WGStem CONDPRSPL3_Ettas ;
 +Act:%^WGStem CONDPRT_nnus ;
-+Act:%^WGStem CONDPRTPL3_Etannus ;
-
-+Act: POT_N ;
-+Act:%^WGStem POTPL3_Etanneh ;
-
-+Act:%^WGStem IMPRT_kka ;
-+Act+Use/NG:%^WGStem%^AltS IMPRT_kka ; ! strong as an alternative (kirjuttakkua 3, ozuttakkua 3; weak kirjutakkua 10)
-+Act:%^WGStem IMPRTPL3_Ettahes ;
-
-:%^WGStem PSS-PRSPRC_Ettavu ;
-:%^WGStem ACT-PRFPRC_nnuH ;
-:%^WGStem PSS-PRFPRC_Ettu ;
-
- ACT-PRSPRC_OSTAI ;
- M-INF        ;
- GER_jen ;
- GER-TEMP_jes ;
 !!
 
 
