@@ -238,7 +238,7 @@ INF_A ;
 
 LEXICON V_EČČIE !!≈ * **@CODE@** eččie:ečči
 !! Front vowel
-:%{H%} V_POTKIE/EČČIE_01 ;
+:%{H%} V1_I_SHORT ;
 
 LEXICON V_LUGIE/IMIE_01 !!≈ * **@CODE@** lugie:luge
 !! Gradation Yes
@@ -261,7 +261,7 @@ INF_A ;
 LEXICON V_IMIE !!≈ * **@CODE@** imie:ime
 !! Gradation No
 !! Front vowel
-:%{H%} V_LUGIE/IMIE_01 ;
+:%{H%} V1_E ;
 
 !LEXICON V_IMIE-SG3 !!≈ * __@CODE@__ imie:ime
 !:%{H%} V_IMIE-SG3_01 ;
@@ -290,12 +290,8 @@ INF_A ;
 !! -ie polysyllabic stem
 
 LEXICON V_KULLEKSIE !!≈ * **@CODE@** kulleksie:kulleksi
-:%^WGStem V-VV_01_Harm-Neutr_USUALLY-WEAK ;
-:%^WGStem%^RmVow V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
-:  V-VV_01_Harm-Neutr_USUALLY-STRONG ;!this gives incorrect nuh
-:%^RmVow  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
-:%^WGStem ACT-PRFPRC_nnUH ;
-INF_A ;
+:%{H%} V1_I_LONG ;
+
 
 !! ### Verbs ending jA/vA
 !! The verb has only a vowel stem, which may be either weak or strong.
@@ -1116,6 +1112,56 @@ LEXICON  V-VV_03_Harm-Neutr_CONSONANT-STEM
 +Inf:%^WGStem%>%{dtlnr%}%{aä%} K ;
 +Ger+Temp:%^WGStem%>%{dtlnr%}es K ;
 +Ger+Manner:%^WGStem%>%{dtlnr%}en K ; ! ollen 38, paisten 20, pannen 7 in text
+
+LEXICON V1_I_SHORT
+! One-stem verbs, i stem of two syllables (eččie ečin eččiy ečči, ečitäh ečittih ečitänneh; 2026-12-09 from VepKar)
+ V1_I_CORE ;
+: VB_N ;
+:%^WGStem%>t VB_PASS_NN ;
+
+LEXICON V1_I_LONG
+! the same, three or more syllables (kulleksie kulleksinnuh kulleksittaneh)
+ V1_I_CORE ;
+:%^WGStemn VB_N ;
++Use/NG: VB_N ;
+:%^WGStem%>tt VB_PASS_N ;
+
+LEXICON V1_I_CORE
+:%^WGStem VB_VOWEL ;
++Act: INDPRSSG3 ;
+: M-INF ;
++Act:%^RmVow INDPRTSG3 ; ! ečči, luadi 458 (VepKar)
++Use/NG+Act: INDPRTSG3 ; ! luadii suuren svuad'ban (text; most -ii in text are agent nouns: tutkii)
+:%^WGStem%^RmVow VB_PAST ;
++Act: CONDPRS_S ;
+ ACT-PRSPRC_KANDAI ;
+:%^WGStem%>t VB_PASS_PRS ;
+:%^WGStem%>tt VB_PASS ;
+:%^WGStemk VB_IMPRT ;
++Use/NG:k VB_IMPRT ;
+ INF_A ;
+ GER_jen ;
+ GER-TEMP_jes ;
+
+LEXICON V1_E
+! One-stem verbs, e stem (lugie luven lugou luvin lugi lugis, passive with ie and strong: lugietah lugiettih
+! lugietanneh; 2026-12-09 from VepKar)
+:%^WGStem VB_VOWEL ;
++Act: INDPRSSG3 ;
+: M-INF ;
++Act:%^RmVow INDPRTSG3 ;
+:%^WGStem%^RmVow VB_PAST ;
++Act:%^RmVow CONDPRS_IS ;
+ ACT-PRSPRC_KANDAI ;
+: VB_N ;
+:%>e%>t VB_PASS_PRS ;
+:%>e%>tt VB_PASS ;
+:%>e%>t VB_PASS_NN ;
+:%^WGStemk VB_IMPRT ;
++Use/NG:k VB_IMPRT ;
+ INF_A ;
+ GER_jen ;
+ GER-TEMP_jes ;
 
 LEXICON V1_O_SHORT
 ! One-stem verbs, o/ö/u/y stem of two syllables (punuo, sanuo, nägyö; 2026-12-09 from VepKar and text): no vowel
