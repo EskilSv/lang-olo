@@ -335,3 +335,7 @@ V_HYRRÄTÄ -> V_BÖVVÄTÄ
 V_HÄVITÄ -> V_PÄITÄ
 V_POTKIE-SG3 -> V_PUNUO
 VR_KANDUA-SG3 -> (removed: its one entry, löyhähtiäkseh, also filed in VR_OTTUA-SG3, gave back-harmony forms like löyhähtämmos)
+! -tA verb classes merged by hand (2026-12-09), identical paradigms once the vowel-stem markers were fixed (open-stem build); the gradation-no classes go to the gradating one, the stems that do not gradate get ^NoGrad (bruussata, vilgata, vinʼnʼata). V_KABLITA stays: V_RUVETA's ^Pen (rubie : ruvetah) is wrong for it (halleta : hallennuh)
+V_AVATA -> V_ALLATA
+V_ARVOTA -> V_KIKOTA
+V_BAUHUTA -> V_KIKOTA

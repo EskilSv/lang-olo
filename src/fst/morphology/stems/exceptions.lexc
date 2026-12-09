@@ -198,7 +198,7 @@ mahto+N:mahto N_HÖRÖ "" ;
 !! Väinämöine
 !! Verbs INCOMPLETE
 
-roita+V:rodi V_AVATA "" ;
+roita+V:rodi V_ALLATA "" ;
 
 tartuokseh+V:tartu VR_PUNUO  "tarttua, saada t. tavata kiinni" ;
 vazitakseh+V:vazita VR_  "olla varovainen, varoa, karttaa" ;
