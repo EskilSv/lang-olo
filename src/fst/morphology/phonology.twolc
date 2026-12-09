@@ -1016,6 +1016,7 @@ p:0 <=> Vow _ s  (HarmDummy:) %^KS2S:0  ;
 "s:0"
 !! **@RULENAME@**   
  s:0 <=>  [ u | u a | e ] _ s [ ä: | a: ( (HarmDummy:) %^A2O: %> i) | e: | i ] (HarmDummy:) %^WGStem:0  ;
+          Vow _ s (HarmDummy:) [ u: | y: ] (HarmDummy:) ([%^A2O:|%^RmVow:] %> i) %^WGStem:0  ; ! u-stems: čuassu čuasun, riissu riisun (text)
 !!€# bussa%^WGStem%>l
 !!€0 bu0sa0%>l
 
