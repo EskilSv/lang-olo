@@ -740,6 +740,7 @@ g:v <=> [ o | u ] _ (HarmDummy:) [e|u] (HarmDummy:) %^WGStem:0 ;
 "g:l"
 !! **@RULENAME@**  
 g:l <=> l _ (HarmDummy:) [[ a: ] (HarmDummy:) ((%^A2O:|%^RmVow:) %> i )| i | e | u ] (HarmDummy:) %^WGStem:0 ;
+        l _ Vow: (HarmDummy:) %^WGStem: %^RmVow: %> i ; ! weak plural when the vowel drops: sellil, nällil (VepKar)
 !!€ sulga%^WGStem%>n
 !!€ sulla0%>n
 !!€ jalga%^A2O%>i%^WGStem%>s
@@ -877,6 +878,7 @@ d:n <=>
      Vow: n _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: [(%^A2O:) %> i| %> | # ] ; ! kynzi: kynnen
      #: Cns* Vow (Vow) n _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: %^E1: %> ; ! passive -e- forms only in the first syllable: annettu, but rakendettu 53, čomendettu 49 (rakennettu 0)
      Vow: n _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural: randu rannoil
+     Vow: n _ Vow: (HarmDummy:) %^WGStem: %^RmVow: %> i ; ! the same with the marker first: hännil (VepKar)
      #: Cns* Vow (Vow) n _ e [ l | r ] (HarmDummy:) %^WGStem: ; ! kuundel- : kuunnella, kandel- : kannella (root -nd-, not derived -ndel-: juoksendella); mander- : manner, mannerdu (manderen)
 !     Vow: n _ Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ;
   Vow (HarmDummy:) ( %^WGStem:0 %> ) n %> _ [ GRC | e %^WGStem: ] ;
@@ -934,6 +936,7 @@ d:n <=>
 !! **@RULENAME@**  
 !! ```
 č:0 <=> _ č [ ((HarmDummy:) %>) Vow | Vow: (HarmDummy:) %> i ] %^WGStem:0 ; !! * @CODE@ suvaija:suvaičen
+        _ č e n (HarmDummy:) %^WGStem:0 ; ! jouččen- : joučen, joučendu (VepKar); not -el: kačella has its own rule
  _ č Vow: (HarmDummy:) %^WGStem:0 ; 
 !! ```
 
@@ -988,6 +991,7 @@ t:l <=> l (HarmDummy:) %> _ (%{aä%}:|a|ä) %^WGStem: ;
 "b:v"
 !! **@RULENAME@**  
 b:v <=> [ #: ] Cns* Vow ( r | l | Vow ) _ (HarmDummy:) Vow (HarmDummy:) %^WGStem:0 ;
+        [ #: ] Cns* Vow ( r | l | Vow ) _ e n (HarmDummy:) %^WGStem:0 ; ! kyben- : kyven, kyvendy (VepKar)
         [ #: ] Cns* Vow ( r | l | Vow ) _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem:0 ; ! weak plural: kilbu kilvois
         [ #: ] Cns* Vow ( r | l | Vow ) _  [ Vow: (HarmDummy:) %^Pen: %^WGStem:0 %> ] ;
 ! [ #: ] Cns* Vow ( r | l | Vow ) _  [ GRC | %^TS:0 i (HarmDummy:) %^WGStem:0 %> ] ;

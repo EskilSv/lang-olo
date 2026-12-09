@@ -383,17 +383,8 @@ LEXICON N_SUZI !!≈ @CODE@ suzi:su
  :%^NoGrad%{H%} NMN_SUZI-SG ;
  :%^NoGrad%{H%} NMN_SUZI-PL ;
 
-LEXICON N_KARJAL !!≈ @CODE@ karjal:karjal
-!! Gradation NA
-!! Harmony: Back
-!: ATTESTED-NOUN-STEM ;
-	:%^NoGrad N_KARJAL-SG ;
-	:%^NoGrad N_KARJAL-PL ;
 LEXICON N_KARJAL-SG !!≈ @CODE@ karjal:karjal
 :%{H%}	NMN_KARJAL-SG ;
-LEXICON N_KARJAL-PL !!≈ @CODE@ karjal:karjal
-:%^NoGrad	NMN_KARJAL-PL ;
-
 LEXICON N_JÄGÄL !!≈ @CODE@ jägäl:jägäl
 !! Gradation No
 !! Harmony: Back
@@ -1736,21 +1727,19 @@ LEXICON NMN_OLUT !!≈ * @CODE@ olut:olu
  NMN_OLUT-PL ;
 
 LEXICON NMN_OLUT-SG
+!! jogut joguon joguttu, kätkyt kätkyön (VepKar)
 :t SGNOMSUF ;
-:e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
+:%{oö%} SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :t SGPARSUF_dU ;
-@D.Num.Pl@+Sg:@D.Num.Pl@e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+@D.Num.Pl@+Sg:@D.Num.Pl@%{oö%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_OLUT-PL
-:e  PLNOMSUF-USUALLY-WEAK ;
-:je PL-GEN/COM/APRSUF_N ;
-:i PLPARSUF_dU ;
-:i PLINSSUF ;
-@D.Num.Sg@+Pl:@D.Num.Sg@i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_KEVÄT !!≈ * @CODE@ kevät:kevä
-! NMN_KEVÄT-SG ;
-! NMN_KEVÄT-PL ;
+!! joguot joguzien joguzii joguzil (VepKar; text tahnuzil, regyzis ...)
+:%{oö%} PLNOMSUF-USUALLY-WEAK ;
+:zi PL-GEN/COM/APRSUF_EN ;
+:zi PLPARSUF_i ;
+:zi PLINSSUF ;
+@D.Num.Sg@+Pl:@D.Num.Sg@zi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_KEVÄT-SG
 :t SGNOMSUF ;
@@ -1956,7 +1945,7 @@ LEXICON NMN_VANUIN-SG
 LEXICON NMN_SAMMUTIN/KEITIN-SG	
 :%^WGStemn SGNOMSUF ;
 :me SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-:%^WGStemn SGPARSUF_A2 ;
+:%^WGStemn SGPARSUF_dU ; ! juotindu, huaračindu (VepKar); was SGPARSUF_A2, which gave no partitive
 @D.Num.Pl@+Sg:@D.Num.Pl@me OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 LEXICON NMN_SAMMUTIN/KEITIN-PL	
 :me PLNOMSUF-USUALLY-WEAK ;
