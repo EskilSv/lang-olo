@@ -13,7 +13,7 @@ LEXICON A_ !!≈ * @CODE@
 !! ## Somewhat open issues
 
 LEXICON A_TULLUT !!≈ * @CODE@ IS THIS LIVVI? tullut:tullu
-+Pos:%{H%} NMN_TULLUT ; 
++Pos:%^NoGrad%{H%} NMN_TULLUT ; 
 
 LEXICON A_BAHUV !!≈ @CODE@ 
 +Bahuv: # ;
@@ -41,29 +41,29 @@ LEXICON A-DEM_NÄMÄ !!≈ @CODE@ nämä:nämä
 
 !! ### ONE-SYLLABLE VOWEL-FINAL STEMS ENDING IN LONG VOWEL SEGMENT
 LEXICON A_KUU !!≈ @CODE@ kuu:kuu
-+Pos:%{H%} NMN_KUU/PII ;
++Pos:%^NoGrad%{H%} NMN_KUU/PII ;
 
 LEXICON A_MUA !!≈ @CODE@ mua:maa
-:%{H%} NMN_KUU/PII ;
+:%^NoGrad%{H%} NMN_KUU/PII ;
 
 LEXICON A_HYVÄ !!≈ @CODE@ hyvä:hyvä
 !! the comparatives and superlatives are supletive
-+Pos:%{H%} NMN_OZA/SÄYNÄ ;
++Pos:%^NoGrad%{H%} NMN_OZA/SÄYNÄ ;
 
 LEXICON A_OZA !!≈ @CODE@ oza:oza
-+Pos:%{H%} NMN_OZA/SÄYNÄ ;
-+Comp:%{H%}%^E1%>mb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}%^RmVow%>i NMN_ENIN        ;
++Pos:%^NoGrad%{H%} NMN_OZA/SÄYNÄ ;
++Comp:%^NoGrad%{H%}%^E1%>mb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}%^RmVow%>i NMN_ENIN        ;
 
 LEXICON A_KALA !!≈ @CODE@ kala:kala
-+Pos:%{H%} NMN_KALA ;
-+Comp:%{H%}%^E1%>mb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}%^RmVow%>i NMN_ENIN        ;
++Pos:%^NoGrad%{H%} NMN_KALA ;
++Comp:%^NoGrad%{H%}%^E1%>mb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}%^RmVow%>i NMN_ENIN        ;
 
 LEXICON A_HERY !!≈ @CODE@ hery:hery
-+Pos:%{H%}        NMN_KOIVU/HERY ;
-+Comp:%{H%}%>mb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}vi NMN_ENIN        ;
++Pos:%^NoGrad%{H%}        NMN_KOIVU/HERY ;
++Comp:%^NoGrad%{H%}%>mb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}vi NMN_ENIN        ;
 
 LEXICON A_IDY !!≈ @CODE@ idy:idy
 +Pos:%{H%}        NMN_LUGU/IDY ;
@@ -71,9 +71,9 @@ LEXICON A_IDY !!≈ @CODE@ idy:idy
 +Superl:%{H%}vi NMN_ENIN        ;
 
 LEXICON A_RUNO
-+Pos:%{H%}	NMN_RUNO/HÖRÖ ;
-+Comp:%{H%}%>mb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}vi NMN_ENIN        ;
++Pos:%^NoGrad%{H%}	NMN_RUNO/HÖRÖ ;
++Comp:%^NoGrad%{H%}%>mb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}vi NMN_ENIN        ;
 
 LEXICON A_RUADO
 +Pos:%{H%}	NMN_RUADO/KYNDÖ ;
@@ -87,35 +87,35 @@ LEXICON A_HÄKKI !!≈ @CODE@ häkki:häkki
 +Pos:%{H%} NMN_PAPPI/HÄKKI ;
 
 LEXICON A_ARTELI !!≈ @CODE@ 
-+Pos:%{H%}     NMN_ARTELI/LEIRI ;
++Pos:%^NoGrad%{H%}     NMN_ARTELI/LEIRI ;
 !LEXICON A_LEIRI !!≈ @CODE@ 
 !:%{H%}     NMN_ARTELI/LEIRI ;
 
 LEXICON A_ALUS !!≈ @CODE@ alus:aluks
-+Pos:%{H%} NMN_ALUS/ILVES   ;
-+Comp:%{H%}e%>mb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}i NMN_ENIN        ;
++Pos:%^NoGrad%{H%} NMN_ALUS/ILVES   ;
++Comp:%^NoGrad%{H%}e%>mb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}i NMN_ENIN        ;
 
 !LEXICON A_SUALIŠ !!≈ @CODE@ suališ:suali
 !:%{H%}	 NMN_SUALIŠ ;
 !+Superl:%{H%}vi NMN_ENIN        ;
 
 LEXICON A_KUURNIS !!≈ @CODE@ kuurnis:kuurne
-+Pos:%{H%}      NMN_KUURNIS ;
++Pos:%^NoGrad%{H%}      NMN_KUURNIS ;
 
 LEXICON A_PUHTAHUS !!≈ @CODE@ puhtahus:puhtahu
-+Pos:%{H%}	NMN_PUHTAHUS/VÄHYS ;
++Pos:%^NoGrad%{H%}	NMN_PUHTAHUS/VÄHYS ;
 !LEXICON A_VÄHYS !!≈ @CODE@ vähys:vähy
 !:%{H%}	NMN_PUHTAHUS/VÄHYS ;
 
 LEXICON A_OLUT !!≈ @CODE@ olut:olu
-+Pos:%{H%}	 NMN_OLUT ;
++Pos:%^NoGrad%{H%}	 NMN_OLUT ;
 
 !! ### TWO-SYLLABLE VOWEL-FINAL STEM WITH UNIQUE +Nom+Sg VOWEL
 LEXICON A_MUARJU !!≈ @CODE@ muarju:muarja
-+Pos:%{H%}	NMN_KNIIGU ;
-+Comp:%{H%}%^E1%>mb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}%^RmVow%>i NMN_ENIN        ;
++Pos:%^NoGrad%{H%}	NMN_KNIIGU ;
++Comp:%^NoGrad%{H%}%^E1%>mb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}%^RmVow%>i NMN_ENIN        ;
 
 !LEXICON A_PIÄSTÄNDY !!≈ @CODE@ piäständy:piäständä
 !:%{H%}	NMN_MUARJU/PIÄSTÄNDY ;
@@ -128,48 +128,48 @@ LEXICON A_AKKU !!≈ @CODE@ akku:akka
 +Superl:%{H%}%^RmVow%>i NMN_ENIN        ;
 
 LEXICON A_KOIRU
-+Pos:%{H%} NMN_KOIRU/PÄIVY ;
-+Comp:%{H%}%^E1%>mb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}%^RmVow%>i NMN_ENIN        ;
++Pos:%^NoGrad%{H%} NMN_KOIRU/PÄIVY ;
++Comp:%^NoGrad%{H%}%^E1%>mb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}%^RmVow%>i NMN_ENIN        ;
 
 
 LEXICON A_VALGEI !!≈ @CODE@ valgei:valge
-+Pos:%{H%} NMN_VALGEI/LIBEI        ;
-+Comp:%{H%}%>emb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}vi NMN_ENIN        ;
++Pos:%^NoGrad%{H%} NMN_VALGEI/LIBEI        ;
++Comp:%^NoGrad%{H%}%>emb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}vi NMN_ENIN        ;
 
 LEXICON A_RAHMANNOI !!≈ @CODE@ rahmannoi:rahmannoi
-+Pos:%{H%} N_JÄNÖI-SG ;
-+Pos:%{H%} N_JÄNÖI-PL ;
++Pos:%^NoGrad%{H%} N_JÄNÖI-SG ;
++Pos:%^NoGrad%{H%} N_JÄNÖI-PL ;
 
 
 LEXICON A_HARDIE
-+Pos:%{H%} NMN_HARDIE	;
++Pos:%^NoGrad%{H%} NMN_HARDIE	;
 
 LEXICON A_OSTAI
-+Pos:%{H%}%>%{ijPRC%} NMN_OSTAI ;
++Pos:%^NoGrad%{H%}%>%{ijPRC%} NMN_OSTAI ;
 
 LEXICON A_PAGIZII !!≈ @CODE@ pagizii:pagizi
-+Pos:%{H%}%>%{ijPRC%} NMN_PAGIZII ;
++Pos:%^NoGrad%{H%}%>%{ijPRC%} NMN_PAGIZII ;
 
 LEXICON A_PEZII
-+Pos:%{H%}%>%{ijPRC%} NMN_PEZII ;
++Pos:%^NoGrad%{H%}%>%{ijPRC%} NMN_PEZII ;
 
 LEXICON A_KONDII
-+Pos:%{H%} NMN_KONDII/STIPENDII ;
++Pos:%^NoGrad%{H%} NMN_KONDII/STIPENDII ;
 !LEXICON A_STIPENDII
 !:%{H%} NMN_KONDII/STIPENDII ;
 
 LEXICON A_KESTÄY !!≈ @CODE@ kestäy:kestä
-+Pos:%{H%} NMN_KESTÄY ;
++Pos:%^NoGrad%{H%} NMN_KESTÄY ;
 
 !! ### TWO-SYLLABLE VOWEL-FINAL STEMS WITH CONSONANT-FINAL PARTITIVE STEM
 
 
 !! ### THREE-SYLLABLE VOWEL-FINAL STEMS
 LEXICON A_PAREMBI !!≈ @CODE@ parembi:paremb
-+Pos:%{H%} NMN_PAREMBI/ENÄMBI	  ;
-+Der/MWN:%{H%} N_PAREMBI ;
++Pos:%^NoGrad%{H%} NMN_PAREMBI/ENÄMBI	  ;
++Der/MWN:%^NoGrad%{H%} N_PAREMBI ;
 !+N:%{aä%} Adj-NB-i ; !2012-09-27 unknown -loi vs -i
 
 LEXICON A_HUOLETOI !!≈ @CODE@ huoletoi:huolet
@@ -183,13 +183,13 @@ LEXICON A_HUOLETOI/JIÄTÖI !!≈ @CODE@ huoletoi:huolet
 +Superl:t%{oö%}mi NMN_ENIN        ;
 
 LEXICON A_KARJALAINE !!≈ @CODE@ karjalaine:karjala
-+Der/Us:%{H%}z%{uy%} N_PUHTAHUS ;
-+Pos:%{H%}	NMN_KARJALAINE/LIYGILÄINE	 ;
-+Comp:%{H%}zemb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}zi NMN_ENIN        ;
++Der/Us:%^NoGrad%{H%}z%{uy%} N_PUHTAHUS ;
++Pos:%^NoGrad%{H%}	NMN_KARJALAINE/LIYGILÄINE	 ;
++Comp:%^NoGrad%{H%}zemb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}zi NMN_ENIN        ;
 
 LEXICON A_KIELINE !!≈ @CODE@ kieline:kieli
-:%{H%} A_NAINE/KIELINE_01 ;
+:%^NoGrad%{H%} A_NAINE/KIELINE_01 ;
 LEXICON A_NAINE/KIELINE_01 !!≈ @CODE@ kieline:kieli naine:nai
 +Der/Us+N:z%{uy%} NMN_PUHTAHUS/VÄHYS ;
 +Pos: NMN_NAINE/KIELINE ;
@@ -197,11 +197,11 @@ LEXICON A_NAINE/KIELINE_01 !!≈ @CODE@ kieline:kieli naine:nai
 +Superl:zi NMN_ENIN        ;
 
 LEXICON A_TOINE !!≈ @CODE@ toine:to
-+Pos:%{H%} NMN_TOINE ;
-+Comp:%{H%}izemb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}izi NMN_ENIN        ;
++Pos:%^NoGrad%{H%} NMN_TOINE ;
++Comp:%^NoGrad%{H%}izemb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}izi NMN_ENIN        ;
 LEXICON A_TOINE-PL !!≈ @CODE@ toine:to
-+Pos:%{H%} NMN_TOINE-PL ;
++Pos:%^NoGrad%{H%} NMN_TOINE-PL ;
 
 !! ### THREE-SYLLABLE STEMS WITH TWO-SYLLABLE NOMINATIVE SINGULAR
 !LEXICON A_KARJAL !!≈ @CODE@ karjal:karjal
@@ -210,27 +210,27 @@ LEXICON A_TOINE-PL !!≈ @CODE@ toine:to
 !+Superl:%{H%}i NMN_ENIN        ;
 
 LEXICON A_MADAL !!≈ @CODE@ madal:madal
-+Der/Us:%{H%}%{uy%} N_PUHTAHUS ;
-+Pos:%{H%}	NMN_MADAL ;
-+Comp:%{H%}emb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}i NMN_ENIN        ;
++Der/Us:%^NoGrad%{H%}%{uy%} N_PUHTAHUS ;
++Pos:%^NoGrad%{H%}	NMN_MADAL ;
++Comp:%^NoGrad%{H%}emb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}i NMN_ENIN        ;
 
 LEXICON A_PIIRAI !!≈ @CODE@ piirai:piira 
-+Pos:%{H%}	NMN_PIIRAI/VERÄI   ;
++Pos:%^NoGrad%{H%}	NMN_PIIRAI/VERÄI   ;
 !LEXICON A_VERÄI !!≈ @CODE@ veräi:verä 
 !:%{H%}	NMN_PIIRAI/VERÄI   ;
 
 LEXICON A_RAIŠ !!≈ @CODE@ raiš:ra
-+Pos:%{H%}     NMN_RAIŠ   ;
++Pos:%^NoGrad%{H%}     NMN_RAIŠ   ;
 
 !LEXICON A_TOVESTEH !!≈ @CODE@ pereh:pereh
 !:%{H%}	NMN_TOVESTEH/PEREH	;
 
 LEXICON A_PEREH !!≈ @CODE@ pereh:pereh
-+Pos:%{H%}	NMN_TOVESTEH/PEREH	;
++Pos:%^NoGrad%{H%}	NMN_TOVESTEH/PEREH	;
 
 LEXICON A_PESSYH !!≈ @CODE@ pessyh:pessy
-+Pos:%{H%} NMN_TULLUH ;
++Pos:%^NoGrad%{H%} NMN_TULLUH ;
 
 LEXICON A_ARMAS !!≈ @CODE@ armas:arma
 +Pos:%{H%} NMN_ARMAS/EVAES        ;
@@ -247,10 +247,10 @@ LEXICON A_TUORES !!≈ @CODE@ tuores:tuore
 !:%{H%}	NMN_SUURIM ;
 
 LEXICON A_SUARI !!≈ @CODE@ suari:suar
-:%{H%} A_SUARI/KIELI_01 ; ! +Pos is added there (it was doubled: suuri+A+Pos+Pos)
+:%^NoGrad%{H%} A_SUARI/KIELI_01 ; ! +Pos is added there (it was doubled: suuri+A+Pos+Pos)
 
 LEXICON A_KIELI !!≈ @CODE@ kieli:kiel
-:%{H%} A_SUARI/KIELI_01 ;
+:%^NoGrad%{H%} A_SUARI/KIELI_01 ;
 LEXICON A_SUARI/KIELI_01 !!≈ @CODE@ suari:suar
 +Pos:	NMN_SUARI/KIELI	;
 +Comp:emb NMN_PAREMBI/ENÄMBI        ;
@@ -265,9 +265,9 @@ LEXICON A_VEZI !!≈ @CODE@ vezi:ved
 +Pos:%{H%}     NMN_VUOZI/VEZI ;
 
 LEXICON A_NIMI !!≈ @CODE@ nimi:nim
-+Pos:%{H%}        NMN_HANGI/NIMI  ;
-+Comp:%{H%}emb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%{H%}i NMN_ENIN        ;
++Pos:%^NoGrad%{H%}        NMN_HANGI/NIMI  ;
++Comp:%^NoGrad%{H%}emb NMN_PAREMBI/ENÄMBI        ;
++Superl:%^NoGrad%{H%}i NMN_ENIN        ;
 
 LEXICON A_JÄLGI  !!≈ @CODE@ jälgi:jälg
 !! front vowel
@@ -283,21 +283,21 @@ LEXICON A_JÄLGI  !!≈ @CODE@ jälgi:jälg
 !:%{H%} NMN_VANUIN	 ;
 
 LEXICON A_VAŽEN !!≈ @CODE@ važen:važe
-+Pos:%{H%} NMN_VAŽEN   ;
++Pos:%^NoGrad%{H%} NMN_VAŽEN   ;
 
 
 LEXICON A_LÄMMIN !!≈ @CODE@ lämmin:lämbi
 +Pos:%{H%}	NMN_LÄMMIN   ;
 
 LEXICON A_TAIGIN !!≈ @CODE@ taigin:taigin
-+Pos:%{H%}	NMN_TAIGIN   ;
++Pos:%^NoGrad%{H%}	NMN_TAIGIN   ;
 
 LEXICON A_SALBOIN !!≈ @CODE@ salboin:salboi
-+Pos:%{H%} NMN_SALBOIN ;
++Pos:%^NoGrad%{H%} NMN_SALBOIN ;
 
 LEXICON A_ENIN !!≈ @CODE@ enin:eni
-+Pos:%{H%} NMN_ENIN-SG ;
-+Pos:%{H%} NMN_ENIN-PL ;
++Pos:%^NoGrad%{H%} NMN_ENIN-SG ;
++Pos:%^NoGrad%{H%} NMN_ENIN-PL ;
 
 
 

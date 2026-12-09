@@ -584,6 +584,10 @@ Multichar_Symbols
  %^VOICE     !!≈ * **@CODE@**  pestä: pezen
  %^Pen       !!≈ **@CODE@** pagisou paistah in with WGStem to trigger pen coda
  %^WGStem    !!≈ * **@CODE@**  weak grade
+ %^G         !!≈ * **@CODE@**  case ending: grade from the syllable (weak if the ending closes it), see gradation.regex
+ %^GW        !!≈ * **@CODE@**  case ending: always weak (-le, -ta, -či: old -lle, -tta, -tsi)
+ %^GS        !!≈ * **@CODE@**  case ending: always strong (-h, -ssAh, plural -in: old -hen, -iden)
+ %^NoGrad    !!≈ * **@CODE@**  stem or class without consonant gradation
  %^E1        !!≈ * **@CODE@**  causes a:e in kandua : kannettu
  %^SyllBound !!≈ * **@CODE@**  syllable boundary
  %^D2Z       !!≈ * **@CODE@** Triggers ti=>zi

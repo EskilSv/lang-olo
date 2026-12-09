@@ -1,0 +1,25 @@
+# Consonant gradation computed from the case ending (test change; composed after harmony.regex, before twolc).
+# The case-ending lexicons in affixes/nouns.lexc mark each ending: ^G (grade from the syllable), ^GW (always weak),
+# ^GS (always strong). The ending decides weak or strong for the syllable before it; a weak-grade marker the class
+# put in that syllable (only vowels, the plural -i- and markers in between) keeps its place, as twolc expects it
+# there. ^NoGrad (class or stem) switches gradation off in the last compound part.
+# Consonants: [b|c|d|f|g|h|j|k|l|m|n|p|r|s|t|v|z|č|š|ž|"{dtlnr}"|"{lnrs}"]
+[ ["^G"|"^GW"|"^GS"|"^WGStem"] -> 0 || "^NoGrad" [\"#"]* _ ]
+.o.
+# weak before a closed syllable: the ending starts with a consonant followed by a consonant or the word end
+[ "^G" -> "^GW" || _ ">" [b|c|d|f|g|h|j|k|l|m|n|p|r|s|t|v|z|č|š|ž|"{dtlnr}"|"{lnrs}"] [[b|c|d|f|g|h|j|k|l|m|n|p|r|s|t|v|z|č|š|ž|"{dtlnr}"|"{lnrs}"]|">"|.#.] ]
+.o.
+# or after a consonant-final stem whose class marks it weak: its own consonant closes the syllable (tytär tytärdy)
+[ "^G" -> "^GW" || [b|c|d|f|g|h|j|k|l|m|n|p|r|s|t|v|z|č|š|ž|"{dtlnr}"|"{lnrs}"] ["{back}"|"{front}"]* "^WGStem" _ ]
+.o.
+[ "^G" -> "^GS" ]
+.o.
+# strong: a weak marker the class put in the same syllable goes
+[ "^WGStem" -> 0 || _ [\[[b|c|d|f|g|h|j|k|l|m|n|p|r|s|t|v|z|č|š|ž|"{dtlnr}"|"{lnrs}"]|"#"|"^G"|"^GW"|"^GS"|"^WGStem"]]* "^GS" ]
+.o.
+# weak: the class's marker in the same syllable stays where it is
+[ "^GW" -> 0 || "^WGStem" [\[[b|c|d|f|g|h|j|k|l|m|n|p|r|s|t|v|z|č|š|ž|"{dtlnr}"|"{lnrs}"]|"#"|"^G"|"^GW"|"^GS"|"^WGStem"]]* _ ]
+.o.
+[ "^GW" -> "^WGStem" ]
+.o.
+[ ["^GS"|"^NoGrad"] -> 0 ] ;

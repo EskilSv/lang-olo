@@ -875,7 +875,7 @@ LEXICON V_NÄHTÄ_01 !!≈ * **@CODE@** nähtä:nä
 
 :h GER_ten ;
 :h GER-TEMP_tes ;
-+Act+PrsPrc:gev%{aäuyiØ%} NMN_KOIRU/PÄIVY ;
++Act+PrsPrc:gev%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY ;
 
 !! polysyllable stem, ommella, kävellä, ulista, pölistä
 
@@ -2977,7 +2977,7 @@ LEXICON  ACT-PRSPRC_KANDAI
 
 LEXICON PSS-PRSPRC_DAvU
 +Pss+PrsPrc:%>d%{aä%}v%{uy%} K ;
-+Pss+PrsPrc:%>d%{aä%}v%{aäuyiØ%} NMN_KOIRU/PÄIVY        ;
++Pss+PrsPrc:%>d%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY        ;
 
 LEXICON  PSS-PRSPRC_Davu
 +Pss+PrsPrc:%>davu K ;
@@ -2988,7 +2988,7 @@ LEXICON  PSS-PRSPRC_Dävy
 
 LEXICON  PSS-PRSPRC_tAvU
 +Pss+PrsPrc:%>t%{aä%}v%{uy%} K ;
-+Pss+PrsPrc:%>t%{aä%}v%{aäuyiØ%} NMN_KOIRU/PÄIVY        ;
++Pss+PrsPrc:%>t%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY        ;
 LEXICON  PSS-PRSPRC_tavu
 +Pss+PrsPrc:%>tavu K ;
 +Pss+PrsPrc:%>tava NMN_KOIRU/PÄIVY        ;
@@ -2999,7 +2999,7 @@ LEXICON  PSS-PRSPRC_tävy
 
 LEXICON  PSS-PRSPRC_ttAvU
 +Pss+PrsPrc:%^WGStem%>tt%{aä%}v%{uy%} K     ;
-+Pss+PrsPrc:%^WGStem%>tt%{aä%}v%{aäuyiØ%} NMN_KOIRU/PÄIVY  ;
++Pss+PrsPrc:%^WGStem%>tt%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY  ;
 LEXICON  PSS-PRSPRC_ttavu
 +Pss+PrsPrc:%^WGStem%>ttavu K     ;
 +Pss+PrsPrc:%^WGStem%>ttava NMN_KOIRU/PÄIVY  ;
@@ -3009,7 +3009,7 @@ LEXICON  PSS-PRSPRC_ttävy
 
 LEXICON  PSS-PRSPRC_EttAvU
 +Pss+PrsPrc:%^WGStem%^E1%>tt%{aä%}v%{uy%} K	;
-+Pss+PrsPrc:%^WGStem%^E1%>tt%{aä%}v%{aäuyiØ%} NMN_KOIRU/PÄIVY	;
++Pss+PrsPrc:%^WGStem%^E1%>tt%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY	;
 LEXICON  PSS-PRSPRC_Ettavu
 +Pss+PrsPrc:%^WGStem%^E1%>ttavu K ;
 +Pss+PrsPrc:%^WGStem%^E1%>ttava NMN_KOIRU/PÄIVY      ;
