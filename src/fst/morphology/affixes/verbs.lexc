@@ -53,7 +53,7 @@ LEXICON V_OLLA_01 !!≈ * **@CODE@** olla:o
 +Act:l POTPL3_DAnneh ;
 +Act:l IMPRT_GA ;
 +Act:l IMPRTPL3_DAhes ;
-:li ACT-PRSPRC_OSTAI ;
+:li ACT-PRSPRC_PEZII ;
 :l ACT-PRFPRC_nUH ;
 :l PSS-PRSPRC_DAvU ;
 :l PSS-PRFPRC_DU ;
@@ -295,29 +295,15 @@ LEXICON V_VOIJA_01 !!≈ * **@CODE@** voija:voi
 
 LEXICON V_SUVAIJA !!≈ * **@CODE@** suvaija:suvai
 ! two syllables: passive potential t + nn (suvaitanneh)
-:%{H%} V-VV_05_SUVAIJA ;
+:%{H%} V2_IJA ;
 :%{H%}%>t VB_PASS_NN ;
 
 LEXICON V_AHAVOIJA !!≈ * **@CODE@** ahavoija:ahavoi
 ! three or more syllables: tt + n (ahavoittaneh; VepKar, 2026-12-09)
-:%{H%} V-VV_05_SUVAIJA ;
+:%{H%} V2_IJA ;
 :%{H%}%>tt VB_PASS_N ;
 
-LEXICON V_EMÄNDÖIJÄ !!≈ * **@CODE@** emändöijä:emändöi
-:%{H%} V-VV_05_EMÄNDÖIJÄ ;
-:%{H%}%>tt VB_PASS_N ; ! emändöittäneh (VepKar)
-
-!LEXICON V_EMÄNDÖIJÄ-SG3 !!≈ * __@CODE@__ emändöijä:emändöi
-!: V-VV_05_EMÄNDÖIJÄ ;
-
-!LEXICON V_EMÄNDÖIJÄ-3 !!≈ * __@CODE@__ emändöijä:emändöi
-!: V-VV_05_EMÄNDÖIJÄ ;
-
 !! ### Verbs ending VtA (-AtA, -OtA, -UtA, -etA,-itA)
-!! The verb has both vowel and consonant stem.
-
-!! -AtA
-
 LEXICON V_ALLATA !!≈ * **@CODE@** allata:alga
 ! two-stem -tA verbs with a/ä stem: liččuan liččai ličatah (front: keriän; harmony twin V_BÖVVÄTÄ merged 2026-12-09)
 :%{H%}%^A2UÄ2I%>%{aä%} V2_LONGV ;
@@ -329,10 +315,11 @@ LEXICON V_ALETA !!≈ * **@CODE@** aleta:ale (alenou)
 :%{H%} V2_NE_VOWEL ;
 :%{H%}%^WGStem V2_T_CONS ;
 
-LEXICON V_MERKITÄ !!≈ * **@CODE@** merkitä:merki
-:%{H%} V-VV_05_MERKITÄ ;
 LEXICON V_MAINITA !!≈ * **@CODE@** mainita:maini
-:%{H%} V-VV_05_MAINITA ;
+! -itA verbs with vowel stem -čče-: mainičen mainiččou mainičči, consonant stem mainit-: mainitah mainittih maininnou
+:%{H%} V2_ČČE_VOWEL ;
++Act:%{H%}čče INDPRSCONNEG ; ! en mainičče (strong, as before)
+:%{H%} V2_T_CONS ;
 !!≈ *  Incorrect forms are generated here
 
 !! -OtA
@@ -378,7 +365,7 @@ LEXICON V_JUOSTA_VOWEL
 : VB_PAST ;
 +Act: INDPRTSG3 ;
 +Act: CONDPRS_IS_BACK ;
-:i ACT-PRSPRC_OSTAI ;
+:i ACT-PRSPRC_PEZII ;
 
 LEXICON V_JUOSTA_CONSONANT
 : VB_N ;
@@ -413,7 +400,7 @@ LEXICON V_NÄHTÄ_01 !!≈ * **@CODE@** nähtä:nä
 +Act+Ind+Prs+Sg3:%{H%}göy K ;
 +Act:h INDPRTCONNEG_nUh ;
 +Act:g CONDPRS_IS  ;
-:gi ACT-PRSPRC_OSTAI ;
+:gi ACT-PRSPRC_PEZII ;
 :ge M-INF        ;
 
 +Act:h CONDPRT_nUs ;
@@ -612,59 +599,8 @@ LEXICON VR-SHORTSTEM_
 !+Rfl+Ind+Prt+ConNeg+Pl3:%>tty	K	;
 
 
-LEXICON V-VV_01_BACK_USUALLY-STRONG
-+Act:%^E2O INDPRSSG3_BACK ;
-!+Ind+Prt+ConNeg:%>%{lnrs%}uh K ;
-+Act: INDPRTCONNEG_nuh ;
-
-+Act: CONDPRS_S_BACK  ;
-+Act: CONDPRT_nus ;
-+Act: CONDPRTPL3_Etannus ;
-
-+Act: POT_N_BACK ;
-+Act: POTPL3_Etanneh ;
-+Act: IMPRT_kka ;
-+Act: IMPRTPL3_Ettahes ;
- PSS-PRSPRC_Ettavu ;
- ACT-PRFPRC_nuH ;
- PSS-PRFPRC_Ettu ;
-
- M-INF_BACK        ;
-
- ACT-PRSPRC_OSTAI ;
- GER_jen ;
- GER-TEMP_jes ;
-
 LEXICON V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS
 +Act: INDPRTSG3 ;
-
-LEXICON V-VV_01_USUALLY-WEAK
-+Act: INDPRSSG1 ;
-+Act: INDPRSSG2 ;
-+Act: INDPRSPL1 ;
-+Act: INDPRSPL2 ;
-+Act: INDPRSPL3_EtAh ;
-+Act: INDPRSCONNEG ;
-+Act: INDPRTPL3_Ettih ;
-+Act: INDPRTCONNEGPL3_EttU ;
-+Act: CONDPRSPL3_EttAs ;
-
-!LEXICON V-VV_01_FRONT_USUALLY-WEAK
-!+Act: INDPRSSG1 ;
-!+Act: INDPRSSG2 ;
-!+Act: INDPRSPL1_FRONT ;
-!+Act: INDPRSPL2_FRONT ;
-!+Act: INDPRSPL3_Etäh ;
-!+Act: INDPRSCONNEG_WEAK ;
-!+Act: INDPRTPL3_Ettih ;
-!+Act: INDPRTCONNEGPL3_Etty ;
-!+Act: CONDPRSPL3_Ettäs ;
-
-!LEXICON V-VV_01_FRONT_USUALLY-WEAK-VOWEL-LOSS
-!+Act: INDPRTSG1 ;
-!+Act: INDPRTSG2 ;
-!+Act: INDPRTPL1_FRONT ;
-!+Act: INDPRTPL2_FRONT ;
 
 LEXICON V-VV_01_Harm-Neutr_USUALLY-WEAK
 +Act: INDPRSSG1 ;
@@ -788,7 +724,7 @@ LEXICON V-VV_03_Harm-Neutr_VOWEL-STEM
 :%^VOICE VB_PAST ;
 +Act:%^VOICE INDPRTSG3 ;
 +Act:%^VOICE CONDPRS_IS ;
-:%^VOICEi ACT-PRSPRC_OSTAI ;
+:%^VOICEi ACT-PRSPRC_PEZII ;
 +Inf:%^WGStem%>%{lnrs%}%{aä%}%^WGStem K ; ! Trond
 +Use/NG+Inf:%^WGStem%>tä K ;
 
@@ -816,6 +752,33 @@ LEXICON V2_PASTV
 ! past of the two-stem -tA verbs from the bare vowel stem: liččai, eroi, rubei
 : VB_PAST ;
 +Act: INDPRTSG3 ;
+
+LEXICON V2_ČČE_VOWEL
+! vowel stem -čče- (weak -če-) of the -itA and -ijA verbs (mainita, merkitä; suvaija, emändöijä): mainičen,
+! mainiččou, mainičin, mainičči, mainiččis, en mainičče (VepKar; harmony-neutral 2026-12-09)
++Act:če INDPRSSG1 ;
++Act:če INDPRSSG2 ;
++Act:če INDPRSPL1 ;
++Act:če INDPRSPL2 ;
++Act:čč%{oö%} INDPRSSG3 ;
+:č VB_PAST ;
++Act:čč INDPRTSG3 ;
++Act:čč CONDPRS_IS ;
+:čči ACT-PRSPRC_PEZII ;
+:čče M-INF ;
+
+LEXICON V2_IJA
+! -ijA verbs (suvaija, ahavoija, emändöijä): vowel stem -čče-, the rest from the bare stem: suvaijah, suvaittih,
+! suvainnou, suvaikkua, suvaija, suvaijen (2026-12-09; the entry adds the rhythm's potential)
+ V2_ČČE_VOWEL ;
++Act:če INDPRSCONNEG ; ! weak: suvaiče 7, planiiruiče 4 in text
+:%>j VB_PASS_PRS ;
+:%>tt VB_PASS ;
+:%>n VB_N ;
+:%>k VB_IMPRT ;
++Inf:%>j%{aä%} K ;
+ GER_jen ; ! suvaijen 7, suvaiččijen 1
+ GER-TEMP_jes ;
 
 LEXICON V2_T_CONS
 ! consonant stem of the two-stem -tA verbs + t; the class entry gives the weak grade (2026-12-09 from VepKar):
@@ -1097,141 +1060,6 @@ LEXICON V-VV_KUULLA !!≈ * **@CODE@** kuulla:kuul
 +Inf:%>ta%^WGStem K ;
 +Use/NG+Inf:%>ta K ;
 
-LEXICON V-VV_05_SUVAIJA !! * @CODE@ suvaija:suvai
-+Act:čče%^WGStem INDPRSSG1 ;
-+Act:čče%^WGStem INDPRSSG2 ;
-+Act:ččo INDPRSSG3_BACK ;
-+Act:čče%^WGStem INDPRSPL1_BACK ;
-+Act:čče%^WGStem INDPRSPL2_BACK ;
-+Act: INDPRSPL3_jah ;
-+Act:čče%^WGStem INDPRSCONNEG ;
-+Act:č INDPRTSG1     ;
-+Act:č INDPRTSG2     ;
-+Act:čč INDPRTSG3     ;
-+Act:č INDPRTPL1_BACK     ;
-+Act:č INDPRTPL2_BACK     ;
-+Act: INDPRTPL3_ttih     ;
-+Act: INDPRTCONNEG_nnuh	   ;
-+Act: INDPRTCONNEGPL3_ttu	   ;
-+Act:čč%^WGStem CONDPRS_IS_BACK ;
-+Act: CONDPRSPL3_ttas ;
-+Act: CONDPRT_nnus ;
-+Act: POT_nnE_BACK ;
-+Act: IMPRT_kka ;
-+Act: IMPRTPL3_ttahes ;
-
-:čči ACT-PRSPRC_OSTAI ;
- ACT-PRFPRC_nnuH ;
- PSS-PRSPRC_ttavu ;
- PSS-PRFPRC_ttu ;
-
-:čče M-INF_BACK	      ;
-+Inf:%>j%{aä%} K ;
- GER_jen ; ! ahavoijen (VepKar)
- GER-TEMP_jes ;
-
-
-LEXICON V-VV_05_EMÄNDÖIJÄ !! * @CODE@ emändöijä:emändöi
-+Act:če INDPRSSG1 ;
-+Act:če INDPRSSG2 ;
-+Act:ččö INDPRSSG3_FRONT ;
-+Act:če INDPRSPL1_FRONT ;
-+Act:če INDPRSPL2_FRONT ;
-+Act: INDPRSPL3_jäh ;
-+Act:čče INDPRSCONNEG ;
-+Act:č INDPRTSG1     ;
-+Act:č INDPRTSG2     ;
-+Act:čč INDPRTSG3     ;
-+Act:č INDPRTPL1_FRONT     ;
-+Act:č INDPRTPL2_FRONT     ;
-+Act: INDPRTPL3_ttih     ;
-+Act: INDPRTCONNEG_nnyh	   ;
-+Act: INDPRTCONNEGPL3_tty	   ;
-+Act:čč CONDPRS_IS_FRONT ;
-+Act: CONDPRSPL3_ttäs ;
-+Act: CONDPRT_nnys ;
-+Act: POT_nnE_FRONT ;
-+Act: IMPRT_kkä ;
-+Act: IMPRTPL3_ttähes ;
-
-:čči ACT-PRSPRC_PEZII ;
- ACT-PRFPRC_nnyH ;
- PSS-PRSPRC_ttävy ;
- PSS-PRFPRC_tty ;
-
-:čče M-INF_FRONT	      ;
-+Inf:%>j%{aä%} K ;
-+Ger+Manner:ččijen K ; ! emändöiččijen (VepKar)
-+Ger+Temp:ččijes K ;
-
-
-LEXICON V-VV_05_MAINITA !! * @CODE@ mainita:maini
-+Act:če INDPRSSG1 ;
-+Act:če INDPRSSG2 ;
-+Act:ččo INDPRSSG3_BACK ;
-+Act:če INDPRSPL1_BACK ;
-+Act:če INDPRSPL2_BACK ;
-+Act: INDPRSPL3_tah ;
-+Act:čče INDPRSCONNEG ;
-+Act:č INDPRTSG1     ;
-+Act:č INDPRTSG2     ;
-+Act:čč INDPRTSG3     ;
-+Act:č INDPRTPL1_BACK     ;
-+Act:č INDPRTPL2_BACK     ;
-+Act: INDPRTPL3_ttih     ;
-+Act: INDPRTCONNEG_nnuh	   ;
-+Act: INDPRTCONNEGPL3_ttu	   ;
-+Act:čč CONDPRS_IS_BACK ;
-+Act: CONDPRSPL3_ttas ;
-+Act: CONDPRT_nnus ;
-+Act: CONDPRTPL3_tannus ;
-+Act: POT_nnE_BACK ;
-+Act: POTPL3_tanneh ;
-+Act: IMPRT_kka ;
-+Act: IMPRTPL3_ttahes ;
-
-:čči ACT-PRSPRC_OSTAI ;
- ACT-PRFPRC_nnuH ;
- PSS-PRSPRC_ttavu ;
- PSS-PRFPRC_ttu ;
-
-:čče M-INF_BACK	      ;
-+Inf:%>t%{aä%} K ;
-
-LEXICON V-VV_05_MERKITÄ !! * @CODE@ merkitä:merki
-+Act:če INDPRSSG1 ;
-+Act:če INDPRSSG2 ;
-+Act:ččö INDPRSSG3_FRONT ;
-+Act:če INDPRSPL1_FRONT ;
-+Act:če INDPRSPL2_FRONT ;
-+Act: INDPRSPL3_täh ;
-+Act:čče INDPRSCONNEG ;
-+Act:č INDPRTSG1     ;
-+Act:č INDPRTSG2     ;
-+Act:čč INDPRTSG3     ;
-+Act:č INDPRTPL1_FRONT     ;
-+Act:č INDPRTPL2_FRONT     ;
-+Act: INDPRTPL3_ttih     ;
-+Act: INDPRTCONNEG_nnyh	   ;
-+Act: INDPRTCONNEGPL3_tty	   ;
-+Act:čč CONDPRS_IS_FRONT ;
-+Act: CONDPRSPL3_ttäs ;
-+Act: CONDPRT_nnys ;
-+Act: CONDPRTPL3_tännys ;
-+Act: POT_nnE_FRONT ;
-+Act: POTPL3_tänneh ;
-+Act: IMPRT_kkä ;
-+Act: IMPRTPL3_ttähes ;
-
-:čči ACT-PRSPRC_PEZII ;
- ACT-PRFPRC_nnyH ;
- PSS-PRSPRC_ttävy ;
- PSS-PRFPRC_tty ;
-
-:čče M-INF_FRONT	      ;
-+Inf:%>t%{aä%} K ;
-
-
 !! ### REFLEXIVE CONJUGATION
 LEXICON VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK_
  VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK ;
@@ -1285,7 +1113,7 @@ LEXICON VR_01-Harm-Neutr-SHORTSTEM-USUALLY-WEAK_
 
 
 !! HOW WILL THESE WORK
-! ACT-PRSPRC_OSTAI ;
+! ACT-PRSPRC_PEZII ;
 ! PSS-PRSPRC_EttAvU ;
 ! ACT-PRFPRC_nUH ;
 ! PSS-PRFPRC_EttU ;
@@ -1333,7 +1161,7 @@ LEXICON VR_01-BACK-SHORTSTEM-USUALLY-WEAK_
 
 
 !! HOW WILL THESE WORK
-! ACT-PRSPRC_OSTAI ;
+! ACT-PRSPRC_PEZII ;
 ! PSS-PRSPRC_EttAvU ;
 ! ACT-PRFPRC_nUH ;
 ! PSS-PRFPRC_EttU ;
@@ -1378,7 +1206,7 @@ LEXICON VR_01-FRONT-SHORTSTEM-USUALLY-WEAK_
 
 
 !! HOW WILL THESE WORK
-! ACT-PRSPRC_OSTAI ;
+! ACT-PRSPRC_PEZII ;
 ! PSS-PRSPRC_EttAvU ;
 ! ACT-PRFPRC_nUH ;
 ! PSS-PRFPRC_EttU ;
@@ -1541,13 +1369,6 @@ LEXICON INDPRSPL3_tAh
 +Ind+Prs+Pl3:%>t%{aä%}h K ;
 +Ind+Prs+ConNeg+Pl3:%>t%{aä%} K ;
 
-LEXICON INDPRSPL3_tah
-+Ind+Prs+Pl3:%>tah K ;
-+Ind+Prs+ConNeg+Pl3:%>ta K ;
-LEXICON INDPRSPL3_täh
-+Ind+Prs+Pl3:%>täh K ;
-+Ind+Prs+ConNeg+Pl3:%>tä K ;
-
 LEXICON INDPRSPL3_EtAh
 +Ind+Prs+Pl3:%^E1%>t%{aä%}h K ;
 +Ind+Prs+ConNeg+Pl3:%^E1%>t%{aä%} K ;
@@ -1671,8 +1492,6 @@ LEXICON INDPRTPL3_tih
 +Ind+Prt+Pl3:%>tih K ;
 !LEXICON INDPRTPL3_Etih
 !+Ind+Prt+Pl3:%^WGStem%^E1%>tih K ;
-LEXICON INDPRTPL3_ttih
-+Ind+Prt+Pl3:%>ttih K ;
 LEXICON INDPRTPL3_Ettih
 +Ind+Prt+Pl3:%^E1%>ttih K ;
 
@@ -1694,11 +1513,6 @@ LEXICON INDPRTCONNEGPL3_Dy
 
 LEXICON INDPRTCONNEGPL3_tU
 +Ind+Prt+ConNeg+Pl3:%>t%{uy%} K ;
-LEXICON INDPRTCONNEGPL3_ttu
-+Ind+Prt+ConNeg+Pl3:%>ttu K ;
-LEXICON INDPRTCONNEGPL3_tty
-+Ind+Prt+ConNeg+Pl3:%>tty K ;
-
 LEXICON INDPRTCONNEGPL3_EttU
 +Ind+Prt+ConNeg+Pl3:%^E1%>tt%{uy%} K ;
 !! ### INDICATIVE PRETERITE REFLEXIVE
@@ -1794,15 +1608,6 @@ LEXICON CONDPRS_IS_BACK
 +Cond+Prs+Pl1:%>izimmo K ;
 +Cond+Prs+Pl2:%>izitto K ;
 +Cond+Prs+ConNeg:%>is K ;
-LEXICON CONDPRS_IS_FRONT
-+Cond+Prs+Sg1:%>izin K ;
-+Cond+Prs+Sg2:%>izit K ;
-+Cond+Prs+Sg3:%>is K ;
-+Use/NG+Cond+Prs+Sg3:%>iz K ; ! rare in text: oliz 7, pidäz 5 (olis 1348)
-+Cond+Prs+Pl1:%>izimmö K ;
-+Cond+Prs+Pl2:%>izittö K ;
-+Cond+Prs+ConNeg:%>is K ;
-
 LEXICON CONDPRS_S
 +Cond+Prs+Sg1:%>zin K ;
 +Cond+Prs+Sg2:%>zit K ;
@@ -1852,13 +1657,6 @@ LEXICON CONDPRSPL3_Däs
 LEXICON CONDPRSPL3_tAs
 +Cond+Prs+Pl3:%>t%{aä%}s K ;
 +Cond+Prs+ConNeg+Pl3:%>t%{aä%}s K ;
-LEXICON CONDPRSPL3_ttas
-+Cond+Prs+Pl3:%>ttas K ;
-+Cond+Prs+ConNeg+Pl3:%>ttas K ;
-LEXICON CONDPRSPL3_ttäs
-+Cond+Prs+Pl3:%>ttäs K ;
-+Cond+Prs+ConNeg+Pl3:%>ttäs K ;
-
 LEXICON CONDPRSPL3_EttAs
 +Cond+Prs+Pl3:%^E1%>tt%{aä%}s K ;
 +Cond+Prs+ConNeg+Pl3:%^E1%>tt%{aä%}s K ;
@@ -1938,14 +1736,6 @@ LEXICON CONDPRT_nUs
 +Cond+Prt+Pl1:%>%{lnrs%}%{uy%}%^WGStem%>zimm%{oö%} K ;
 +Cond+Prt+Pl2:%>%{lnrs%}%{uy%}%^WGStem%>zitt%{oö%} K ;
 +Cond+Prt+ConNeg:%>%{lnrs%}%{uy%}%^WGStem%>s K ;
-LEXICON CONDPRT_nus
-+Cond+Prt+Sg1:%>%{lnrs%}u%^WGStem%>zin K ;
-+Cond+Prt+Sg2:%>%{lnrs%}u%^WGStem%>zit K ;
-+Cond+Prt+Sg3:%>%{lnrs%}u%^WGStem%>s K ;
-+Use/NG+Cond+Prt+Sg3:%>%{lnrs%}u%^WGStem%>z K ; ! none in text (-s 314: ollus, voinnus)
-+Cond+Prt+Pl1:%>%{lnrs%}u%^WGStem%>zimmo K ;
-+Cond+Prt+Pl2:%>%{lnrs%}u%^WGStem%>zitto K ;
-+Cond+Prt+ConNeg:%>%{lnrs%}u%^WGStem%>s K ;
 LEXICON CONDPRT_nnus
 +Cond+Prt+Sg1:%^WGStem%>n%{lnrs%}u%>zin K ;
 +Cond+Prt+Sg2:%^WGStem%>n%{lnrs%}u%>zit K ;
@@ -1980,19 +1770,9 @@ LEXICON CONDPRTPL3_DAnnUs
 LEXICON CONDPRTPL3_tAnnUs
 +Cond+Prt+Pl3:%^WGStem%>t%{aä%}n%{lnrs%}%{uy%}s K ;
 +Cond+Prt+ConNeg+Pl3:%^WGStem%>t%{aä%}n%{lnrs%}%{uy%}s K ;
-LEXICON CONDPRTPL3_tannus
-+Cond+Prt+Pl3:%^WGStem%>tan%{lnrs%}us K ;
-+Cond+Prt+ConNeg+Pl3:%^WGStem%>tan%{lnrs%}us K ;
-LEXICON CONDPRTPL3_tännys
-+Cond+Prt+Pl3:%^WGStem%>tän%{lnrs%}ys K ;
-+Cond+Prt+ConNeg+Pl3:%^WGStem%>tän%{lnrs%}ys K ;
-
 LEXICON CONDPRTPL3_EtAnnUs
 +Cond+Prt+Pl3:%^WGStem%^E1%>t%{aä%}n%{lnrs%}%{uy%}s K ;
 +Cond+Prt+ConNeg+Pl3:%^WGStem%^E1%>t%{aä%}n%{lnrs%}%{uy%}s K ;
-LEXICON CONDPRTPL3_Etannus
-+Cond+Prt+Pl3:%^WGStem%^E1%>tan%{lnrs%}us K ;
-+Cond+Prt+ConNeg+Pl3:%^WGStem%^E1%>tan%{lnrs%}us K ;
 LEXICON VR_CONDPRT_nUs
 +Rfl+Cond+Prt+Sg1:%>%{lnrs%}%{uy%}%^WGStem%>zimm%{oö%}s K ;
 +Rfl+Cond+Prt+Sg2:%>%{lnrs%}%{uy%}%^WGStem%>zitt%{oö%}s K ;
@@ -2048,13 +1828,6 @@ LEXICON POT_N
 +Pot+Pl1:%>%{lnrs%}emm%{oö%} K ;
 +Pot+Pl2:%>%{lnrs%}ett%{oö%} K ;
 +Pot+ConNeg:%>%{lnrs%}e K ;
-LEXICON POT_N_BACK
-+Pot+Sg1:%>n%^WGStemen K ;
-+Pot+Sg2:%>n%^WGStemet K ;
-+Pot+Sg3:%>n%^WGStemou K ;
-+Pot+Pl1:%>n%^WGStememmo K ;
-+Pot+Pl2:%>n%^WGStemetto K ;
-+Pot+ConNeg:%>n%^WGSteme K ;
 LEXICON POT_nnE_BACK
 +Pot+Sg1:%^WGStem%>nnen K ;
 +Pot+Sg2:%^WGStem%>nnet K ;
@@ -2095,19 +1868,9 @@ LEXICON POTPL3_Däneh
 LEXICON POTPL3_tAnneh
 +Pot+Pl3:%^WGStem%>t%{aä%}nneh K ;
 +Pot+ConNeg+Pl3:%^WGStem%>t%{aä%}nne K ;
-LEXICON POTPL3_tanneh
-+Pot+Pl3:%^WGStem%>tanneh K ;
-+Pot+ConNeg+Pl3:%^WGStem%>tanne K ;
-LEXICON POTPL3_tänneh
-+Pot+Pl3:%^WGStem%>tänneh K ;
-+Pot+ConNeg+Pl3:%^WGStem%>tänne K ;
-
 LEXICON POTPL3_EtAnneh
 +Pot+Pl3:%^WGStem%^E1%>t%{aä%}nneh K ;
 +Pot+ConNeg+Pl3:%^WGStem%^E1%>t%{aä%}nne K ;
-LEXICON POTPL3_Etanneh
-+Pot+Pl3:%^WGStem%^E1%>tanneh K ;
-+Pot+ConNeg+Pl3:%^WGStem%^E1%>tanne K ;
 LEXICON VR_POT_N
 +Rfl+Pot+Sg1:%>%{lnrs%}emm%{oö%}s K ;
 +Rfl+Pot+Sg2:%>%{lnrs%}ett%{oö%}s K ;
@@ -2235,25 +1998,6 @@ LEXICON IMPRT_kkA
 +Imprt+ConNeg+Pl1:%>kk%{aäuyiØ%}%{aä%}mm%{oö%} K ;
 +Imprt+ConNeg+Pl2:%>kk%{aäuyiØ%}%{aä%} K ;
 +Imprt+ConNeg+Pl2:%>kk%{aäuyiØ%}%{aä%}tt%{oö%} K ;
-LEXICON IMPRT_kka
-+Imprt+Sg3:%>kkah K ;
-+Imprt+Pl1:%>kkuammo K ;
-+Imprt+Pl2:%>kkua K ;
-+Imprt+Pl2:%>kkuatto K ;
-+Imprt+ConNeg+Sg3:%>kkah K ;
-+Imprt+ConNeg+Pl1:%>kkuammo K ;
-+Imprt+ConNeg+Pl2:%>kkua K ;
-+Imprt+ConNeg+Pl2:%>kkuatto K ;
-LEXICON IMPRT_kkä
-+Imprt+Sg3:%>kkäh K ;
-+Imprt+Pl1:%>kkiämmö K ;
-+Imprt+Pl2:%>kkiä K ;
-+Imprt+Pl2:%>kkiättö K ;
-+Imprt+ConNeg+Sg3:%>kkäh K ;
-+Imprt+ConNeg+Pl1:%>kkiämmö K ;
-+Imprt+ConNeg+Pl2:%>kkiä K ;
-+Imprt+ConNeg+Pl2:%>kkiättö K ;
-
 LEXICON IMPRTPL3_DAhes
 !! Plain d, not assimilated as in the present (pannah, tullah): pandahes, tuldahes, oldahes, mendähes (text: oldahes 17,
 !! mendähes 6, tuldahes 2, none with -ll-/-nn-; VR_IMPRTPL3_DAhes likewise).
@@ -2269,19 +2013,9 @@ LEXICON IMPRTPL3_Dähes
 LEXICON IMPRTPL3_tAhes
 +Imprt+Pl3:%>t%{aä%}hes K ;
 +Imprt+ConNeg+Pl3:%>t%{aä%}hes K ;
-LEXICON IMPRTPL3_ttahes
-+Imprt+Pl3:%^WGStem%>ttahes K ;
-+Imprt+ConNeg+Pl3:%^WGStem%>ttahes K ;
-LEXICON IMPRTPL3_ttähes
-+Imprt+Pl3:%^WGStem%>ttähes K ;
-+Imprt+ConNeg+Pl3:%^WGStem%>ttähes K ;
-
 LEXICON IMPRTPL3_EttAhes
 +Imprt+Pl3:%^WGStem%^E1%>tt%{aä%}hes K ;
 +Imprt+ConNeg+Pl3:%^WGStem%^E1%>tt%{aä%}hes K ;
-LEXICON IMPRTPL3_Ettahes
-+Imprt+Pl3:%^WGStem%^E1%>ttahes K ;
-+Imprt+ConNeg+Pl3:%^WGStem%^E1%>ttahes K ;
 !! ### IMPERATIVE REFLEXIVE
 LEXICON VR_IMPRT_kkA
 +Rfl+Imprt+Sg3:%>kk%{aä%}hes K ;
@@ -2352,11 +2086,11 @@ LEXICON VR_IMPRTPL3_Ettähes
 !LEXICON  ACT-PRSPRC_IU
 !+Act+PrsPrc:%>%{ijPRC%} NMN_OSTAI ;
 
-LEXICON  ACT-PRSPRC_OSTAI
-+Act+PrsPrc:%>%{ijPRC%} NMN_OSTAI ;
-
 LEXICON  ACT-PRSPRC_PEZII
+!! present participle of two-stem and -ija verbs, back and front alike (2026-12-09): -ii, -ijan/-ijän, plural -ijoi-/-ijöi-
+!! (arvostelijoin 44, ajattelijoi 19, pagizijat 90 in text); replaces ACT-PRSPRC_OSTAI, whose plural cases were missing
 +Act+PrsPrc:%>%{ijPRC%} NMN_PEZII ;
++Act+PrsPrc+Use/NG+Sg+Nom:%>%{ijPRC%}%{uy%} K ; ! tuliju 2, kävelijy 1
 
 LEXICON  ACT-PRSPRC_KANDAI
 !! -ai / -äi / -uaju participle of a- and ä-stem verbs (ottai, käyttäi / käyttäjy, käyttäjän, käyttäjii; avuaju),
@@ -2383,19 +2117,9 @@ LEXICON  PSS-PRSPRC_tAvU
 LEXICON  PSS-PRSPRC_ttAvU
 +Pss+PrsPrc:%^WGStem%>tt%{aä%}v%{uy%} K     ;
 +Pss+PrsPrc:%^WGStem%>tt%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY  ;
-LEXICON  PSS-PRSPRC_ttavu
-+Pss+PrsPrc:%^WGStem%>ttavu K     ;
-+Pss+PrsPrc:%^WGStem%>ttava NMN_KOIRU/PÄIVY  ;
-LEXICON  PSS-PRSPRC_ttävy
-+Pss+PrsPrc:%^WGStem%>ttävy K	;
-+Pss+PrsPrc:%^WGStem%>ttävä NMN_KOIRU/PÄIVY	;
-
 LEXICON  PSS-PRSPRC_EttAvU
 +Pss+PrsPrc:%^WGStem%^E1%>tt%{aä%}v%{uy%} K	;
 +Pss+PrsPrc:%^WGStem%^E1%>tt%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY	;
-LEXICON  PSS-PRSPRC_Ettavu
-+Pss+PrsPrc:%^WGStem%^E1%>ttavu K ;
-+Pss+PrsPrc:%^WGStem%^E1%>ttava NMN_KOIRU/PÄIVY      ;
 LEXICON ACT-PRFPRC_nUH
 +Act+PrfPrc:%>%{lnrs%}%{uy%}h K ;
 +Act+PrfPrc+Err/Orth:%>%{lnrs%}%{uy%}t K ;
@@ -2404,10 +2128,6 @@ LEXICON ACT-PRFPRC_nUH
 +Act: CONDPRT_nUs ;
 +Act: POT_N ;
 
-LEXICON ACT-PRFPRC_nuH
-+Act+PrfPrc:%>%{lnrs%}uh K ;
-+Act+PrfPrc+Err/Orth:%>%{lnrs%}ut K ;
-+Act+PrfPrc:%>%{lnrs%}u NMN_TULLUH ;
 LEXICON ACT-PRFPRC_nnuH
 +Act+PrfPrc:%^WGStem%>nnuh K ;
 +Act+PrfPrc+Err/Orth:%^WGStem%>nnuh K ;
@@ -2431,23 +2151,10 @@ LEXICON  PSS-PRFPRC_DU
 LEXICON  PSS-PRFPRC_tU
 +Pss+PrfPrc:%>t%{uy%} K ;
 +Pss+PrfPrc:%>t%{uy%} NMN_LUGU/IDY ;
-LEXICON  PSS-PRFPRC_ttU
-+Pss+PrfPrc:%^WGStem%>tt%{uy%} K ;
-+Pss+PrfPrc:%^WGStem%>tt%{uy%} A_IDY ;
-LEXICON  PSS-PRFPRC_ttu
-+Pss+PrfPrc:%^WGStem%>ttu K ;
-+Pss+PrfPrc:%^WGStem%>ttu A_IDY ;
-LEXICON  PSS-PRFPRC_tty
-+Pss+PrfPrc:%^WGStem%>tty K ;
-+Pss+PrfPrc:%^WGStem%>tty A_IDY ;
-
 LEXICON  PSS-PRFPRC_EttU
 !! Weak grade, as in the text: otettu 301, annettu 330, pietty 262, opittu 37, luajittu 973 (strong forms 0-2).
 +Pss+PrfPrc:%^WGStem%^E1%>tt%{uy%} K ;
 +Pss+PrfPrc:%^WGStem%^E1%>tt%{uy%} A_IDY ;
-LEXICON  PSS-PRFPRC_Ettu
-+Pss+PrfPrc:%^WGStem%^E1%>ttu K ;
-+Pss+PrfPrc:%^WGStem%^E1%>ttu A_IDY ;
 LEXICON RCPRFPRC_nUHes
 +Rfl+PrfPrc:%>%{lnrs%}%{uy%}hes K ;
 !+Rfl+PrfPrc+Err/Orth:%>%{lnrs%}%{uy%}tes K ;
