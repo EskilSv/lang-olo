@@ -54,9 +54,6 @@ LEXICON N_LUBA !!≈ @CODE@ luba:luba
 LEXICON N_LUBA-PL
 :%{H%} NMN_LUBA-PL ;
 
-LEXICON N_KALA !!≈ @CODE@ kala:kala
-:%^NoGrad N_PADA ; ! as N_PADA without consonant gradation
-
 LEXICON N_KALA-SG
 :%^NoGrad N_PADA ; ! as N_PADA without consonant gradation
 
@@ -64,21 +61,6 @@ LEXICON N_KALA-PL
 :%^NoGrad%{H%} NMN_KALA-PL ;
 LEXICON N-HUM_KALA
 +Sem/Hum: NMN_KALA ;
-
-LEXICON N_OZA !!≈ @CODE@ oza:oza
-!! Gradation NA
-!! Harmony: Back
-!! stem final a changes to u in Sg Par
-!! stem final a changes to 0 before i in Pl stem
-!: ATTESTED-NOUN-STEM ; 
-	:%^NoGrad N_ARTELI-SG  ;
-	:%^NoGrad N_OZA-PL  ;
-
-LEXICON N_OZA-PL
-:%^NoGrad%{H%} NMN_OZA/SÄYNÄ-PL ;
-
-LEXICON N_HERY !!≈ @CODE@ hery:hery
-:%^NoGrad N_IDY ; ! as N_IDY without consonant gradation
 
 LEXICON N_HERY-SG
 :%^NoGrad N_IDY-SG ; ! as N_IDY-SG without consonant gradation
@@ -187,9 +169,6 @@ LEXICON N_MÄRGY-PL
 
 
 
-LEXICON N_HANGI !!≈ @CODE@ hangi:hang
-:%^NoGrad N_JOGI ; ! as N_JOGI without consonant gradation
-
 LEXICON N_HANGI-SG
 :%^NoGrad%{H%} NMN_HANGI/NIMI-SG ;
 
@@ -207,9 +186,6 @@ LEXICON N_MEČČY-PL
 :%{H%} NMN_MEČČY-PL ;
 
 
-LEXICON N_IŽÄNDY !!≈ @CODE@ ižändy:ižändä
-:%^NoGrad N_MÄRGY ; ! as N_MÄRGY without consonant gradation
-
 LEXICON N_IŽÄNDY-SG
 :%^NoGrad%{H%} NMN_IŽÄNDY-SG	;
 
@@ -224,19 +200,6 @@ LEXICON N_LATE !!≈ @CODE@ late:latte
 	N_BEMMEL-PL	;
 LEXICON N_LATE-SG
 :%{H%}	NMN_LATE/SIVE-SG	;
-
-LEXICON N_KONDII !!≈ @CODE@ kondii:kondi
-!! Gradation NA
-!! Harmony: Back
-!:i ATTESTED-NOUN-STEM ;
-        :%^NoGrad N_KONDII-SG ;
-        :%^NoGrad N_KONDII-PL ;
-
-LEXICON N_KONDII-SG
-:%^NoGrad%{H%} NMN_KONDII/STIPENDII-SG        ;
-
-LEXICON N_KONDII-PL
-:%{H%} NMN_KONDII/STIPENDII-PL        ;
 
 LEXICON N_JÄNÖI !!≈ @CODE@ jänöi:jänöi
 !! Gradation No
@@ -405,14 +368,6 @@ LEXICON  N_AVUAJU !!≈ @CODE@ kuvuaju:kuvua
  :%^NoGrad N_KANDAI-SG ;
  :%^NoGrad N_KANDAI-PL ;
 
-LEXICON N_PAGIZII !!≈ @CODE@ pagizii:pagizi
-!! Gradation NA
-!! Harmony: Back
-!:i ATTESTED-NOUN-STEM ;
- :%^NoGrad N_PAGIZII-SG ;
- :%^NoGrad N_PAGIZII-PL ;
-LEXICON N_PAGIZII-SG !!≈ @CODE@ 
-:%{H%}%>%{ijPRC%} NMN_PAGIZII-SG ;
 LEXICON N_PAGIZII-PL !!≈ @CODE@ 
 :%^NoGrad%{H%}%>%{ijPRC%} NMN_PAGIZII-PL ;
 
@@ -516,9 +471,6 @@ LEXICON N_RUIS !!≈ @CODE@ ruis:ru
 !! ruis rugehen ruistu, rais ragehen raistu (VepKar; text ruistu 31, rugehen 13)
 	:%^NoGrad%{H%} NMN_RUIS-SG	;
 	:%^NoGrad%{H%} NMN_RUIS-PL	;
-
-LEXICON N_PEREH !!≈ @CODE@ pereh:pereh
-:%^NoGrad N_HUIKEH ; ! as N_HUIKEH without consonant gradation
 
 LEXICON N_PEREH-SG
 :%^NoGrad%{H%}	NMN_PENGER-SG	;
@@ -1357,7 +1309,6 @@ LEXICON NMN_KALA-PL
 LEXICON NMN_LUBA-PL
 :%^WGStem PLNOMSUF-USUALLY-WEAK ; ! luvat
 :%^RmVow%>i PL-GEN/COM/APRSUF_EN ; ! lubien, sobien, bobien (text 4, 37, 11)
-+Use/NG:%^RmVow%>i%^WGStem PL-GEN/COM/APRSUF_EN ; ! luvien (VepKar; not in text)
 :%^RmVow%>i PLPARSUF_i ; ! lubii
 :%^RmVow%>i%^WGStem PLINSSUF ; ! luvin
 @D.Num.Sg@+Pl:@D.Num.Sg@%^RmVow%>i%^WGStem OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ; ! luvis, luvil

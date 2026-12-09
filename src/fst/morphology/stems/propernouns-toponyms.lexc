@@ -107,7 +107,7 @@ Karhumägi+N+Prop:Karhu#mäg N_JOGI  "Karhumäki" ;
 Kesarii+N+Prop:Kesari PROP_KONDII  "Kesarea" ;
 Kipru+N+Prop:Kipra N_KNIIGU  "Kypros" ;
 Kipru-suari+N+Prop:Kipru-suar PROP_SUARI  "Kyproksen saari" ;
-Kondupohju+N+Prop:Kondu#pohja N_IŽÄNDY  "Kontupohja" ;
+Kondupohju+N+Prop:Kondu#pohja N_MÄRGY  "Kontupohja" ;
 Korei+N+Prop:Kore N_LIBEI  "Korea" ;
 Kudimkar+N+Prop:Kudimkar PROP_KARJAL  "Kudymkar" ;
 Kuuba+N+Prop:Kuuba PRON_OZA  "Kuuba" ;
