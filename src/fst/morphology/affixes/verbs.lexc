@@ -23,6 +23,7 @@ LEXICON V-PROH !!≈ * **@CODE@** älä:äl
 +Neg+Imprt+Sg3:gäh K ;
 +Neg+Imprt+Pl1:giämmö K ;
 +Neg+Imprt+Pl2:giä K ;
++Neg+Imprt+Pl3:gähes K ; ! älgähes otattahes (Karelian in Grammars, Table 61: Markianova, Pyöli)
 !+Neg+Pl3:i K ;
 
 LEXICON V_OLLA !!≈ * **@CODE@** olla:o

@@ -47,7 +47,7 @@ LEXICON N_PADA-PL
 ! Alternative plural (+Use/NG), as Finnish omenia/omenoita: text has both types for some words of the class
 ! (2026-12-09 count over words with 3+ plural tokens: N_KNIIGU 26 of 416 both, N_AKKU 3/108, N_MÄRGY 21/185,
 ! N_PADA 4/65; N_LUBA 1/64 and no -oi word, so it has none). Remove where evidence says a class never has it.
-@D.Prop.on@+Use/NG:@D.Prop.on@%{H%} NMN_LUBA-PL-OBL ; ! vezii beside vezoi
+@D.Prop.on@@P.Alt.on@+Use/NG:@D.Prop.on@@P.Alt.on@%{H%} NMN_LUBA-PL-OBL ; ! vezii beside vezoi
 
 
 LEXICON N_LUBA !!≈ @CODE@ luba:luba
@@ -148,7 +148,7 @@ LEXICON N_AKKU-PL
 ! Alternative plural (+Use/NG), as Finnish omenia/omenoita: text has both types for some words of the class
 ! (2026-12-09 count over words with 3+ plural tokens: N_KNIIGU 26 of 416 both, N_AKKU 3/108, N_MÄRGY 21/185,
 ! N_PADA 4/65; N_LUBA 1/64 and no -oi word, so it has none). Remove where evidence says a class never has it.
-@D.Prop.on@+Use/NG:@D.Prop.on@%{H%} NMN_MÄRGY-PL-OBL ; ! kartii beside kartoi, kursii beside kursoi
+@D.Prop.on@@P.Alt.on@+Use/NG:@D.Prop.on@@P.Alt.on@%{H%} NMN_MÄRGY-PL-OBL ; ! kartii beside kartoi, kursii beside kursoi
 
 LEXICON N_KNIIGU !!≈ @CODE@ kniigu:kniiga
 :%^NoGrad N_AKKU ; ! as N_AKKU without consonant gradation
@@ -175,7 +175,7 @@ LEXICON N_MÄRGY-PL
 ! Alternative plural (+Use/NG), as Finnish omenia/omenoita: text has both types for some words of the class
 ! (2026-12-09 count over words with 3+ plural tokens: N_KNIIGU 26 of 416 both, N_AKKU 3/108, N_MÄRGY 21/185,
 ! N_PADA 4/65; N_LUBA 1/64 and no -oi word, so it has none). Remove where evidence says a class never has it.
-@D.Prop.on@+Use/NG:@D.Prop.on@%{H%} NMN_AKKU-PL-OBL-ALT ; ! ohjelmoi beside ohjelmii, ižändöi beside ižändii
+@D.Prop.on@@P.Alt.on@+Use/NG:@D.Prop.on@@P.Alt.on@%{H%} NMN_AKKU-PL-OBL-ALT ; ! ohjelmoi beside ohjelmii, ižändöi beside ižändii
 
 
 
@@ -2036,6 +2036,7 @@ LEXICON SGPARSUF_O
 
 !! ### Plural suffixes
 LEXICON PL-GEN/COM/APRSUF_EN
+@D.Num.Sg@@D.Alt.on@+Use/NG+Pl+Com:@D.Num.Sg@@D.Alt.on@%^G%>nneh K ; ! -inneh on the plural stem, the standard plural comitative in Markianova and Pyöli (Karelian in Grammars, Table 38: lapsinneh, heboloinneh); text has the -nke type 2719 times, -nneh 47 (perehinneh 27)
 @D.Num.Sg@+Pl+Gen:@D.Num.Sg@%^GS%>en K ;
 @D.Num.Sg@+Pl+Com:@D.Num.Sg@%^GS%>enke K ;
 @D.Num.Sg@+Pl+Apr:@D.Num.Sg@%^GS%>ell%{uy%}%{oö%} K ;
@@ -2043,6 +2044,7 @@ LEXICON PL-GEN/COM/APRSUF_EN
 LEXICON PL-GEN/COM/APRSUF_OIN !!= the -oi plural of a/ä-stems (akkoin, kaloin). Text, N_AKKU words:
 !! genitive both grades (pruazniekkoin 35 / pruazniekoin 27, virguniekkoin 21 / virguniekoin 37; strong as in the
 !! old *-oiden, cf. Finnish jalkoin), comitative mostly weak (-oinke weak 48, strong 10).
+@D.Num.Sg@@D.Alt.on@+Use/NG+Pl+Com:@D.Num.Sg@@D.Alt.on@%^G%>nneh K ; ! -inneh on the plural stem, the standard plural comitative in Markianova and Pyöli (Karelian in Grammars, Table 38: lapsinneh, heboloinneh); text has the -nke type 2719 times, -nneh 47 (perehinneh 27)
 @D.Num.Sg@+Pl+Gen:@D.Num.Sg@%^GS%>n K ;
 @D.Num.Sg@+Use/NG+Pl+Gen:@D.Num.Sg@%^GW%>n K ;
 @D.Num.Sg@+Pl+Com:@D.Num.Sg@%^GW%>nke K ;
@@ -2050,6 +2052,7 @@ LEXICON PL-GEN/COM/APRSUF_OIN !!= the -oi plural of a/ä-stems (akkoin, kaloin).
 @D.Num.Sg@+Pl+Apr:@D.Num.Sg@%^GS%>ll%{uy%}%{oö%} K ;
 
 LEXICON PL-GEN/COM/APRSUF_N
+@D.Num.Sg@@D.Alt.on@+Use/NG+Pl+Com:@D.Num.Sg@@D.Alt.on@%^G%>nneh K ; ! -inneh on the plural stem, the standard plural comitative in Markianova and Pyöli (Karelian in Grammars, Table 38: lapsinneh, heboloinneh); text has the -nke type 2719 times, -nneh 47 (perehinneh 27)
 @D.Num.Sg@+Pl+Gen:@D.Num.Sg@%^GS%>n K ;
 @D.Num.Sg@+Pl+Com:@D.Num.Sg@%^GS%>nke K ;
 @D.Num.Sg@+Pl+Apr:@D.Num.Sg@%^GS%>ll%{uy%}%{oö%} K ;

@@ -660,6 +660,8 @@ E1   !!≈ * @CODE@
  @C.Num@            !!≈ |  **@CODE@** | cleared at the compound boundary
  @P.Prop.on@        !!≈ |  **@CODE@** | proper noun (set where Root enters the proper-noun lexicons)
  @D.Prop.on@        !!≈ |  **@CODE@** | on alternative common-noun forms (+Use/NG plurals): not for proper nouns
+ @P.Alt.on@         !!≈ |  **@CODE@** | set on a class's alternative plural (+Use/NG)
+ @D.Alt.on@         !!≈ |  **@CODE@** | on +Use/NG endings: not inside an alternative plural, so a form has one +Use/NG
 !! 
 !! For languages that allow compounding, the following flag diacritics are needed
 !! to control position-based compounding restrictions for nominals. Their use is
