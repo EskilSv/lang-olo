@@ -77,7 +77,7 @@ LEXICON V_OLLA_01 !!≈ * **@CODE@** olla:o
 
 LEXICON V_KANDUA !!≈ * **@CODE@** kandua:kanda
 !! Back Vowel
-:%{H%} V_KANDUA_01 ;
+:%{H%} V1_A_SHORT_O ;
 LEXICON V_KANDUA_01 !!≈ * **@CODE@** kandua:kanda
 !! Gradation Yes
 :%^WGStem  V-VV_01_Harm-Neutr_USUALLY-WEAK ;
@@ -120,7 +120,7 @@ INF_A ;
 
 LEXICON V_HEITTIÄ !!≈ * **@CODE@** heittä:heittä
 !! Front vowel
-:%{H%} V_OTTUA/HEITTIÄ_01 ;
+:%{H%} V1_A_SHORT ;
 
 LEXICON V_TIEDIÄ !!≈ * **@CODE@** tiediä:ti
 !! Front vowel
@@ -153,7 +153,8 @@ LEXICON  V_PIDIÄ !!≈ * **@CODE@** pidiä:pidä
 
 LEXICON V_ALENDUA !!≈ * **@CODE@** alendua:alenda
 !! Harmony: Back
-:%{H%} V_ALENDUA/ELLENDIÄ_01 ;
+! = V1_A_LONG without gradation (alendan, alendannus; VepKar) (2026-12-09)
+:%^NoGrad%{H%} V1_A_LONG ;
 
 LEXICON V_ALENDUA/ELLENDIÄ_01 !!≈ * **@CODE@** ellendiä:ellendä alendua:alenda
 !! Gradation No
@@ -166,7 +167,7 @@ INF_A ;
 
 LEXICON V_LIIKUTTUA !!≈ * **@CODE@** liikuttua:liikutta
 !! Harmony: Back
-:%{H%} V_LIIKUTTUA/MENETTIÄ_01 ;
+:%{H%} V1_A_LONG ;
 
 LEXICON V_LIIKUTTUA/MENETTIÄ_01 !!≈ * **@CODE@** liikuttua:liikutta, menettiä:menettä
 !! Gradation YES
@@ -666,15 +667,22 @@ LEXICON V_JUOSTA_01 !!≈ * **@CODE@** juosta:juo
 
 LEXICON V_JUOSTA_VOWEL
 :%>e VB_VOWEL ;
+:e M-INF ;
 +Act:%>o INDPRSSG3_BACK ;
 : VB_PAST ;
++Act: INDPRTSG3 ;
 +Act: CONDPRS_IS_BACK ;
 :i ACT-PRSPRC_OSTAI ;
 
 LEXICON V_JUOSTA_CONSONANT
 : VB_N ;
-: VB_PASSIVE ;
+:%>%{dtlnr%} VB_PASS_PRS ;
+:%>d VB_PASS ;
+:%>d VB_PASS_NN ;
 : VB_IMPRT ;
++Inf:%>%{dtlnr%}%{aä%} K ;
++Ger+Temp:%>%{dtlnr%}es K ;
++Ger+Manner:%>%{dtlnr%}en K ;
 
 LEXICON V_NÄHTÄ !!≈ * **@CODE@** nähtä:nä
 :%{H%} V_NÄHTÄ_01 ;
@@ -1089,19 +1097,82 @@ LEXICON V-VV_03_Harm-Neutr !!≈ * **@CODE@** tulla:tul
 LEXICON V-VV_03_Harm-Neutr_VOWEL-STEM
 ! vowel stem (pez-e-, tul-e-) and past stem; the rest is in the shared blocks VB_* below
 :%^VOICEe VB_VOWEL ;
+:%^VOICEe M-INF ;
 +Act:%^VOICE%{oö%} INDPRSSG3 ;
 :%^VOICE VB_PAST ;
++Act:%^VOICE INDPRTSG3 ;
 +Act:%^VOICE CONDPRS_IS ;
 :%^VOICEi ACT-PRSPRC_OSTAI ;
 +Inf:%^WGStem%>%{lnrs%}%{aä%}%^WGStem K ; ! Trond
 +Use/NG+Inf:%^WGStem%>tä K ;
 
 LEXICON  V-VV_03_Harm-Neutr_CONSONANT-STEM
-! consonant stem, weak grade (the syllable closes): pes-, tul-, pais-
+! consonant stem, weak grade (the syllable closes): pes-, tul-, pais-; linking consonant {dtlnr} / d
 :%^WGStem VB_N ;
-:%^WGStem VB_PASSIVE ;
+:%^WGStem%>%{dtlnr%} VB_PASS_PRS ;
+:%^WGStem%>d VB_PASS ;
+:%^WGStem%>d VB_PASS_NN ;
 :%^WGStem VB_IMPRT ;
++Inf:%^WGStem%>%{dtlnr%}%{aä%} K ;
++Ger+Temp:%^WGStem%>%{dtlnr%}es K ;
++Ger+Manner:%^WGStem%>%{dtlnr%}en K ; ! ollen 38, paisten 20, pannen 7 in text
 
+LEXICON V1_A_SHORT
+! One-stem verbs, a/ä stem of two syllables, past with the stem vowel lost: ottua otti, heittiä heitti (Kotus-style
+! group; 2026-12-09 from VepKar and text on the shared blocks)
+ V1_A_SHORT_CORE ;
++Act:%^RmVow INDPRTSG3 ;
+:%^WGStem%^RmVow VB_PAST ;
+
+LEXICON V1_A_SHORT_O
+! the same with past a > o: kandua kandoi, kannoin
+ V1_A_SHORT_CORE ;
++Act:%^A2O INDPRTSG3 ;
+:%^WGStem%^A2O VB_PAST ;
+
+LEXICON V1_A_SHORT_CORE
+! two syllables: n-forms with n and the strong grade (ottanus, kandanuh), passive potential t + nn (kannetanneh);
+! weak: present 1st/2nd persons, passive (otan, otetah, otettih); strong: present 3sg, conditional, 3rd infinitive
+:%^WGStem VB_VOWEL ;
++Act: INDPRSSG3 ;
+: M-INF ;
++Use/NG+Act: INDPRTSG3 ; ! past -ai: andai 19, ottai 6 in text (andoi 759, otti 817)
++Act: CONDPRS_S ;
+ ACT-PRSPRC_KANDAI ;
+: VB_N ;
+:%^WGStem%^E1%>t VB_PASS_PRS ;
+:%^WGStem%^E1%>tt VB_PASS ;
+:%^WGStem%^E1%>t VB_PASS_NN ;
+:%^WGStemk VB_IMPRT ;
++Use/NG:k VB_IMPRT ; ! strong imperative (VepKar ottakkua; text otakkua 37, ottakkua 19)
+ INF_A ;
+ GER_jen ;
+ GER-TEMP_jes ;
+
+LEXICON V1_A_LONG
+! One-stem verbs, a/ä stem of three or more syllables (Kotus-style group; rewritten 2026-12-09 from VepKar's tables
+! and text on the shared blocks). Weak grade where VepKar has it: present 1st/2nd persons, past 1st/2nd persons,
+! n-forms (nn after the long stem: ozutannus), passive. Strong: present 3sg, past 3sg, conditional, 3rd infinitive.
+! ozuttua: ozutan, ozuttau, ozutetah; ozutin, ozutti (ozuttai in text); ozuttas; ozutannou, ozutannus, ozutannuh;
+! ozutettih, ozutettu, ozutettaneh; ozutakkah (text; VepKar ozuttakkah, +Use/NG); ozuttamah, ozuttajen.
+:%^WGStem VB_VOWEL ;
++Act: INDPRSSG3 ;
+: M-INF ;
++Act:%^RmVow INDPRTSG3 ;
++Act: INDPRTSG3 ; ! past -ai: lapsestai, ahnastai (common in text, not in VepKar's standard tables)
+:%^WGStem%^RmVow VB_PAST ;
++Act: CONDPRS_S ;
+ ACT-PRSPRC_KANDAI ;
+:%^WGStemn VB_N ;
++Use/NG: VB_N ; ! strong n-forms: vaikuttanuh 6, kirjuttanuh 5 in text (VepKar weak: vaikutannuh)
+:%^WGStem%^E1%>t VB_PASS_PRS ;
+:%^WGStem%^E1%>tt VB_PASS ;
+:%^WGStem%^E1%>tt VB_PASS_N ;
+:%^WGStemk VB_IMPRT ;
++Use/NG:k VB_IMPRT ; ! strong imperative (VepKar; text ozuttakkua 3 vs ozutakkua 47)
+ INF_A ;
+ GER_jen ;
+ GER-TEMP_jes ;
 
 ! ===================================================================================================================
 ! Shared verb ending blocks (2026-12-09). A class supplies a stem and continues to a block; the endings are written
@@ -1110,49 +1181,65 @@ LEXICON  V-VV_03_Harm-Neutr_CONSONANT-STEM
 ! ===================================================================================================================
 
 LEXICON VB_VOWEL
-! vowel stem: present 1st/2nd persons, connegative (= imperative 2sg), 3rd infinitive: tule-n, tule-t, tule-mmo,
-! tule-tto, tule, tule-mah
+! vowel stem: present 1st/2nd persons, connegative (= imperative 2sg): tule-n, tule-t, tule-mmo, tule-tto, tule;
+! kanna-n (one-stem verbs give the weak stem)
 +Act: INDPRSSG1 ;
 +Act: INDPRSSG2 ;
 +Act: INDPRSPL1 ;
 +Act: INDPRSPL2 ;
 +Act: INDPRSCONNEG ;
-: M-INF ;
 
 LEXICON VB_PAST
-! past stem (the -i- is in the endings): tuli-n, tuli-t, tuli, tuli-mmo, tuli-tto
+! past stem, 1st and 2nd persons (the -i- is in the endings): tuli-n, tuli-t, tuli-mmo, tuli-tto (3sg is the class's)
 +Act: INDPRTSG1 ;
 +Act: INDPRTSG2 ;
-+Act: INDPRTSG3 ;
 +Act: INDPRTPL1 ;
 +Act: INDPRTPL2 ;
 
 LEXICON VB_N
-! n-forms on the consonant stem, the n assimilating after l, r, s: potential tul-len, conditional past tul-lus,
-! active past participle tul-luh, past connegative
+! n-forms: potential, conditional past, active past participle, past connegative. {lnrs} assimilates to the stem's
+! last consonant: tul-len, pes-sys; after a vowel it is n: kanda-nus; a class with nn adds the first n: ozutan-nus
 +Act: POT_N ;
 +Act: CONDPRT_nUs ;
 +Act: INDPRTCONNEG_nUh ;
 : ACT-PRFPRC_nUH ;
 
-LEXICON VB_PASSIVE
-! passive stem = consonant stem + d/t/l/n/r: tul-dih, tul-du, tul-das, tul-dannus, tul-danneh, tul-dahes, tul-davu;
-! present 3pl tul-lah, pais-tah; 1st infinitive tul-la, 2nd infinitive tul-les
-+Act: INDPRSPL3_DAh ;
-+Act: INDPRTPL3_dih ;
-+Act: INDPRTCONNEGPL3_DU ;
-+Act: CONDPRSPL3_DAs ;
-+Act: CONDPRTPL3_DAnnUs ;
-+Act: POTPL3_DAnneh ;
-+Act: IMPRTPL3_DAhes ;
-: PSS-PRSPRC_DAvU ;
-: PSS-PRFPRC_DU ;
-+Inf:%>%{dtlnr%}%{aä%} K ;
-+Ger+Temp:%>%{dtlnr%}es K ;
-+Ger+Manner:%>%{dtlnr%}en K ; ! ollen 38, paisten 20, pannen 7 in text
+LEXICON VB_PASS_PRS
+! passive present / present 3pl, after the class's linking consonant: tul-l-ah, pes-t-äh, kanne-t-ah
++Act+Ind+Prs+Pl3:%{aä%}h K ;
++Act+Ind+Prs+ConNeg+Pl3:%{aä%} K ;
+
+LEXICON VB_PASS
+! other passive forms, after the class's linking consonant: tul-d-ih, tul-d-u, tul-d-as, tul-d-ahes, tul-d-avu;
+! kanne-tt-ih, kanne-tt-u (tuldu 141 in text, tullu 2)
++Act+Ind+Prt+Pl3:ih K ;
++Act+Ind+Prt+ConNeg+Pl3:%{uy%} K ;
++Act+Cond+Prs+Pl3:%{aä%}s K ;
++Act+Cond+Prs+ConNeg+Pl3:%{aä%}s K ;
++Act+Imprt+Pl3:%{aä%}hes K ;
++Act+Imprt+ConNeg+Pl3:%{aä%}hes K ;
++Pss+PrsPrc:%{aä%}v%{uy%} K ;
++Pss+PrsPrc:%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY ;
++Pss+PrfPrc:%{uy%} K ;
++Pss+PrfPrc:%{uy%} A_IDY ;
+
+LEXICON VB_PASS_NN
+! passive potential and conditional past with nn: kanne-t-anneh, kanne-t-annus (two-syllable one-stem verbs); two-stem
+! verbs too, where twolc drops one n after l, n, r: tul-d-aneh, but pes-t-änneh
++Act+Pot+Pl3:%{aä%}nneh K ;
++Act+Pot+ConNeg+Pl3:%{aä%}nne K ;
++Act+Cond+Prt+Pl3:%{aä%}nn%{uy%}s K ;
++Act+Cond+Prt+ConNeg+Pl3:%{aä%}nn%{uy%}s K ;
+
+LEXICON VB_PASS_N
+! the same with n, after the rhythm's long consonant: ozute-tt-aneh, ozute-tt-anus (longer one-stem verbs)
++Act+Pot+Pl3:%{aä%}neh K ;
++Act+Pot+ConNeg+Pl3:%{aä%}ne K ;
++Act+Cond+Prt+Pl3:%{aä%}n%{uy%}s K ;
++Act+Cond+Prt+ConNeg+Pl3:%{aä%}n%{uy%}s K ;
 
 LEXICON VB_IMPRT
-! imperative 3sg, 1pl, 2pl: tul-gah, tul-guammo, tul-gua; pais-kua
+! imperative 3sg, 1pl, 2pl: tul-gah, pais-kua; one-stem verbs add k: kanda-k-kah
 +Act: IMPRT_GA ;
 
 LEXICON V-VV_KUULLA !!≈ * **@CODE@** kuulla:kuul
