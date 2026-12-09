@@ -193,9 +193,6 @@ LEXICON N_HANGI !!≈ @CODE@ hangi:hang
 LEXICON N_HANGI-SG
 :%^NoGrad%{H%} NMN_HANGI/NIMI-SG ;
 
-LEXICON N_HANGI-PL
-:%^NoGrad N_JOGI-PL ; ! as N_JOGI-PL without consonant gradation
-
 LEXICON N_YLE-SG
 :%^NoGrad%{H%} NMN_YLE-SG ;
 
@@ -227,19 +224,6 @@ LEXICON N_LATE !!≈ @CODE@ late:latte
 	N_BEMMEL-PL	;
 LEXICON N_LATE-SG
 :%{H%}	NMN_LATE/SIVE-SG	;
-
-LEXICON N_HARDIE !!≈ @CODE@ hardie:hardie
-!! Gradation NA
-!! Harmony: Back
-!: ATTESTED-NOUN-STEM ;
-        :%^NoGrad N_HARDIE-SG ;
-        :%^NoGrad N_HARDIE-PL ;
-
-LEXICON N_HARDIE-SG
-:%{H%} NMN_HARDIE-SG        ;
-
-LEXICON N_HARDIE-PL
-:%^NoGrad N_IDY-PL ; ! as N_IDY-PL without consonant gradation
 
 LEXICON N_KONDII !!≈ @CODE@ kondii:kondi
 !! Gradation NA
@@ -445,9 +429,6 @@ LEXICON N_HUOLETOI-SG
 LEXICON N_HUOLETOI-PL
 :%{H%} NMN_HUOLETOI/JIÄTÖI-PL ;
 
-
-LEXICON N_SAMMAL !!≈ @CODE@ sammal:sammal
-:%^NoGrad N_HUIKEH ; ! as N_HUIKEH without consonant gradation
 
 LEXICON N_VANUIN !!≈ @CODE@ vanuin:vanui
 !! Gradation Yes
@@ -705,12 +686,6 @@ LEXICON N_PESSYH-PL
 
 
 
-LEXICON N_BEMMEL !!≈ @CODE@ bemmel:bembel
-!! Gradation Yes
-!! Harmony: Front
-!:%^WGStem ATTESTED-NOUN-STEM ;
-    N_BEMMEL-SG        ;
-    N_BEMMEL-PL        ;
 LEXICON N_BEMMEL-SG
 :%{H%} NMN_BEMMEL-SG	;
 LEXICON N_BEMMEL-PL
@@ -744,40 +719,6 @@ LEXICON N_SIEMEN-SG
         N_BEMMEL-SG  ;
 LEXICON N_SIEMEN-PL
 :%^NoGrad N_JOGI-PL ; ! as N_JOGI-PL without consonant gradation
-
-LEXICON N_SALBOIN !!≈ @CODE@ salboin:salboi
-!! Gradation No
-!! Harmony: Back
-!:n ATTESTED-NOUN-STEM ;
-        :%^NoGrad N_SALBOIN-SG  ;
-        :%^NoGrad N_SALBOIN-PL  ;
-
-LEXICON N_SALBOIN-SG
-:%{H%} NMN_SALBOIN-SG ;
-
-LEXICON N_SALBOIN-PL
-:%^NoGrad%{H%} NMN_SALBOIN-PL ;
-
-
-!LEXICON N_ENIN !!≈ @CODE@ enin:eni
-!!! Gradation NA
-!!! Harmony: Front
-!:n ATTESTED-NOUN-STEM ;
-!        N_ENIN-SG  ;
-!        N_ENIN-PL  ;
-
-!LEXICON N_ENIN-SG
-!:%{H%} NMN_ENIN-SG ;
-
-!LEXICON N_ENIN-PL
-!:%{H%} NMN_ENIN-PL ;
-
-LEXICON N_PIENAR !!≈ @CODE@ pienar:piendar
-!! Gradation Yes
-!! Harmony: Back
-!:%^WGStem ATTESTED-NOUN-STEM ;
-        N_BEMMEL-SG  ;
-        N_HANGI-PL  ;
 
 LEXICON NMN_TUATTO-SG
 :%^A2O SGNOMSUF ;
