@@ -587,6 +587,8 @@ Multichar_Symbols
  %^G         !!≈ * **@CODE@**  case ending: grade from the syllable (weak if the ending closes it), see gradation.regex
  %^GW        !!≈ * **@CODE@**  case ending: always weak (-le, -ta, -či: old -lle, -tta, -tsi)
  %^GS        !!≈ * **@CODE@**  case ending: always strong (-h, -ssAh, plural -in: old -hen, -iden)
+ %^AltS      !!≈ * **@CODE@**  alternative grade (+Use/NG line): strong in place of the main line's grade, see gradation.regex
+ %^AltW      !!≈ * **@CODE@**  alternative grade (+Use/NG line): weak in place of the main line's grade
  %^NoGrad    !!≈ * **@CODE@**  stem or class without consonant gradation
  %^E1        !!≈ * **@CODE@**  causes a:e in kandua : kannettu
  %^SyllBound !!≈ * **@CODE@**  syllable boundary
@@ -662,6 +664,9 @@ E1   !!≈ * @CODE@
  @D.Prop.on@        !!≈ |  **@CODE@** | on alternative common-noun forms (+Use/NG plurals): not for proper nouns
  @P.Alt.on@         !!≈ |  **@CODE@** | set on a class's alternative plural (+Use/NG)
  @D.Alt.on@         !!≈ |  **@CODE@** | on +Use/NG endings: not inside an alternative plural, so a form has one +Use/NG
+ @P.ImprtS.on@      !!≈ |  **@CODE@** | verb class with a strong-grade imperative (V_PIDIÄ: pidäkkiä, vedäkkiä)
+ @D.ImprtS.on@      !!≈ |  **@CODE@** | the weak-grade imperative lines
+ @R.ImprtS.on@      !!≈ |  **@CODE@** | the strong-grade imperative lines
 !! 
 !! For languages that allow compounding, the following flag diacritics are needed
 !! to control position-based compounding restrictions for nominals. Their use is

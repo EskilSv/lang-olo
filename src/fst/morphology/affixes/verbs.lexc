@@ -114,46 +114,12 @@ LEXICON V_OTTUA/HEITTIÄ_01 !!≈ * **@CODE@** ottua:otta
 : ACT-PRFPRC_nUH ;!2025-09-05
 INF_A ;
 
-LEXICON V_OTTUA-SG3 !!≈ * **@CODE@** ottua:otta
-:%{H%}%^WGStem  V-VV_01_USUALLY-WEAK ;
-:%{H%}%^WGStem%^RmVow V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
-:%{H%}  V-VV_01_BACK_USUALLY-STRONG ;
-:%{H%}%^RmVow  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
-:%{H%}  INDPRSSG3_BACK ;
-:%{H%} INDPRSCONNEG ;
-:%{H%} INDPRTSG3 ;
-:%{H%} INDPRTCONNEG_nuh ;
 !+Inf:%{H%}%^A2U%>a K ;
 :%{H%} INF_A ;
-
-LEXICON V_OTTUA-3 !!≈ * **@CODE@** ottua:otta
-:%{H%}%^WGStem  V-VV_01_USUALLY-WEAK ;
-:%{H%}%^WGStem%^RmVow V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
-:%{H%}  V-VV_01_BACK_USUALLY-STRONG ;
-:%{H%}%^RmVow  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
-+Inf:%{H%}%^A2U%>a K ;
 
 LEXICON V_HEITTIÄ !!≈ * **@CODE@** heittä:heittä
 !! Front vowel
 :%{H%} V_OTTUA/HEITTIÄ_01 ;
-
-LEXICON V_HEITTIÄ-SG3 !!≈ * **@CODE@** heittä:heittä
-:%{H%}%^WGStem V-VV_01_USUALLY-WEAK ;
-:%{H%}%^WGStem%^RmVow V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
-:%{H%} V-VV_01_FRONT_USUALLY-STRONG ;
-:%{H%}%^RmVow  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
-:%{H%}  INDPRSSG3_FRONT ;
-:%{H%} INDPRSCONNEG ;
-:%{H%} INDPRTSG3 ;
-:%{H%} INDPRTCONNEG_nUh ;
-+Inf:%{H%}%^Ä2I%>ä K ;
-
-LEXICON V_HEITTIÄ-3 !!≈ * **@CODE@** heittä:tiedä
-:%{H%}%^WGStem V-VV_01_USUALLY-WEAK ;
-:%{H%}%^WGStem%^RmVow V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
-:%{H%} V-VV_01_FRONT_USUALLY-STRONG ;
-:%{H%}%^RmVow  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
-+Inf:%{H%}%^Ä2I%>ä K ;
 
 LEXICON V_TIEDIÄ !!≈ * **@CODE@** tiediä:ti
 !! Front vowel
@@ -178,25 +144,8 @@ LEXICON VR_TIEDIÄ_01
 :edä INF-RC_Akseh ;
 
 LEXICON  V_PIDIÄ !!≈ * **@CODE@** pidiä:pidä
-!! Gradation Yes
-!! Front vowel
-:%{H%} V_PIDIÄ_01 ;
-LEXICON  V_PIDIÄ_01 !!≈ * **@CODE@** pidiä:pidä
-:%^WGStem V-VV_01_USUALLY-WEAK ;
-:%^WGStem%^RmVow V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
-: V-VV_01_FRONT_USUALLY-STRONG ;
-:%^RmVow  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
-INF_A ;
-
-LEXICON  V_PIDIÄ-SG3 !!≈ * **@CODE@** pidiä:pidä
-:%{H%} V_PIDIÄ-SG3_01 ;
-LEXICON  V_PIDIÄ-SG3_01 !!≈ * **@CODE@** pidiä:pidä
-:%^WGStem V-VV_01_USUALLY-WEAK ;
-:%^WGStem%^RmVow V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
-: V-VV_01_FRONT_USUALLY-STRONG ;
-:%^RmVow  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
-+Inf:%^Ä2I%>ä K ;
-
+!! As V_HEITTIÄ, with the strong grade in the imperative (pidäkkiä, vedäkkiä; d:Ø verbs)
+@P.ImprtS.on@:@P.ImprtS.on@%{H%} V_OTTUA/HEITTIÄ_01 ;
 ! V_VEDIÄ vien, vedäy, vietäh
 
 !! -ua/iä polysyllabic stem
@@ -244,6 +193,7 @@ INF_A ;
 +Act:%^WGStem POTPL3_Etanneh ;
 
 +Act:%^WGStem IMPRT_kka ;
++Act+Use/NG:%^WGStem%^AltS IMPRT_kka ; ! strong as an alternative (kirjuttakkua 3, ozuttakkua 3; weak kirjutakkua 10)
 +Act:%^WGStem IMPRTPL3_Ettahes ;
 
 :%^WGStem PSS-PRSPRC_Ettavu ;
@@ -275,21 +225,7 @@ LEXICON V_PUNUO/XX_01 !!≈ * **@CODE@** punuo:puno
 :%^WGStem  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ; ! weak grade with vowel retention kaččuo:kačoi
 INF_A ;
 
-LEXICON V_PUNUO-SG3 !!≈ * **@CODE@** punuo:puno
-:%{H%}%^WGStem  V-VV_01_USUALLY-WEAK ;
-:%{H%}%^WGStem V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
-:%{H%}  V-VV_01_BACK_USUALLY-STRONG ;
-:%{H%}%^WGStem  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
-+Inf:%{H%}%>o K ;
-
 ! V1u
-
-LEXICON V_PYZYÖ-3 !!≈ * **@CODE@** pyzyö:pyzy
-:%{H%}%^WGStem  V-VV_01_USUALLY-WEAK ;
-:%{H%}%^WGStem V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
-:%{H%}  V-VV_01_FRONT_USUALLY-STRONG ;
-:%{H%}%^WGStem  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
-+Inf:%{H%}%>ö K ;
 
 !! -UO polysyllabic stem
 
@@ -1141,7 +1077,13 @@ LEXICON V-VV_01_Harm-Neutr_USUALLY-WEAK
 +Act: INDPRTPL3_Ettih ;
 +Act: INDPRTCONNEGPL3_EttU ;
 +Act: CONDPRSPL3_EttAs ;
-+Act: IMPRT_kkA ; ! 2024-08-19 move from V-VV_01_Harm-Neutr_USUALLY-STRONG
+@D.ImprtS.on@+Act:@D.ImprtS.on@ IMPRT_kkA ; ! 2024-08-19 move from V-VV_01_Harm-Neutr_USUALLY-STRONG
+!! The imperative is weak (annakkua 48, otakkua 37, kaččokkua: text weak 777, strong 297 in all); the strong grade,
+!! common in two-syllable verbs (kaččokkua 35, oppikkua 29, andakkua 25, ottakkua 19), is a tagged alternative.
+!! V_PIDIÄ (d:Ø) has it the other way round: pidäkkiä 14, vedäkkiä 10, no piäkkiä/viäkkiä (piäkkäh 2, pidäkkäh 1).
+@D.ImprtS.on@+Act+Use/NG:@D.ImprtS.on@%^AltS IMPRT_kkA ;
+@R.ImprtS.on@+Act:@R.ImprtS.on@%^GS IMPRT_kkA ;
+@R.ImprtS.on@+Act+Use/NG:@R.ImprtS.on@%^GS%^AltW IMPRT_kkA ;
 : PSS-PRSPRC_ttAvU ;
 
 LEXICON V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS
@@ -1156,7 +1098,6 @@ LEXICON V-VV_01_Harm-Neutr_USUALLY-STRONG
 +Act: CONDPRS_S  ;
 +Act: CONDPRTPL3_EtAnnUs ;
 +Act: POTPL3_EtAnneh ;
-+Err/Orth+Act: IMPRT_kkA ; ! 2024-08-19 move to V-VV_01_Harm-Neutr_USUALLY-WEAK
 +Act: IMPRTPL3_EttAhes ;
  ACT-PRSPRC_KANDAI ;
  PSS-PRSPRC_EttAvU ;
@@ -1427,6 +1368,7 @@ LEXICON V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE
 +Act: POT_nnE_BACK ;
 +Act: POTPL3_tanneh ;
 +Act: IMPRT_WEAK-kka ;
++Act+Use/NG:%^AltS IMPRT_kka ; ! strong as an alternative (tabakkua 24)
 +Act: IMPRTPL3_ttahes ;
  PSS-PRSPRC_ttavu ;
  ACT-PRFPRC_nnuH ;
@@ -1468,6 +1410,7 @@ LEXICON V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE
 +Act: POT_nnE_FRONT ;
 +Act: POTPL3_tänneh ;
 +Act: IMPRT_WEAK-kkä ;
++Act+Use/NG:%^AltS IMPRT_kkä ;
 +Act: IMPRTPL3_ttähes ;
  PSS-PRSPRC_ttävy ;
  ACT-PRFPRC_nnyH ;

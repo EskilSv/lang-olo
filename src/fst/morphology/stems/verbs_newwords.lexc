@@ -51,7 +51,6 @@ oksastua+V:oksasta V_KANDUA "" ;
 oksastuo+V:oksastu V_PUNUO "" ;
 pauhtua+V:pauhta V_KANDUA "" ;
 perähtiäkseh+V:perähtä VR_KANDUA "" ;
-pidiä+V:pidä V_PIDIÄ-SG3  "(fin) /(rus) полагаться" ;
 pitkuttua+V:pitkutta V_KANDUA "" ;
 pompata+V:pompa V_AVATA "" ;
 puijettua+V:puijetta V_KANDUA "" ;

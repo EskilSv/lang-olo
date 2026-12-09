@@ -2046,9 +2046,9 @@ LEXICON PL-GEN/COM/APRSUF_OIN !!= the -oi plural of a/ä-stems (akkoin, kaloin).
 !! old *-oiden, cf. Finnish jalkoin), comitative mostly weak (-oinke weak 48, strong 10).
 @D.Num.Sg@@D.Alt.on@+Use/NG+Pl+Com:@D.Num.Sg@@D.Alt.on@%^G%>nneh K ; ! -inneh on the plural stem, the standard plural comitative in Markianova and Pyöli (Karelian in Grammars, Table 38: lapsinneh, heboloinneh); text has the -nke type 2719 times, -nneh 47 (perehinneh 27)
 @D.Num.Sg@+Pl+Gen:@D.Num.Sg@%^GS%>n K ;
-@D.Num.Sg@+Use/NG+Pl+Gen:@D.Num.Sg@%^GW%>n K ;
+@D.Num.Sg@+Use/NG+Pl+Gen:@D.Num.Sg@%^GS%^AltW%>n K ;
 @D.Num.Sg@+Pl+Com:@D.Num.Sg@%^GW%>nke K ;
-@D.Num.Sg@+Use/NG+Pl+Com:@D.Num.Sg@%^GS%>nke K ;
+@D.Num.Sg@+Use/NG+Pl+Com:@D.Num.Sg@%^GW%^AltS%>nke K ;
 @D.Num.Sg@+Pl+Apr:@D.Num.Sg@%^GS%>ll%{uy%}%{oö%} K ;
 
 LEXICON PL-GEN/COM/APRSUF_N

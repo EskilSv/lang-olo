@@ -4,6 +4,13 @@
 # put in that syllable (only vowels, the plural -i- and markers in between) keeps its place, as twolc expects it
 # there. ^NoGrad (class or stem) switches gradation off in the last compound part.
 # Consonants: [b|c|d|f|g|h|j|k|l|m|n|p|r|s|t|v|z|č|š|ž|"{dtlnr}"|"{lnrs}"]
+# A +Use/NG line offering the other grade ends its main line's markers with ^AltS (strong) or ^AltW (weak): the grade
+# marker just before it gives way. (tools/giellalt/build_olo.py drops such paths where they come out the same as the
+# main form, a stem without a gradable consonant.)
+[ ["^G"|"^GW"|"^GS"] -> 0 || _ ["^AltS"|"^AltW"] ]
+.o.
+[ "^AltS" -> "^GS" , "^AltW" -> "^GW" ]
+.o.
 [ ["^G"|"^GW"|"^GS"|"^WGStem"] -> 0 || "^NoGrad" [\"#"]* _ ]
 .o.
 # weak before a closed syllable: the ending starts with a consonant followed by a consonant or the word end
