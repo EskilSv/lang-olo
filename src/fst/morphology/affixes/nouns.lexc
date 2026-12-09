@@ -41,7 +41,7 @@ LEXICON N_PADA !!≈ @CODE@ pada:pada
 	N_PADA-SG  ;
 	N_PADA-PL  ;
 LEXICON N_PADA-SG
-:%{H%} NMN_PADA ;
+:%{H%} NMN_PADA-SG ; ! was NMN_PADA, which added the a->o plural to N_LUBA (kodoi 0 in text, kodii 153)
 LEXICON N_PADA-PL
 :%{H%} NMN_PADA-PL ;
 
