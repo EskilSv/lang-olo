@@ -560,6 +560,7 @@ o:u <=> Cns (ʼ) _ (%{back%}:) %> [ %{oö%}: | %{aäoeö%}: |%{aäoeöuiy%}: | o
 !!€# tiijo0%>n
 
          ä [ g: | d: ] (%{front%}:) _ (%{front%}:) %^WGStem: %> Cns: ;
+         y d: HarmDummy: _ (HarmDummy:) %^WGStem: %> Cns: ; ! nouns only (verbs have no marker here: kydekkäh); syzi: syin (text 1), as käzi: käin
 !!€ väge%{front%}%^WGStem>n
 !!€ vä0i00%>n
          a g: %{back%}: _ %^WGStem: %> Cns: ; ! lagi: lain (noun stem lag{back}e; verbs such as paita: page are not affected)
@@ -1037,6 +1038,7 @@ p:0 <=> Vow _ s  (HarmDummy:) %^KS2S:0  ;
 !! **@RULENAME@**   pidiä:piän
  d:0 <=>  # Cns* [ i | a: | ä ] _ (HarmDummy:) [ ä: | a: | e: | i ] (HarmDummy:) %^WGStem:0  ; ! käzi: käis
          # Cns* o _ (HarmDummy:) [ e: | i ] (HarmDummy:) %^WGStem:0  ; ! kodi: koin (but koda: kovan, d:v)
+         # Cns* y _ HarmDummy: e: (HarmDummy:) %^WGStem:0  ; ! syzi: syin (text 1), as käzi: käin
          # Cns* e: _ HarmDummy: e (HarmDummy:) %^WGStem:0  ; ! vezi: vien; the harmony marker between d and e keeps verbs (vediä, edetä) out
 !!€# pidä%^WGStem%>n
 !!€0 pi0ä0%>n

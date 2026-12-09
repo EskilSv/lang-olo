@@ -887,9 +887,9 @@ LEXICON NMN_VUOZI/VEZI-PL
 @D.Num.Sg@+Pl:@D.Num.Sg@%^D2Z%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 :%^D2Z%>i%>l%{oö%}i PL-GEN/COM/APRSUF_N ; 
-:%^D2Z%>i%>%{oö%}i PLPARSUF_Zero ;
-:%^D2Z%>i%>%{oö%}i PLINSSUF ;
-@D.Num.Sg@+Pl:@D.Num.Sg@%^D2Z%>i%>%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+:%^D2Z%>i%>l%{oö%}i PLPARSUF_Zero ; ! vezilöi, as the genitive vezilöin (text vezilöi 2, vezilöis 4; veziöi 0)
+:%^D2Z%>i%>l%{oö%}i PLINSSUF ;
+@D.Num.Sg@+Pl:@D.Num.Sg@%^D2Z%>i%>l%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_PAREMBI/ENÄMBI !!≈ @CODE@ parembi:paremb
 !!€gt-norm: Adjective comparative

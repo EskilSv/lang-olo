@@ -7441,6 +7441,7 @@ syväin+N:syväi N_KEITIN  "sydän" ;
 syväinyö+N:syväinyö A_MUA  "keskiyö, sydänyö" ;
 syvätteri+N:syvätteri N_ARTELI  "syöjätär" ;
 syy+N:syy N_KUU  "syy" ;
+syzi+N:syd N_VEZI  "sysi" ; ! was suzi+N:suve, a typo for this (no text or VepKar forms)
 syöjy+N:syöjä N_MÄRGY  "ruokailija" ;
 @P.Num.Pl@syöjät+N:@P.Num.Pl@syöjät N_MÄRGY  "lapamadot" ;
 syömine+N:syömi N_KIELINE  "syöminen" ;
