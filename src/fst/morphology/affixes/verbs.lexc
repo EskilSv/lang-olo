@@ -648,6 +648,7 @@ LEXICON V_NOSTA !!≈ * **@CODE@** nosta:no
 LEXICON V_NOSTA/XX_01 !!≈ * **@CODE@** nosta:no
 ! no/sta, -uzen, -uzou, -stah
 :us V-VV_03_Harm-Neutr_VOWEL-STEM ;
++Act+Use/NG:us%^WGStem INDPRSPL3_DAh ; ! noustah 6 in text (nostah 82)
 :s V-VV_03_Harm-Neutr_CONSONANT-STEM ;
 !+Act+Ind+Prs+Sg1:uzen K ;
 !+Act+Ind+Prs+Sg3:uzou K ;
@@ -663,38 +664,16 @@ LEXICON V_JUOSTA_01 !!≈ * **@CODE@** juosta:juo
 :s V_JUOSTA_CONSONANT ;
 
 LEXICON V_JUOSTA_VOWEL
-+Act:%>e INDPRSSG1 ;
-+Act:%>e INDPRSSG2 ;
+:%>e VB_VOWEL ;
 +Act:%>o INDPRSSG3_BACK ;
-+Act:%>e INDPRSPL1 ;
-+Act:%>e INDPRSPL2 ;
-+Act:%>e INDPRSCONNEG ;
-+Act: INDPRTSG1     ;
-+Act: INDPRTSG2     ;
-+Act: INDPRTSG3     ;
-+Act: INDPRTPL1     ;
-+Act: INDPRTPL2     ;
+: VB_PAST ;
 +Act: CONDPRS_IS_BACK ;
 :i ACT-PRSPRC_OSTAI ;
-:e M-INF ;
 
 LEXICON V_JUOSTA_CONSONANT
-+Act: INDPRSPL3_DAh ;
-+Act: INDPRTPL3_dih     ;
-+Act: INDPRTCONNEG_nUh ;
-+Act: INDPRTCONNEGPL3_DU ;
-+Act: CONDPRSPL3_DAs ;
-+Act: CONDPRT_nUs ;
-+Act: CONDPRTPL3_DAnnUs ;
-+Act: POT_N ;
-+Act: POTPL3_DAnneh ;
-+Act: IMPRT_GA ;
-+Act: IMPRTPL3_DAhes ;
-: ACT-PRFPRC_nUH ;
-: PSS-PRSPRC_DAvU ;
-: PSS-PRFPRC_DU ;
-+Inf:%>%{dtlnr%}%{aä%} K ;
-+Ger+Temp:%>%{dtlnr%}es K ;
+: VB_N ;
+: VB_PASSIVE ;
+: VB_IMPRT ;
 
 LEXICON V_NÄHTÄ !!≈ * **@CODE@** nähtä:nä
 :%{H%} V_NÄHTÄ_01 ;
@@ -1107,45 +1086,72 @@ LEXICON V-VV_03_Harm-Neutr !!≈ * **@CODE@** tulla:tul
  V-VV_03_Harm-Neutr_CONSONANT-STEM ;
 
 LEXICON V-VV_03_Harm-Neutr_VOWEL-STEM
-+Act:%^VOICEe INDPRSSG1 ;
-+Act:%^VOICEe INDPRSSG2 ;
+! vowel stem (pez-e-, tul-e-) and past stem; the rest is in the shared blocks VB_* below
+:%^VOICEe VB_VOWEL ;
 +Act:%^VOICE%{oö%} INDPRSSG3 ;
-+Act:%^VOICEe INDPRSPL1 ;
-+Act:%^VOICEe INDPRSPL2 ;
-+Act:%^WGStem INDPRSPL3_DAh ; ! weak grade in the closed syllable: paistah (pagis-)
-+Act:%^VOICEe INDPRSCONNEG ;
-
-+Act:%^VOICE INDPRTSG1     ;
-+Act:%^VOICE INDPRTSG2     ;
-+Act:%^VOICE INDPRTSG3     ;
-+Act:%^VOICE INDPRTPL1     ;
-+Act:%^VOICE INDPRTPL2     ;
+:%^VOICE VB_PAST ;
++Act:%^VOICE CONDPRS_IS ;
 :%^VOICEi ACT-PRSPRC_OSTAI ;
-:%^VOICEe M-INF ;
 +Inf:%^WGStem%>%{lnrs%}%{aä%}%^WGStem K ; ! Trond
 +Use/NG+Inf:%^WGStem%>tä K ;
 
 LEXICON  V-VV_03_Harm-Neutr_CONSONANT-STEM
-+Act:%^WGStem INDPRTPL3_dih     ;
-+Act:%^WGStem INDPRTCONNEG_nUh ;
-+Act:%^WGStem INDPRTCONNEGPL3_DU ;
-
-+Act:%^VOICE CONDPRS_IS ;
-+Act:%^WGStem CONDPRSPL3_DAs ;
-+Act:%^WGStem CONDPRT_nUs ;
-+Act:%^WGStem CONDPRTPL3_DAnnUs ;
-+Act:%^WGStem POT_N ;
-+Act:%^WGStem POTPL3_DAnneh ;
-+Act:%^WGStem IMPRT_GA ;
-+Act:%^WGStem IMPRTPL3_DAhes ;
-
-:%^WGStem ACT-PRFPRC_nUH ;
-:%^WGStem PSS-PRSPRC_DAvU ;
-:%^WGStem PSS-PRFPRC_DU ;
-+Inf:%^WGStem%>%{dtlnr%}%{aä%} K ;
-+Ger+Temp:%^WGStem%>%{dtlnr%}es K ;
+! consonant stem, weak grade (the syllable closes): pes-, tul-, pais-
+:%^WGStem VB_N ;
+:%^WGStem VB_PASSIVE ;
+:%^WGStem VB_IMPRT ;
 
 
+! ===================================================================================================================
+! Shared verb ending blocks (2026-12-09). A class supplies a stem and continues to a block; the endings are written
+! once here. Groups from VepKar's tables (tools/giellalt/verb_regularity.py, decisions.md) and Novak et al. 2022
+! p. 133: each group is regular once its stem is chosen.
+! ===================================================================================================================
+
+LEXICON VB_VOWEL
+! vowel stem: present 1st/2nd persons, connegative (= imperative 2sg), 3rd infinitive: tule-n, tule-t, tule-mmo,
+! tule-tto, tule, tule-mah
++Act: INDPRSSG1 ;
++Act: INDPRSSG2 ;
++Act: INDPRSPL1 ;
++Act: INDPRSPL2 ;
++Act: INDPRSCONNEG ;
+: M-INF ;
+
+LEXICON VB_PAST
+! past stem (the -i- is in the endings): tuli-n, tuli-t, tuli, tuli-mmo, tuli-tto
++Act: INDPRTSG1 ;
++Act: INDPRTSG2 ;
++Act: INDPRTSG3 ;
++Act: INDPRTPL1 ;
++Act: INDPRTPL2 ;
+
+LEXICON VB_N
+! n-forms on the consonant stem, the n assimilating after l, r, s: potential tul-len, conditional past tul-lus,
+! active past participle tul-luh, past connegative
++Act: POT_N ;
++Act: CONDPRT_nUs ;
++Act: INDPRTCONNEG_nUh ;
+: ACT-PRFPRC_nUH ;
+
+LEXICON VB_PASSIVE
+! passive stem = consonant stem + d/t/l/n/r: tul-dih, tul-du, tul-das, tul-dannus, tul-danneh, tul-dahes, tul-davu;
+! present 3pl tul-lah, pais-tah; 1st infinitive tul-la, 2nd infinitive tul-les
++Act: INDPRSPL3_DAh ;
++Act: INDPRTPL3_dih ;
++Act: INDPRTCONNEGPL3_DU ;
++Act: CONDPRSPL3_DAs ;
++Act: CONDPRTPL3_DAnnUs ;
++Act: POTPL3_DAnneh ;
++Act: IMPRTPL3_DAhes ;
+: PSS-PRSPRC_DAvU ;
+: PSS-PRFPRC_DU ;
++Inf:%>%{dtlnr%}%{aä%} K ;
++Ger+Temp:%>%{dtlnr%}es K ;
+
+LEXICON VB_IMPRT
+! imperative 3sg, 1pl, 2pl: tul-gah, tul-guammo, tul-gua; pais-kua
++Act: IMPRT_GA ;
 
 LEXICON V-VV_KUULLA !!≈ * **@CODE@** kuulla:kuul
 +Act:%^VOICEe INDPRSSG1 ;
