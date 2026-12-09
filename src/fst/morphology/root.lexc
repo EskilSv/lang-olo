@@ -589,6 +589,7 @@ Multichar_Symbols
  %^GS        !!≈ * **@CODE@**  case ending: always strong (-h, -ssAh, plural -in: old -hen, -iden)
  %^AltS      !!≈ * **@CODE@**  alternative grade (+Use/NG line): strong in place of the main line's grade, see gradation.regex
  %^AltW      !!≈ * **@CODE@**  alternative grade (+Use/NG line): weak in place of the main line's grade
+ %^AltN      !!≈ * **@CODE@**  alternative without gradation (+Use/NG stem entry, at the end of the stem): rodun beside rovun
  %^NoGrad    !!≈ * **@CODE@**  stem or class without consonant gradation
  %^E1        !!≈ * **@CODE@**  causes a:e in kandua : kannettu
  %^SyllBound !!≈ * **@CODE@**  syllable boundary

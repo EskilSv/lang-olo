@@ -237,6 +237,9 @@ IL = [ #: Cns* Vow : Cns:+ | Cns* Vow+ Cns:+  Vow:+ Cns:+  ] ;
 !! Right context for gradation
 GRC =  [ [ ( %> ) %{aä%}: | [ %{oö%}: |o|ö] | %{uy%}: | Vow: | :Vow ] ( %>  i )  |  %>  i ] %^WGStem:0  ;
 
+! weak grade of a noun stem: (harmony) (plural i) ^WGStem (d:v, d:j contexts added 2026-12-09)
+WT = (HarmDummy:) ( [%^A2O:|%^RmVow:] %> i ) %^WGStem: %> ; ! not ^E1 (past, passive: suudittih, hoidetah stay strong)
+
 ! oma:ommaa, 
 ! Subsequent Long Vowel
 ! preceeded by "Cns _"
@@ -782,6 +785,11 @@ d:v <=> [ ö y: | o u: ] _ [ ä: | a ] (HarmDummy:) %^WGStem:0 ; !!= @CODE@
         !!€# vuode%^WGStem%>n
         !!€0 vuvve0%>n
         [ ä y: ]   _  [(%{front%}:) e | y ]  (%{front%}:) ((%^RmVow:) %> i )    %^WGStem:0 ; !!= @CODE@ 
+        ! 2026-12-09, from VepKar's tables (text agrees where it has the forms):
+        [ #: | Cns: ] [ a | e | i | o | u | y | ä | ö ] _ [ o | u | y | ö ] WT ; ! mado mavon, rodu rovun, vedo vevon, idu ivun, kydy kyvyn
+        [ i ä | y ö ] _ [ y | ö ] WT ; ! riädy riävyn, hyödy hyövyn
+        [ u o: | u: ] _ [ o | u | i ] WT ; ! muodo muvvon, suudo suvvon, taudi tavvin
+        [ ö y: | o u: ] _ [ ö | o ] WT ; ! löydö lövvön, oudo ovvon
 !!€ täydy%{front%}%^WGStem
 !!€ tävvy00
 
@@ -803,6 +811,7 @@ d:j <=> [ u a ] _ [ i ] (%{back%}:) %^WGStem: [ (%^E1:) %> | # ] ; ! # : luadie 
 !!€ tiedo%^WGStem%>n
 !!€ tiijo0%>n
         i e:  _ ä: (%{front%}:) %^WGStem: %> ;
+        Vow i _ [ o | u | y | ö | a: | ä: ] WT ; ! after an i-diphthong (2026-12-09): hoido hoijon, viidu viijan
 !!€ tiedä%^WGStem%>n
 !!€ tiijä0%>n
 
@@ -810,6 +819,7 @@ d:j <=> [ u a ] _ [ i ] (%{back%}:) %^WGStem: [ (%^E1:) %> | # ] ; ! # : luadie 
 "y:v"
 !! **Rule: @RULENAME@**
 y:v <=>  [ ö | ä ] _ d: [ ä: | (%{front%}:) e | y ] (%{front%}:) %^WGStem: [%>| #:] ;
+         ö _ d:v ö WT ; ! löydö lövvön (2026-12-09)
 !!€# täydy%^WGStem
 !!€0 tävvy0
 !! lʼöydiä:lʼövvä
@@ -817,6 +827,7 @@ y:v <=>  [ ö | ä ] _ d: [ ä: | (%{front%}:) e | y ] (%{front%}:) %^WGStem: [%
 "u:v"
 !! **Rule: @RULENAME@**
 u:v <=> [ o | u ] _ d: [ a: | (%{back%}:) e | u ] (%{back%}:) %^WGStem: [%>| #:] ;
+        [ a | o | u ] _ d:v [ a: | i | o | u ] WT ; ! haudu havvan, taudi tavvin, oudo ovvon, suudo suvvon (2026-12-09)
 !! juodu+N+Pl+Ade
 !!€ juoda%{back%}%^RmVow%>i%^WGStem%>l
 !!€ juod000%>i0%>l
@@ -826,6 +837,7 @@ u:v <=> [ o | u ] _ d: [ a: | (%{back%}:) e | u ] (%{back%}:) %^WGStem: [%>| #:]
 !! **@RULENAME@**  
 !! ```
 o:v <=> u _ d: [ (%{back%}:) e | a: ] [(%{back%}:) (%^RmVow:) %> i | (%{back%}:)] %^WGStem:  ;
+        u _ d:v [ o | u ] WT ; ! muodo muvvon (2026-12-09)
 !! ```
 
 ! vuozi:vuod

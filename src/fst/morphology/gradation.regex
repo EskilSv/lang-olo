@@ -9,7 +9,7 @@
 # main form, a stem without a gradable consonant.)
 [ ["^G"|"^GW"|"^GS"] -> 0 || _ ["^AltS"|"^AltW"] ]
 .o.
-[ "^AltS" -> "^GS" , "^AltW" -> "^GW" ]
+[ "^AltS" -> "^GS" , "^AltW" -> "^GW" , "^AltN" -> "^NoGrad" ]
 .o.
 [ ["^G"|"^GW"|"^GS"|"^WGStem"] -> 0 || "^NoGrad" [\"#"]* _ ]
 .o.
