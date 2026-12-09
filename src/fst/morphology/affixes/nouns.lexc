@@ -385,19 +385,6 @@ LEXICON N_HUOLETOI-PL
 :%{H%} NMN_HUOLETOI/JIÄTÖI-PL ;
 
 
-LEXICON N_VANUIN !!≈ @CODE@ vanuin:vanui
-!! Gradation Yes
-!! Harmony: Back
-!! Stem	     consonant n/m
-!! Singular stem vowel 0/0/e
-!! Plural stem vowel i
-!:n ATTESTED-NOUN-STEM ;
- :%^NoGrad N_VANUIN-SG ;
- :%^NoGrad N_KEITIN-PL ;
-
-LEXICON N_VANUIN-SG
-:%{H%} NMN_VANUIN-SG ;
-
 LEXICON N_KEITIN !!≈ @CODE@ keitin:keitti
 !! Gradation Yes
 !! Harmony: Front
