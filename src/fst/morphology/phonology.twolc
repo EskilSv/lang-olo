@@ -1025,7 +1025,7 @@ b:v <=> [ #: ] Cns* Vow ( r | l | Vow ) _ (HarmDummy:) Vow (HarmDummy:) %^WGStem
 
 "n:0 in pl3 after l n r stems"
 !! oldaneh, tuldanus (text, VepKar), but buristanneh, pestännys after s
-n:0 <=> [ l | n | r ] (HarmDummy:) %> d [ %{aä%}: | a | ä ] _ n [ e | %{uy%}: s ] ;
+n:0 <=> [ l | n | r ] (HarmDummy:) (%^WGStem:) %> d [ %{aä%}: | a | ä ] _ n [ e | %{uy%}: s ] ; ! ^WGStem: V-VV_03 weak slots
 !!€ ol%{back%}>d%{aä%}nneh
 !!€ ol0>da0neh
 

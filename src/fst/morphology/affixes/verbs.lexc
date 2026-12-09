@@ -59,8 +59,9 @@ LEXICON V_OLLA_01 !!≈ * **@CODE@** olla:o
 :l PSS-PRFPRC_DU ;
 :le M-INF ;
 +Inf:lla K ;
-+Ger+Manner:%>de%^WGStemn K ;
-+Ger+Temp:%>de%^WGStems K ;
++Ger+Manner:llen K ; ! ollen 38 in text (oden 0)
++Ger+Temp:lles K ; ! olles 279 in text
++Use/NG+Ger+Temp:%>des K ; ! odes 3
 
 
 
@@ -1148,6 +1149,7 @@ LEXICON VB_PASSIVE
 : PSS-PRFPRC_DU ;
 +Inf:%>%{dtlnr%}%{aä%} K ;
 +Ger+Temp:%>%{dtlnr%}es K ;
++Ger+Manner:%>%{dtlnr%}en K ; ! ollen 38, paisten 20, pannen 7 in text
 
 LEXICON VB_IMPRT
 ! imperative 3sg, 1pl, 2pl: tul-gah, tul-guammo, tul-gua; pais-kua
