@@ -402,14 +402,14 @@ Rules
  
 "{aäoeöuiy%}:a"
 !! **Rule: @RULENAME@**
-%{aäoeöuiy%}:a <=> [a: | %{ui%}:u ] (%{back%}:) %> _ ;
+%{aäoeöuiy%}:a <=> [a: | %{ui%}:u | %{aäuyiØ%}:u ] (%{back%}:) %> _ ;
 	       	   Cns (%{back%}:) a:  %> _ ;
 !!€ Puavil{back}u>{aäoeöuiy}
 !!€ Puavil0u>a
 
 "{aäoeöuiy%}:ä"
 !! **Rule: @RULENAME@**
-%{aäoeöuiy%}:ä <=> [ä:| %{ui%}:i] (%{front%}:) %> _ ;
+%{aäoeöuiy%}:ä <=> [ä:| %{ui%}:i | %{aäuyiØ%}:i ] (%{front%}:) %> _ ;
 	       	   Cns (%{front%}:) ä:  %> _ ;
 
 "{aäoeöuiy%}:o"
@@ -482,7 +482,8 @@ Rules
 
 "%{aäuyiØ%}:u"
 !! **Rule: @RULENAME@**
-%{aäuyiØ%}:u <=> BHarm Cns: _ ((%{back%}:) %>:) [%{aä%}: | %^A2UÄ2I: |%^A2UÄ2Y:] ;
+%{aäuyiØ%}:u <=> BHarm Cns: _ ((%{back%}:) %>:) [%{aä%}: | %{aäoeöuiy%}: | %^A2UÄ2I: |%^A2UÄ2Y:] ;
+!! singular partitive of the participle: kačottavua (text lugiettavua 21, sanottavua 21)
 
 "%{aäuyiØ%}:ä"
 !! **Rule: @RULENAME@**
@@ -494,7 +495,8 @@ Rules
 
 "%{aäuyiØ%}:i"
 !! **Rule: @RULENAME@**
-%{aäuyiØ%}:i <=> FHarm Cns: _ ((HarmDummy:) %>:) %{aä%}: ;
+%{aäuyiØ%}:i <=> FHarm Cns: _ ((HarmDummy:) %>:) [%{aä%}: | %{aäoeöuiy%}:] ;
+!! piettäviä, ellendettäviä
 
 "%{aäuyiØ%}:0"
 !! **Rule: @RULENAME@**
