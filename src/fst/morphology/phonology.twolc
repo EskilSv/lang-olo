@@ -782,7 +782,7 @@ d:v <=> [ ö y: | o u: ] _ [ ä: | a ] (HarmDummy:) %^WGStem:0 ; !!= @CODE@
 ! luadie:luajitah
 "d:j"
 !! **@RULENAME@**  
-d:j <=> [ u a ] _ [ i ] (%{back%}:) %^WGStem: (%^E1:) %> ;
+d:j <=> [ u a ] _ [ i ] (%{back%}:) %^WGStem: [ (%^E1:) %> | # ] ; ! # : luadie connegative luaji
         [ i e: | a i ] _ [ o | a] (HarmDummy:) %^WGStem: (%^E1:) %> ;
         [ i e: | a i ] _ a: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural: aidu aijois
       Vow i _ (HarmDummy:) e %^WGStem: %> [ l | n | s ] ; ! viizi viijel 2026-05-19 long vowel?
@@ -981,6 +981,12 @@ b:v <=> [ #: ] Cns* Vow ( r | l | Vow ) _ (HarmDummy:) Vow (HarmDummy:) %^WGStem
         [ #: ] Cns* Vow ( r | l | Vow ) _  [ Vow: (HarmDummy:) %^Pen: %^WGStem:0 %> ] ;
 ! [ #: ] Cns* Vow ( r | l | Vow ) _  [ GRC | %^TS:0 i (HarmDummy:) %^WGStem:0 %> ] ;
 !r u b:v e {back}:0 ^WGStem:0 > t a
+
+"n:0 in pl3 after l n r stems"
+!! oldaneh, tuldanus (text, VepKar), but buristanneh, pestännys after s
+n:0 <=> [ l | n | r ] (HarmDummy:) %> d [ %{aä%}: | a | ä ] _ n [ e | %{uy%}: s ] ;
+!!€ ol%{back%}>d%{aä%}nneh
+!!€ ol0>da0neh
 
 "b:m"
 !! **Rule: @RULENAME@**

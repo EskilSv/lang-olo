@@ -338,6 +338,14 @@ LEXICON V_POTKIE-SG3 !!≈ * **@CODE@** potkie:potki
 :%{H%}  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
 +Inf:%{H%}%>e K ;
 
+LEXICON V_LUADIE !!≈ * **@CODE@** luadie:luadi
+!! As V_EČČIE, plus the weak grade (d:j) where the text has it: luajittu 973 (luadittu 3), present connegative and
+!! imperative sg2 luaji 84. Other -ie verbs with a gradable consonant keep the strong participle (ruohtittu,
+!! suudittu 13 each), so this is lexical. vuadie too (vuajittu 4, vuadittu 0).
+:%{H%} V_POTKIE/EČČIE_01 ;
+:%{H%}%^WGStem PSS-PRFPRC_EttU ;
++Act:%{H%}%^WGStem INDPRSCONNEG ;
+
 LEXICON V_EČČIE !!≈ * **@CODE@** eččie:ečči
 !! Front vowel
 :%{H%} V_POTKIE/EČČIE_01 ;
@@ -437,7 +445,7 @@ LEXICON V_KÄVVÄ !!≈ * **@CODE@** kävvä:käv
 +Act:%{H%}%^V2U INDPRTCONNEGPL3_Dy        ;
 +Act:%{H%}%^V2U CONDPRSPL3_Däs ;
 
-+Act:%{H%} V-VV_02_FRONT_USUALLY-WEAK-VOWEL-LOSS ;     ! möin
+:%{H%}%>y V-VV_02_FRONT_USUALLY-WEAK-VOWEL-LOSS ;     ! kävyin, kävyimmö (text 57, 57; kävin 0); the lexicon adds +Act itself
 
 !+Act:%>y V-VV_02_FRONT_USUALLY-STRONG ;
 +Act:%{H%}%>y INDPRSSG3_FRONT ;
@@ -456,7 +464,7 @@ LEXICON V_KÄVVÄ !!≈ * **@CODE@** kävvä:käv
 :%{H%}%^V2U PSS-PRFPRC_DU ;
 :%{H%}%^V2U M-INF_FRONT          ;
 
-+Act:%{H%}  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;  ! möi
+:%{H%}%>y  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;  ! kävyi (the lexicon adds +Act itself)
 
 !: INDPRSPL3_vväh ;
 +Act+Ind+Prs+Pl3:%{H%}väh K	;
@@ -867,7 +875,7 @@ LEXICON V_NÄHTÄ_01 !!≈ * **@CODE@** nähtä:nä
 :h ACT-PRFPRC_nUH ;
 :h PSS-PRFPRC_tU ;
 
-+Act:g  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;  ! möi
+:g  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;  ! nägi (the lexicon adds +Act itself)
 !+Act+Ind+Prs+Sg3:gi K ;
 
 +Act:h INDPRSPL3_tAh ;
@@ -1442,9 +1450,10 @@ LEXICON V-VV_KUVITELLA/EZITELLAE !!≈ * **@CODE@** kuvitella:kuvittel
 +Use/NG+Inf:%^WGStem%>ta K ;
 
 LEXICON V-VV_04_BACK
-+Act: V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
-+Act: V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-+Act: V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+!! +Act is added by the lexicons below (it was doubled: käitä+V+Act+Act)
+ V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
+ V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
+ V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 LEXICON V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE
 +Act: INDPRSSG1 ;
 +Act: INDPRSSG2 ;
@@ -1483,9 +1492,10 @@ LEXICON V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE
 
 
 LEXICON V-VV_04_FRONT
-+Act: V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
-+Act: V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-+Act: V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+!! +Act is added by the lexicons below (it was doubled: käitä+V+Act+Act)
+ V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
+ V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
+ V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
 LEXICON V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE
 +Act: INDPRSSG1 ;
@@ -2364,8 +2374,9 @@ LEXICON CONDPRS_S_FRONT
 !+Cond+Prs+ConNeg+Pl3:äs K ;
 
 LEXICON CONDPRSPL3_DAs
-+Cond+Prs+Pl3:%>%{dtlnr%}%{aä%}s K ;
-+Cond+Prs+ConNeg+Pl3:%>%{dtlnr%}%{aä%}s K ;
+!! Plain d, as IMPRTPL3_DAhes: oldas 205, tuldas 27, mendäs 10, pandas 8 in text (ollas, tullas, mennäs 0; pannas 2).
++Cond+Prs+Pl3:%>d%{aä%}s K ;
++Cond+Prs+ConNeg+Pl3:%>d%{aä%}s K ;
 LEXICON CONDPRSPL3_Das
 +Cond+Prs+Pl3:%>das K ;
 +Cond+Prs+ConNeg+Pl3:%>das K ;
@@ -2521,8 +2532,9 @@ LEXICON CONDPRTPL3_Dänys
 +Cond+Prt+ConNeg+Pl3:%>dä%{lnrs%}ys K ;
 
 LEXICON CONDPRTPL3_DAnnUs
-+Cond+Prt+Pl3:%>%{dtlnr%}%{aä%}n%{lnrs%}%{uy%}s K ;
-+Cond+Prt+ConNeg+Pl3:%>%{dtlnr%}%{aä%}n%{lnrs%}%{uy%}s K ;
+!! Plain d: oldanus (VepKar; ollannus 0 in text); nn > n after l, n, r as in POTPL3_DAnneh.
++Cond+Prt+Pl3:%>d%{aä%}nn%{uy%}s K ;
++Cond+Prt+ConNeg+Pl3:%>d%{aä%}nn%{uy%}s K ;
 LEXICON CONDPRTPL3_Dannus
 +Cond+Prt+Pl3:%>dan%{lnrs%}us K ;
 +Cond+Prt+ConNeg+Pl3:%>dan%{lnrs%}us K ;
@@ -2636,8 +2648,10 @@ LEXICON POT_nnE_FRONT
 +Pot+ConNeg:%^WGStem%>nne K ;
 
 LEXICON POTPL3_DAnneh
-+Pot+Pl3:%>%{dtlnr%}%{aä%}nneh K ;
-+Pot+ConNeg+Pl3:%>%{dtlnr%}%{aä%}nne K ;
+!! Plain d: oldaneh 41, tuldaneh 4 in text (ollanneh, tullanneh 0); nn > n after l, n, r is the twolc rule
+!! "n:0 in pl3 after l n r stems" (s-stems keep it: buristanneh, VepKar 218 of 236).
++Pot+Pl3:%>d%{aä%}nneh K ;
++Pot+ConNeg+Pl3:%>d%{aä%}nne K ;
 LEXICON POTPL3_Danneh
 +Pot+Pl3:%>danneh K ;
 +Pot+ConNeg+Pl3:%>danne K ;

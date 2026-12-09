@@ -247,7 +247,7 @@ LEXICON A_TUORES !!≈ @CODE@ tuores:tuore
 !:%{H%}	NMN_SUURIM ;
 
 LEXICON A_SUARI !!≈ @CODE@ suari:suar
-+Pos:%{H%} A_SUARI/KIELI_01 ;
+:%{H%} A_SUARI/KIELI_01 ; ! +Pos is added there (it was doubled: suuri+A+Pos+Pos)
 
 LEXICON A_KIELI !!≈ @CODE@ kieli:kiel
 :%{H%} A_SUARI/KIELI_01 ;
@@ -306,8 +306,8 @@ LEXICON Adj-NB-i
 +Pos+Sg: Adj-NB-01 ;
 +Pos+Pl:%>i Adj-NB-01 ;
 ! The next two share the same stem vowel
-+Pos+Sg: SG-ACC/APR/COM/GENSUF ;
-+Pos+Pl: PLNOMSUF ;
++Pos: SG-ACC/APR/COM/GENSUF ; ! number comes from the suffix lexicons (was +Sg+Sg)
++Pos: PLNOMSUF ; ! (was +Pl+Pl)
 
 !LEXICON Adj-NB-loi
 !! These cases are symmetrically marked for number
