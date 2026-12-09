@@ -396,7 +396,7 @@ LEXICON V_PÄITÄ !!≈ * **@CODE@** päitä:päde
 ! gradation: yes
 :%>e%{H%} V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ; ! katkieu, halgieu (text 7, 3; without the boundary: katkeeu)
 :%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%}%^WGStem V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+:%{H%}%^WGStem V2_T_CONS ;
 
 !LEXICON V_PÄITÄ-SG3 !!≈ * __@CODE@__ päitä:päde
 ! gradation: yes
@@ -471,7 +471,7 @@ LEXICON V_ALLATA !!≈ * **@CODE@** allata:alga
 :%^A2UÄ2I%>a%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
 !:%^A2U%>a%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%}%^WGStem V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+:%{H%}%^WGStem V2_T_CONS ;
 
 !LEXICON V_AVATA-SG3 !!≈ * __@CODE@__ avata:ava
 !! gradation: no
@@ -488,7 +488,7 @@ LEXICON V_BÖVVÄTÄ !!≈ * **@CODE@** bövvätä:böygä
 ! gradation: yes
 :%^A2UÄ2I%>ä%{H%} V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ; ! keriän, keriäy (text 73; ^Ä2I had no ä:i rule: kerään)
 :%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%}%^WGStem V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+:%{H%}%^WGStem V2_T_CONS ;
 
 !LEXICON V_BÖVVÄTÄ-SG3 !!≈ * __@CODE@__ bövvätä:böygä
 !! gradation: yes
@@ -508,18 +508,19 @@ LEXICON V_RUVETA !!≈ * **@CODE@** ruveta:rube
 ! gradation: yes
 :%>e%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%}%^Pen%^WGStem V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+:%{H%}%^Pen%^WGStem V2_T_CONS ;
 ! ie-stem, rubien
 
 LEXICON V_RUVETA-SG3 !!≈ * **@CODE@** ruveta:rube
 ! gradation: yes
 :%>e%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%}%^WGStem V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+:%{H%}%^WGStem V2_T_CONS ;
 
 LEXICON V_ALETA !!≈ * **@CODE@** aleta:ale (alenou)
-:%{H%} V-VV_06_BACK ;
-:%{H%} V_ALETA_01 ;
+:%{H%} V2_NE_VOWEL ;
+:%{H%}%^WGStem V2_T_CONS ;
+
 LEXICON V_ALETA_01 !!≈ * **@CODE@** aleta:ale (alenou)
 +Act:ne INDPRSSG1 ;
 +Act:ne INDPRSSG2 ;
@@ -548,8 +549,9 @@ LEXICON V_ALETA_01 !!≈ * **@CODE@** aleta:ale (alenou)
 !: V-VV_06_BACK ;
 
 LEXICON V_VÄHETÄ !!≈ * **@CODE@** vähetä:vähe (vähenöy)
-:%{H%} V-VV_06_FRONT ;
-:%{H%} V_VÄHETÄ_01 ;
+:%{H%} V2_NE_VOWEL ;
+:%{H%}%^WGStem V2_T_CONS ;
+
 LEXICON V_VÄHETÄ_01 !!≈ * **@CODE@** vähetä:vähe (vähenöy)
 +Act:ne INDPRSSG1 ;
 +Act:ne INDPRSSG2 ;
@@ -580,7 +582,7 @@ LEXICON V_KABLITA !!≈ * **@CODE@** kablita:kabli
 ! gradation: no
 :%>e%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ; ! katkieu, halgieu (text 7, 3; without the boundary: katkeeu)
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+:%{H%} V2_T_CONS ;
 
 !LEXICON V_KABLITA-SG3 !!≈ * __@CODE@__ kablita:kabli
 ! gradation: no
@@ -609,7 +611,7 @@ LEXICON V_KIKOTA !!≈ * **@CODE@** kikota:kikko
 ! gradation: yes
 :%>o%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%}%^WGStem V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+:%{H%}%^WGStem V2_T_CONS ;
 
 !LEXICON V_KIKOTA-SG3 !!≈ * __@CODE@__ kikota:kikko
 ! gradation: yes
@@ -621,7 +623,7 @@ LEXICON V_HÖPSÖTÄ !!≈ * **@CODE@** höpsötä:höpsö
 ! gradation: no
 :%>ö%{H%} V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ; ! pölyöy, höyryö
 :%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+:%{H%} V2_T_CONS ;
 
 !LEXICON V_HÖPSÖTÄ-SG3 !!≈ * __@CODE@__ höpsötä:höpsö
 ! gradation: no
@@ -740,7 +742,16 @@ LEXICON V_NÄHTÄ_01 !!≈ * **@CODE@** nähtä:nä
 ! gradation: yes
 
 LEXICON V_EZITELLAE !!≈ * **@CODE@** ezitellä:ezittel
-:%{H%} V-VV_KUVITELLA/EZITELLAE ;
+! -ella verbs, three or more syllables (kirjutella: kirjuttelen, kirjutellah, kirjuteltih, kirjuteltaneh)
+:%{H%} V-VV_03_Harm-Neutr_VOWEL-STEM ;
+:%{H%} V2_L_CONS ;
+:%{H%}%^WGStem%>t VB_PASS_N ;
+
+LEXICON V_KÄVELLÄ !!≈ * **@CODE@** kävellä:kävel
+! -ella verbs of two syllables: passive potential t + nn (kiisteltänneh; VepKar 2026-12-09)
+:%{H%} V-VV_03_Harm-Neutr_VOWEL-STEM ;
+:%{H%} V2_L_CONS ;
+:%{H%}%^WGStem%>t VB_PASS_NN ;
 
 !LEXICON V_SUVATA !!≈ * **@CODE@** suvata:suva
 !:%{H%} V-VV_04_BACK ;
@@ -1121,6 +1132,41 @@ LEXICON  V-VV_03_Harm-Neutr_CONSONANT-STEM
 +Ger+Temp:%^WGStem%>%{dtlnr%}es K ;
 +Ger+Manner:%^WGStem%>%{dtlnr%}en K ; ! ollen 38, paisten 20, pannen 7 in text
 
+LEXICON V2_T_CONS
+! consonant stem of the two-stem -tA verbs + t; the class entry gives the weak grade (2026-12-09 from VepKar):
+! ličat-ah, ličat-tih, liča-nnou, ličat-anneh, liča-kkua, ličat-a, ličat-en; hoiketah, hoikennou; erotah
+:%>t VB_PASS_PRS ;
+:%>tt VB_PASS ;
+:%>t VB_PASS_NN ;
+:%>n VB_N ; ! boundary: b:v needs it (ruvennuh 7)
+:%>k VB_IMPRT ;
++Inf:%>t%{aä%} K ;
++Ger+Manner:%>ten K ; ! ličaten 5 (VepKar); front too: kerätes 12, keriäjes 0 in text (VepKar čökkiäjen)
++Ger+Temp:%>tes K ;
+
+LEXICON V2_NE_VOWEL
+! vowel stem -ne- of aleta/vähetä (hoikkenen, hoikkenou, hoikkenin, hoikkeni, hoikkenis; VepKar)
+:ne VB_VOWEL ;
++Act:n%{oö%} INDPRSSG3 ;
+:n VB_PAST ;
++Act:n INDPRTSG3 ;
++Act:n CONDPRS_IS ;
+:ne M-INF ;
+: ACT-PRSPRC_KANDAI ;
+
+LEXICON V2_L_CONS
+! consonant stem of the -ella verbs, weak (kirjutel-): kirjutellah, kirjuteltih (lt: 531 in text, ld 40; VepKar),
+! kirjutellou, kirjutelkua, kirjutellen
+:%^WGStem VB_N ;
+:%^WGStem%>%{dtlnr%} VB_PASS_PRS ;
+:%^WGStem%>t VB_PASS ;
++Use/NG:%^WGStem%>t VB_PASS_PRS ; ! ajeltah 3, saneltah 2
++Use/NG:%^WGStem%>d VB_PASS ; ! saneldih, ommeldih (ld 40 in text, lt 531)
+:%^VOICEi ACT-PRSPRC_PEZII ; ! luistelijoin 5
++Act:%^WGStem IMPRT_KA ;
++Ger+Temp:%^WGStem%>%{dtlnr%}es K ;
++Ger+Manner:%^WGStem%>%{dtlnr%}en K ;
+
 LEXICON V1_I_SHORT
 ! One-stem verbs, i stem of two syllables (eččie ečin eččiy ečči, ečitäh ečittih ečitänneh; 2026-12-09 from VepKar)
  V1_I_CORE ;
@@ -1442,7 +1488,7 @@ LEXICON V-VV_04_BACK
 !! +Act is added by the lexicons below (it was doubled: käitä+V+Act+Act)
  V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
  V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
- V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+ V2_T_CONS ;
 LEXICON V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE
 +Act: INDPRSSG1 ;
 +Act: INDPRSSG2 ;
@@ -1485,7 +1531,7 @@ LEXICON V-VV_04_FRONT
 !! +Act is added by the lexicons below (it was doubled: käitä+V+Act+Act)
  V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
  V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
- V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
+ V2_T_CONS ;
 
 LEXICON V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE
 +Act: INDPRSSG1 ;
