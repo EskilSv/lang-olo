@@ -4,10 +4,9 @@
 
 
 LEXICON V_NEWWORDS
-test V_ "" ;
 !! ADD VERBS BELOW!
-firnie+V:firnie V_ "viskata|singota" ;
-fuknie+V:fuknie V_ "tehdä nopeasti|hurauttaa|kulauttaa|hassata" ;
+firnie+V:firni V_EČČIE "viskata|singota" ;
+fuknie+V:fukni V_EČČIE "tehdä nopeasti|hurauttaa|kulauttaa|hassata" ;
 !! These Below exist in xml but lack Finnish translation
 avvuo+V:avvuo V_PUNUO "" ;
 furskua+V:furska V_KANDUA "" ;
