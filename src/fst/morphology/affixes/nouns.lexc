@@ -1592,7 +1592,8 @@ LEXICON NMN_KALA !!≈ @CODE@ kala:kala
 	NMN_KALA-PL  ;
 LEXICON NMN_KALA-PL
  PLNOMSUF-USUALLY-WEAK ;
-:%^A2O%>j PL-GEN/COM/APRSUF_EN ;
+:%^A2O%>i PL-GEN/COM/APRSUF_N ; ! kaloin, taboin: VepKar has only -oin (9,984 plural genitives, no -ojen); text -oin 904, -ojen 78
++Use/NG:%^A2O%>j PL-GEN/COM/APRSUF_EN ; ! -ojen as in Finnish (sanojen 75 in text)
 :%^A2O%>i PLPARSUF_Zero ;
 :%^A2O%>i PLINSSUF ;
 +Pl:%^A2O%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
@@ -1620,7 +1621,8 @@ LEXICON NMN_PADA-SG
 
 LEXICON NMN_PADA-PL
 :%^WGStem PLNOMSUF-USUALLY-WEAK ;
-:%^A2O%>j PL-GEN/COM/APRSUF_EN ;
+:%^A2O%>i PL-GEN/COM/APRSUF_N ; ! kaloin, taboin: VepKar has only -oin (9,984 plural genitives, no -ojen); text -oin 904, -ojen 78
++Use/NG:%^A2O%>j PL-GEN/COM/APRSUF_EN ; ! -ojen as in Finnish (sanojen 75 in text)
 :%^A2O%>i PLPARSUF_Zero ;
 :%^A2O%>i PLINSSUF ;
 +Pl:%^A2O%>i%^WGStem OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ;
