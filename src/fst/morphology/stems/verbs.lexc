@@ -848,7 +848,7 @@ juoksendella+V:juoksendel V_EZITELLAE  "juoksennella" ;
 juoksetuttua+V:juoksetutta V_LIIKUTTUA  "juoksettaa" ;
 juoksuttua+V:juoksutta V_LIIKUTTUA  "juoksuttaa" ;
 juondua+V:juonda V_HEITTIÄ  "vetää perässään" ;
-juosta+V:juoks V_JUOSTA_BACK  "juosta" ;
+juosta+V:juo V_JUOSTA_BACK  "juosta" ;
 juotattua+V:juotatta V_LIIKUTTUA  "janottaa" ;
 juottua+V:juotta V_HEITTIÄ  "juottaa (sekä juomaa että metallia)" ;
 juovuo+V:juovu V_PUNUO  "saada häkää" ;

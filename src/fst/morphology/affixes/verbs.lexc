@@ -655,25 +655,34 @@ LEXICON V_NOSTA/XX_01 !!≈ * **@CODE@** nosta:no
 
 LEXICON V_JUOSTA_BACK !!≈ * **@CODE@** juosta:juoks
 :%{H%} V_JUOSTA_01 ;
-LEXICON V_JUOSTA_01 !!≈ * **@CODE@** juosta:juoks
+LEXICON V_JUOSTA_01 !!≈ * **@CODE@** juosta:juo
+! Rewritten 2026-12-09 (the old class generated nothing attested: juokzen, juoksta). Stem juo + ks before vowel
+! endings, + s before consonant endings (as V_NOSTA), no voicing: juoksen, juoksou, juoksi, juoksis, juoksemah;
+! juosta, juostah, juostih, juostes, juossuh, juostu, juoskua.
+:ks V_JUOSTA_VOWEL ;
+:s V_JUOSTA_CONSONANT ;
+
+LEXICON V_JUOSTA_VOWEL
 +Act:%>e INDPRSSG1 ;
 +Act:%>e INDPRSSG2 ;
 +Act:%>o INDPRSSG3_BACK ;
 +Act:%>e INDPRSPL1 ;
 +Act:%>e INDPRSPL2 ;
-+Act: INDPRSPL3_dah ;
 +Act:%>e INDPRSCONNEG ;
-! MORE WORK NEEDED 2015-11
 +Act: INDPRTSG1     ;
 +Act: INDPRTSG2     ;
 +Act: INDPRTSG3     ;
 +Act: INDPRTPL1     ;
 +Act: INDPRTPL2     ;
++Act: CONDPRS_IS_BACK ;
+:i ACT-PRSPRC_OSTAI ;
+:e M-INF ;
+
+LEXICON V_JUOSTA_CONSONANT
++Act: INDPRSPL3_DAh ;
 +Act: INDPRTPL3_dih     ;
 +Act: INDPRTCONNEG_nUh ;
 +Act: INDPRTCONNEGPL3_DU ;
-
-+Act:%^VOICE CONDPRS_IS_BACK ;
 +Act: CONDPRSPL3_DAs ;
 +Act: CONDPRT_nUs ;
 +Act: CONDPRTPL3_DAnnUs ;
@@ -681,14 +690,11 @@ LEXICON V_JUOSTA_01 !!≈ * **@CODE@** juosta:juoks
 +Act: POTPL3_DAnneh ;
 +Act: IMPRT_GA ;
 +Act: IMPRTPL3_DAhes ;
-
-:%^VOICEi ACT-PRSPRC_OSTAI ;
 : ACT-PRFPRC_nUH ;
 : PSS-PRSPRC_DAvU ;
 : PSS-PRFPRC_DU ;
-:%^VOICEe M-INF ;
-+Inf:%>d%{aä%}%^WGStem K ;
-+Ger+Temp:%>de%^WGStems K ;
++Inf:%>%{dtlnr%}%{aä%} K ;
++Ger+Temp:%>%{dtlnr%}es K ;
 
 LEXICON V_NÄHTÄ !!≈ * **@CODE@** nähtä:nä
 :%{H%} V_NÄHTÄ_01 ;
