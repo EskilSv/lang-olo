@@ -2329,7 +2329,7 @@ LEXICON CONDPRT_nUs
 +Cond+Prt+Sg1:%>%{lnrs%}%{uy%}%^WGStem%>zin K ;
 +Cond+Prt+Sg2:%>%{lnrs%}%{uy%}%^WGStem%>zit K ;
 +Cond+Prt+Sg3:%>%{lnrs%}%{uy%}%^WGStem%>s K ;
-+Cond+Prt+Sg3:%>%{lnrs%}%{uy%}%^WGStem%>z K ;
++Use/NG+Cond+Prt+Sg3:%>%{lnrs%}%{uy%}%^WGStem%>z K ; ! none in text (-s 314: ollus, voinnus)
 +Cond+Prt+Pl1:%>%{lnrs%}%{uy%}%^WGStem%>zimm%{oö%} K ;
 +Cond+Prt+Pl2:%>%{lnrs%}%{uy%}%^WGStem%>zitt%{oö%} K ;
 +Cond+Prt+ConNeg:%>%{lnrs%}%{uy%}%^WGStem%>s K ;
@@ -2337,7 +2337,7 @@ LEXICON CONDPRT_nus
 +Cond+Prt+Sg1:%>%{lnrs%}u%^WGStem%>zin K ;
 +Cond+Prt+Sg2:%>%{lnrs%}u%^WGStem%>zit K ;
 +Cond+Prt+Sg3:%>%{lnrs%}u%^WGStem%>s K ;
-+Cond+Prt+Sg3:%>%{lnrs%}u%^WGStem%>z K ;
++Use/NG+Cond+Prt+Sg3:%>%{lnrs%}u%^WGStem%>z K ; ! none in text (-s 314: ollus, voinnus)
 +Cond+Prt+Pl1:%>%{lnrs%}u%^WGStem%>zimmo K ;
 +Cond+Prt+Pl2:%>%{lnrs%}u%^WGStem%>zitto K ;
 +Cond+Prt+ConNeg:%>%{lnrs%}u%^WGStem%>s K ;
@@ -2345,7 +2345,7 @@ LEXICON CONDPRT_nys
 +Cond+Prt+Sg1:%>%{lnrs%}y%^WGStem%>zin K ;
 +Cond+Prt+Sg2:%>%{lnrs%}y%^WGStem%>zit K ;
 +Cond+Prt+Sg3:%>%{lnrs%}y%^WGStem%>s K ;
-+Cond+Prt+Sg3:%>%{lnrs%}y%^WGStem%>z K ;
++Use/NG+Cond+Prt+Sg3:%>%{lnrs%}y%^WGStem%>z K ; ! none in text (-s 314: ollus, voinnus)
 +Cond+Prt+Pl1:%>%{lnrs%}y%^WGStem%>zimmö K ;
 +Cond+Prt+Pl2:%>%{lnrs%}y%^WGStem%>zittö K ;
 +Cond+Prt+ConNeg:%>%{lnrs%}y%^WGStem%>s K ;
@@ -2354,7 +2354,7 @@ LEXICON CONDPRT_nnus
 +Cond+Prt+Sg1:%^WGStem%>n%{lnrs%}u%>zin K ;
 +Cond+Prt+Sg2:%^WGStem%>n%{lnrs%}u%>zit K ;
 +Cond+Prt+Sg3:%^WGStem%>n%{lnrs%}u%>s K ;
-+Cond+Prt+Sg3:%^WGStem%>n%{lnrs%}u%>z K ;
++Use/NG+Cond+Prt+Sg3:%^WGStem%>n%{lnrs%}u%>z K ; ! none in text (-s 314: ollus, voinnus)
 +Cond+Prt+Pl1:%^WGStem%>n%{lnrs%}u%>zimmo K ;
 +Cond+Prt+Pl2:%^WGStem%>n%{lnrs%}u%>zitto K ;
 +Cond+Prt+ConNeg:%^WGStem%>n%{lnrs%}u%>s K ;
@@ -2362,7 +2362,7 @@ LEXICON CONDPRT_nnys
 +Cond+Prt+Sg1:%^WGStem%>n%{lnrs%}y%>zin K ;
 +Cond+Prt+Sg2:%^WGStem%>n%{lnrs%}y%>zit K ;
 +Cond+Prt+Sg3:%^WGStem%>n%{lnrs%}y%>s K ;
-+Cond+Prt+Sg3:%^WGStem%>n%{lnrs%}y%>z K ;
++Use/NG+Cond+Prt+Sg3:%^WGStem%>n%{lnrs%}y%>z K ; ! none in text (-s 314: ollus, voinnus)
 +Cond+Prt+Pl1:%^WGStem%>n%{lnrs%}y%>zimmö K ;
 +Cond+Prt+Pl2:%^WGStem%>n%{lnrs%}y%>zittö K ;
 +Cond+Prt+ConNeg:%^WGStem%>n%{lnrs%}y%>s K ;
