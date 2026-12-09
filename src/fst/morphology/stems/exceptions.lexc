@@ -170,7 +170,7 @@ kunne+Adv:kunne PRON-INTERR_ "minne, mihin, kunne" ;
 
 
 
-mahto+N:mahto N_HÖRÖ "" ;
+mahto+N:mahto%^NoGrad N_KYNDÖ "" ;
 !! identitiettu
 !! iänenando
 !! iänenandolippu

@@ -58,16 +58,10 @@ LEXICON N_LUBA !!≈ @CODE@ luba:luba
 LEXICON N_LUBA-PL
 :%{H%} NMN_LUBA-PL ;
 
-LEXICON N_KALA-SG
-:%^NoGrad N_PADA ; ! as N_PADA without consonant gradation
-
 LEXICON N_KALA-PL
 :%^NoGrad%{H%} NMN_KALA-PL ;
 LEXICON N-HUM_KALA
 +Sem/Hum: NMN_KALA ;
-
-LEXICON N_HERY-SG
-:%^NoGrad N_IDY-SG ; ! as N_IDY-SG without consonant gradation
 
 LEXICON N_HERY-PL
 :%^NoGrad N_IDY-PL ; ! as N_IDY-PL without consonant gradation
@@ -87,13 +81,8 @@ LEXICON N_IDY-SG
 LEXICON N_IDY-PL
 :%{H%} NMN_LUGU/IDY-PL        ;
 
-LEXICON N_HÖRÖ !!≈ @CODE@ hörö:hörö
-:%^NoGrad N_KYNDÖ ; ! as N_KYNDÖ without consonant gradation
-
 LEXICON N_HÖRÖ-SG
 :%^NoGrad%{H%} NMN_RUNO/HÖRÖ-SG   ;
-LEXICON N_HÖRÖ-PL
-:%^NoGrad N_KYNDÖ-PL ; ! as N_KYNDÖ-PL without consonant gradation
 
 LEXICON N_KYNDÖ !!≈ @CODE@ kyndö:kyndö
 !! Gradation Yes
@@ -149,15 +138,6 @@ LEXICON N_AKKU-PL
 ! (2026-12-09 count over words with 3+ plural tokens: N_KNIIGU 26 of 416 both, N_AKKU 3/108, N_MÄRGY 21/185,
 ! N_PADA 4/65; N_LUBA 1/64 and no -oi word, so it has none). Remove where evidence says a class never has it.
 @D.Prop.on@@P.Alt.on@+Use/NG:@D.Prop.on@@P.Alt.on@%{H%} NMN_MÄRGY-PL-OBL ; ! kartii beside kartoi, kursii beside kursoi
-
-LEXICON N_KNIIGU !!≈ @CODE@ kniigu:kniiga
-:%^NoGrad N_AKKU ; ! as N_AKKU without consonant gradation
-
-LEXICON N_KNIIGU-SG
-:%^NoGrad N_AKKU-SG ; ! as N_AKKU-SG without consonant gradation
-
-LEXICON N_KNIIGU-PL
-:%^NoGrad N_AKKU-PL ; ! as N_AKKU-PL without consonant gradation
 
 LEXICON N_MÄRGY !!≈ @CODE@ märgy:märgä
 !! Gradation Yes
@@ -508,9 +488,6 @@ LEXICON N_PUHTAHUS-SG
 :%^NoGrad%{H%} NMN_PUHTAHUS/VÄHYS-SG ;
 LEXICON N_PUHTAHUS-PL
 :%{H%} NMN_PUHTAHUS/VÄHYS-PL ;
-
-LEXICON N_AIGOMUS
- :%^NoGrad N_ALUS ;
 
 LEXICON N_ALUS !!≈ @CODE@ alus:aluks
 !! Gradation No

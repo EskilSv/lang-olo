@@ -339,3 +339,11 @@ VR_KANDUA-SG3 -> (removed: its one entry, löyhähtiäkseh, also filed in VR_OTT
 V_AVATA -> V_ALLATA
 V_ARVOTA -> V_KIKOTA
 V_BAUHUTA -> V_KIKOTA
+N_KALA-SG -> N_PADA + %^NoGrad on the entry (gradation per entry, tools/giellalt/grade_evidence.py)
+N_HERY-SG -> N_IDY-SG + %^NoGrad on the entry (gradation per entry, tools/giellalt/grade_evidence.py)
+N_HÖRÖ -> N_KYNDÖ + %^NoGrad on the entry (gradation per entry, tools/giellalt/grade_evidence.py)
+N_HÖRÖ-PL -> N_KYNDÖ-PL + %^NoGrad on the entry (gradation per entry, tools/giellalt/grade_evidence.py)
+N_KNIIGU -> N_AKKU + %^NoGrad on the entry (gradation per entry, tools/giellalt/grade_evidence.py)
+N_KNIIGU-SG -> N_AKKU-SG + %^NoGrad on the entry (gradation per entry, tools/giellalt/grade_evidence.py)
+N_KNIIGU-PL -> N_AKKU-PL + %^NoGrad on the entry (gradation per entry, tools/giellalt/grade_evidence.py)
+N_AIGOMUS -> N_ALUS + %^NoGrad on the entry (gradation per entry, tools/giellalt/grade_evidence.py)
