@@ -658,6 +658,8 @@ E1   !!≈ * @CODE@
  @D.Num.Sg@         !!≈ |  **@CODE@** | on lines writing +Pl: not for singular-only nouns
  @D.Num.Pl@         !!≈ |  **@CODE@** | on lines writing +Sg: not for plural-only nouns
  @C.Num@            !!≈ |  **@CODE@** | cleared at the compound boundary
+ @P.Prop.on@        !!≈ |  **@CODE@** | proper noun (set where Root enters the proper-noun lexicons)
+ @D.Prop.on@        !!≈ |  **@CODE@** | on alternative common-noun forms (+Use/NG plurals): not for proper nouns
 !! 
 !! For languages that allow compounding, the following flag diacritics are needed
 !! to control position-based compounding restrictions for nominals. Their use is
@@ -777,11 +779,11 @@ LEXICON Root
    interjections  ;  !!≈ * @CODE@
    nouns   ;	     !!≈ * @CODE@
    pronouns    ;     !!≈ * @CODE@
-   propernouns    ;  !!≈ * @CODE@
-   propernouns-toponyms    ;  !!≈ * @CODE@
+   @P.Prop.on@ propernouns    ;  !!≈ * @CODE@
+   @P.Prop.on@ propernouns-toponyms    ;  !!≈ * @CODE@
    quantifiers    ;  !!≈ * @CODE@
    verbs	  ;	     !!≈ * @CODE@
-   rus-Cyrl-2-Lat-ProperNouns ;  !!≈ * **@CODE@** Derived from urj-Cyrl
+   @P.Prop.on@ rus-Cyrl-2-Lat-ProperNouns ;  !!≈ * **@CODE@** Derived from urj-Cyrl
    Pronoun-types ;
    Abbreviation ;	! stems/abbr.lexc
    Acronym ;    	! stems/acro.lexc
@@ -795,7 +797,7 @@ LEXICON Root
  A_NEWWORDS ;     !!≈ **@CODE@** adjectives
  ADV_NEWWORDS ;	  !!≈ **@CODE@** adverbs
  N_NEWWORDS ;     !!≈ **@CODE@** nouns
- PROP_NEWWORDS ;     !!≈ **@CODE@** proper nouns
+ @P.Prop.on@ PROP_NEWWORDS ;     !!≈ **@CODE@** proper nouns
  V_NEWWORDS ;     !!≈ **@CODE@** verbs
 
 LEXICON Abbreviation

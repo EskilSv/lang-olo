@@ -44,6 +44,10 @@ LEXICON N_PADA-SG
 :%{H%} NMN_PADA-SG ; ! was NMN_PADA, which added the a->o plural to N_LUBA (kodoi 0 in text, kodii 153)
 LEXICON N_PADA-PL
 :%{H%} NMN_PADA-PL ;
+! Alternative plural (+Use/NG), as Finnish omenia/omenoita: text has both types for some words of the class
+! (2026-12-09 count over words with 3+ plural tokens: N_KNIIGU 26 of 416 both, N_AKKU 3/108, N_MÄRGY 21/185,
+! N_PADA 4/65; N_LUBA 1/64 and no -oi word, so it has none). Remove where evidence says a class never has it.
+@D.Prop.on@+Use/NG:@D.Prop.on@%{H%} NMN_LUBA-PL-OBL ; ! vezii beside vezoi
 
 
 LEXICON N_LUBA !!≈ @CODE@ luba:luba
@@ -141,6 +145,10 @@ LEXICON N_AKKU-SG
 :%{H%} NMN_AKKU-SG ;
 LEXICON N_AKKU-PL
 :%{H%} NMN_AKKU-PL ;
+! Alternative plural (+Use/NG), as Finnish omenia/omenoita: text has both types for some words of the class
+! (2026-12-09 count over words with 3+ plural tokens: N_KNIIGU 26 of 416 both, N_AKKU 3/108, N_MÄRGY 21/185,
+! N_PADA 4/65; N_LUBA 1/64 and no -oi word, so it has none). Remove where evidence says a class never has it.
+@D.Prop.on@+Use/NG:@D.Prop.on@%{H%} NMN_MÄRGY-PL-OBL ; ! kartii beside kartoi, kursii beside kursoi
 
 LEXICON N_KNIIGU !!≈ @CODE@ kniigu:kniiga
 :%^NoGrad N_AKKU ; ! as N_AKKU without consonant gradation
@@ -164,6 +172,10 @@ LEXICON N_MÄRGY-SG
 
 LEXICON N_MÄRGY-PL
 :%{H%} NMN_MÄRGY-PL ;
+! Alternative plural (+Use/NG), as Finnish omenia/omenoita: text has both types for some words of the class
+! (2026-12-09 count over words with 3+ plural tokens: N_KNIIGU 26 of 416 both, N_AKKU 3/108, N_MÄRGY 21/185,
+! N_PADA 4/65; N_LUBA 1/64 and no -oi word, so it has none). Remove where evidence says a class never has it.
+@D.Prop.on@+Use/NG:@D.Prop.on@%{H%} NMN_AKKU-PL-OBL-ALT ; ! ohjelmoi beside ohjelmii, ižändöi beside ižändii
 
 
 
@@ -697,7 +709,16 @@ LEXICON NMN_AKKU-SG
 @D.Num.Pl@+Sg:@D.Num.Pl@ OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ;
 LEXICON NMN_AKKU-PL
 :%^WGStem PLNOMSUF-USUALLY-WEAK ;
-:%^A2O%>i PL-GEN/COM/APRSUF_N ; 
+ NMN_AKKU-PL-OBL ;
+LEXICON NMN_AKKU-PL-OBL !!= the -oi plural without the nominative
+:%^A2O%>i PL-GEN/COM/APRSUF_OIN ;
+:%^A2O%>i PLPARSUF_Zero ;
+:%^A2O%>i%^WGStem PLINSSUF ;
+@D.Num.Sg@+Pl:@D.Num.Sg@%^A2O%>i%^WGStem OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ;
+@D.Num.Sg@+Pl:@D.Num.Sg@%^A2O%>i OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ;
+
+LEXICON NMN_AKKU-PL-OBL-ALT !!= as NMN_AKKU-PL-OBL for another class's alternative plural (one +Use/NG tag)
+:%^A2O%>i PL-GEN/COM/APRSUF_N ;
 :%^A2O%>i PLPARSUF_Zero ;
 :%^A2O%>i%^WGStem PLINSSUF ;
 @D.Num.Sg@+Pl:@D.Num.Sg@%^A2O%>i%^WGStem OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ;
@@ -993,6 +1014,8 @@ LEXICON NMN_MÄRGY-SG
 
 LEXICON NMN_MÄRGY-PL
 :%^WGStem PLNOMSUF-USUALLY-WEAK ;
+ NMN_MÄRGY-PL-OBL ;
+LEXICON NMN_MÄRGY-PL-OBL !!= the -i plural (the a/ä drops) without the nominative
 :%^RmVow%>i PL-GEN/COM/APRSUF_EN ; 
 :%^RmVow%>i PLPARSUF_i ;
 :%^WGStem%^RmVow%>i PLINSSUF ;
@@ -1298,6 +1321,8 @@ LEXICON NMN_KALA-PL
 
 LEXICON NMN_LUBA-PL
 :%^WGStem PLNOMSUF-USUALLY-WEAK ; ! luvat
+ NMN_LUBA-PL-OBL ;
+LEXICON NMN_LUBA-PL-OBL !!= the plural that drops the a, without the nominative
 :%^RmVow%>i PL-GEN/COM/APRSUF_EN ; ! lubien, sobien, bobien (text 4, 37, 11)
 :%^RmVow%>i PLPARSUF_i ; ! lubii
 :%^RmVow%>i%^WGStem PLINSSUF ; ! luvin
@@ -1318,7 +1343,9 @@ LEXICON NMN_PADA-SG
 
 LEXICON NMN_PADA-PL
 :%^WGStem PLNOMSUF-USUALLY-WEAK ;
-:%^A2O%>i PL-GEN/COM/APRSUF_N ; ! kaloin, taboin: VepKar has only -oin (9,984 plural genitives, no -ojen); text -oin 904, -ojen 78
+ NMN_PADA-PL-OBL ;
+LEXICON NMN_PADA-PL-OBL !!= the a > o plural without the nominative
+:%^A2O%>i PL-GEN/COM/APRSUF_OIN ; ! kaloin, taboin: VepKar has only -oin (9,984 plural genitives, no -ojen); text -oin 904, -ojen 78
 +Use/NG:%^A2O%>j PL-GEN/COM/APRSUF_EN ; ! -ojen as in Finnish (sanojen 75 in text)
 :%^A2O%>i PLPARSUF_Zero ;
 :%^A2O%>i PLINSSUF ;
@@ -2012,6 +2039,15 @@ LEXICON PL-GEN/COM/APRSUF_EN
 @D.Num.Sg@+Pl+Gen:@D.Num.Sg@%^GS%>en K ;
 @D.Num.Sg@+Pl+Com:@D.Num.Sg@%^GS%>enke K ;
 @D.Num.Sg@+Pl+Apr:@D.Num.Sg@%^GS%>ell%{uy%}%{oö%} K ;
+
+LEXICON PL-GEN/COM/APRSUF_OIN !!= the -oi plural of a/ä-stems (akkoin, kaloin). Text, N_AKKU words:
+!! genitive both grades (pruazniekkoin 35 / pruazniekoin 27, virguniekkoin 21 / virguniekoin 37; strong as in the
+!! old *-oiden, cf. Finnish jalkoin), comitative mostly weak (-oinke weak 48, strong 10).
+@D.Num.Sg@+Pl+Gen:@D.Num.Sg@%^GS%>n K ;
+@D.Num.Sg@+Use/NG+Pl+Gen:@D.Num.Sg@%^GW%>n K ;
+@D.Num.Sg@+Pl+Com:@D.Num.Sg@%^GW%>nke K ;
+@D.Num.Sg@+Use/NG+Pl+Com:@D.Num.Sg@%^GS%>nke K ;
+@D.Num.Sg@+Pl+Apr:@D.Num.Sg@%^GS%>ll%{uy%}%{oö%} K ;
 
 LEXICON PL-GEN/COM/APRSUF_N
 @D.Num.Sg@+Pl+Gen:@D.Num.Sg@%^GS%>n K ;
