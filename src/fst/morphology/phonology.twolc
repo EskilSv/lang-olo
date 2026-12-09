@@ -241,6 +241,7 @@ GRC =  [ [ ( %> ) %{aä%}: | [ %{oö%}: |o|ö] | %{uy%}: | Vow: | :Vow ] ( %>  i
 
 ! weak grade of a noun stem: (harmony) (plural i) ^WGStem (d:v, d:j contexts added 2026-12-09)
 WT = (HarmDummy:) ( [%^A2O:|%^RmVow:] %> i ) %^WGStem: %> ; ! not ^E1 (past, passive: suudittih, hoidetah stay strong)
+WV = (HarmDummy:) %^WGStem: (%^RmVow:) %> ; ! weak verb stem (2026-12-09): sego^WGStem>t, sugi^WGStem^RmVow>i
 
 ! oma:ommaa, 
 ! Subsequent Long Vowel
@@ -734,6 +735,7 @@ i:0 <=> o _ (HarmDummy:)  %^ILoss: %> l [ %{oö%}: |o|ö] i ;
 !! **Rule: @RULENAME@**
 !! ```
 g:j <=> i _ [ a: ] (HarmDummy:) ( %> i ) %^WGStem:0 ;
+        Vow i _ [ a: | ä: | e | o | u | y | ö ] WV ; ! after an i-diphthong (verbs, VepKar 2026-12-09): čäijätä, oijeta, muijota
 !!€ poiga%^WGStem%>n
 !!€ poija0%>n
 !! ```
@@ -741,6 +743,8 @@ g:j <=> i _ [ a: ] (HarmDummy:) ( %> i ) %^WGStem:0 ;
 "g:v"
 !! **Rule: @RULENAME@**
 g:v <=> [ o | u ] _ (HarmDummy:) [e|u] (HarmDummy:) %^WGStem:0 ;
+        [ #: | Cns: ] [ a | e | i | o | u | y | ä | ö ] _ [ o | u | y | ö | i: ] WV ; ! verbs (VepKar 2026-12-09): sevota, livota, tavon, suvin
+        [ ö y: | o u: | ä y: | a u: ] _ [ a: | ä: | o | ö ] WV ; ! pövvätä, bövvätä
         # Cns* [ o | u ] _ a: (HarmDummy:) ([%^A2O:|%^RmVow:] %> i) %^WGStem:0 ; ! suga suvan
 !!jogi+N+Sg+Gen: __river/joki__
 !!€ jog%{back%}e%^WGStem%>n
@@ -755,6 +759,7 @@ g:v <=> [ o | u ] _ (HarmDummy:) [e|u] (HarmDummy:) %^WGStem:0 ;
 !! **@RULENAME@**  
 g:l <=> l _ (HarmDummy:) [[ a: ] (HarmDummy:) ((%^A2O:|%^RmVow:) %> i )| i | e | u ] (HarmDummy:) %^WGStem:0 ;
         l _ Vow: (HarmDummy:) %^WGStem: %^RmVow: %> i ; ! weak plural when the vowel drops: sellil, nällil (VepKar)
+        l _ [ ä: | o | ö | y | u ] WV ; ! verbs: hylgätä hyllätäh (VepKar 2026-12-09)
 !!€ sulga%^WGStem%>n
 !!€ sulla0%>n
 !!€ jalga%^A2O%>i%^WGStem%>s
@@ -769,6 +774,7 @@ g:l <=> l _ (HarmDummy:) [[ a: ] (HarmDummy:) ((%^A2O:|%^RmVow:) %> i )| i | e |
 !! **@RULENAME@**  
 !! ```
 g:r <=> r _ (HarmDummy:) [[ a: ] (HarmDummy:) ( %> i )| i | e |ä|ö:] (HarmDummy:) %^WGStem:0 ;
+        r _ [ o | u | y | ö ] WV ; ! verbs: virgota virrotah (VepKar 2026-12-09)
 !!€# särge%^WGStem%>n
 !!€0 särre0%>n
 !!€# kergi%^WGStem%>t%{aäPar%}
@@ -792,6 +798,7 @@ d:v <=> [ ö y: | o u: ] _ [ ä: | a ] (HarmDummy:) %^WGStem:0 ; !!= @CODE@
         [ i ä | y ö ] _ [ y | ö ] WT ; ! riädy riävyn, hyödy hyövyn
         [ u o: | u: ] _ [ o | u | i ] WT ; ! muodo muvvon, suudo suvvon, taudi tavvin
         [ ö y: | o u: ] _ [ ö | o ] WT ; ! löydö lövvön, oudo ovvon
+        [ #: | Cns: ] [ e | u | y | ö ] _ i: WV ; ! verbs: sydie syvitäh (VepKar 2026-12-09); not after a, ä, o: d:0 (käzi käis, kodi koin)
 !!€ täydy%{front%}%^WGStem
 !!€ tävvy00
 
@@ -814,6 +821,7 @@ d:j <=> [ u a ] _ [ i ] (%{back%}:) %^WGStem: [ (%^E1:) %> | # ] ; ! # : luadie 
 !!€ tiijo0%>n
         i e:  _ ä: (%{front%}:) %^WGStem: %> ;
         Vow i _ [ o | u | y | ö | a: | ä: ] WT ; ! after an i-diphthong (2026-12-09): hoido hoijon, viidu viijan
+        Vow i _ e l (HarmDummy:) %^WGStem: %> ; ! -ella verbs: uidella uijellah (VepKar 2026-12-09)
 !!€ tiedä%^WGStem%>n
 !!€ tiijä0%>n
 
@@ -821,6 +829,7 @@ d:j <=> [ u a ] _ [ i ] (%{back%}:) %^WGStem: [ (%^E1:) %> | # ] ; ! # : luadie 
 "y:v"
 !! **Rule: @RULENAME@**
 y:v <=>  [ ö | ä ] _ d: [ ä: | (%{front%}:) e | y ] (%{front%}:) %^WGStem: [%>| #:] ;
+         [ ö | ä ] _ g:v [ ä: | ö ] WV ; ! pöygätä pövvätäh (VepKar 2026-12-09)
          ö _ d:v ö WT ; ! löydö lövvön (2026-12-09)
 !!€# täydy%^WGStem
 !!€0 tävvy0
@@ -829,6 +838,7 @@ y:v <=>  [ ö | ä ] _ d: [ ä: | (%{front%}:) e | y ] (%{front%}:) %^WGStem: [%
 "u:v"
 !! **Rule: @RULENAME@**
 u:v <=> [ o | u ] _ d: [ a: | (%{back%}:) e | u ] (%{back%}:) %^WGStem: [%>| #:] ;
+        [ a | o ] _ g:v [ a: | o ] WV ; ! back pendant of pövvätä (2026-12-09)
         [ a | o | u ] _ d:v [ a: | i | o | u ] WT ; ! haudu havvan, taudi tavvin, oudo ovvon, suudo suvvon (2026-12-09)
 !! juodu+N+Pl+Ade
 !!€ juoda%{back%}%^RmVow%>i%^WGStem%>l
@@ -963,6 +973,7 @@ d:n <=>
 !! ```
 č:0 <=> _ č [ ((HarmDummy:) %>) Vow | Vow: (HarmDummy:) %> i ] %^WGStem:0 ; !! * @CODE@ suvaija:suvaičen
         _ č e n (HarmDummy:) %^WGStem:0 ; ! jouččen- : joučen, joučendu (VepKar); not -el: kačella has its own rule
+        _ č e l (HarmDummy:) %^WGStem:0 %> ; ! -ella verbs: kačella kačeltih (VepKar 2026-12-09; the rule meant above did not apply)
  _ č Vow: (HarmDummy:) %^WGStem:0 ; 
 !! ```
 
@@ -985,7 +996,7 @@ k:0 <=> _ s (HarmDummy:) %^KS2S:0 ;
 !! **@RULENAME@**  aika: ajan
 g:0 <=>
         [ Vow: - [ o | u ] ] _ i s (HarmDummy:) %> d: [ %{aä%}: %^WGStem: | i h ] ;
-        [ Vow - [ o | u ] ] _ (HarmDummy:) e: (HarmDummy:) %^WGStem:0 %> ;
+        [ [ Vow - [ o | u | i ] ] | [ #: | Cns ] i ] _ (HarmDummy:) e: (HarmDummy:) %^WGStem:0 %> ; ! not after an i-diphthong: oigeta oijetah (g:j)
 !!€ väge%{front%}%^WGStem>n
 !!€ vä0i00%>n
         [ Vow: - [ o | u ] ] _ i Cns:+ (HarmDummy:) (%^Pen:) %^WGStem: ; ! V-VV_03 weak slots: paista, paistah (2026-12-09: without ^Pen)
@@ -1018,6 +1029,7 @@ t:l <=> l (HarmDummy:) %> _ (%{aä%}:|a|ä) %^WGStem: ;
 !! **@RULENAME@**  
 b:v <=> [ #: ] Cns* Vow ( r | l | Vow ) _ (HarmDummy:) Vow (HarmDummy:) %^WGStem:0 ;
         [ #: ] Cns* Vow ( r | l | Vow ) _ e n (HarmDummy:) %^WGStem:0 ; ! kyben- : kyven, kyvendy (VepKar)
+        [ #: ] Cns* Vow ( r | l | Vow ) _ Vow: WV ; ! verbs, the vowel may drop: kuobie kuovin (VepKar 2026-12-09)
         [ #: ] Cns* Vow ( r | l | Vow ) _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem:0 ; ! weak plural: kilbu kilvois
         [ #: ] Cns* Vow ( r | l | Vow ) _  [ Vow: (HarmDummy:) %^Pen: %^WGStem:0 %> ] ;
 ! [ #: ] Cns* Vow ( r | l | Vow ) _  [ GRC | %^TS:0 i (HarmDummy:) %^WGStem:0 %> ] ;

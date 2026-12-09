@@ -8559,7 +8559,7 @@ zvonu+N:zvonu N_IDY  "sointi" ;
 änkytys+N:änkytyks N_ALUS  "änkytys" ;
 ärineh+N:ärineh%^NoGrad N_HUIKEH  "ärinä" ;
 äättömys+N:äättömy N_PUHTAHUS  "äättömyys" ;
-ögy+N:ögy N_IDY  "mutina" ;
+ögy+N:ögy%^NoGrad N_IDY  "mutina" ;
 öhkeh+N:öhkeh%^NoGrad N_HUIKEH  "voihke" ;
 öllöstökki+N:öllöstökki N_HÄKKI  "tolvana" ;
 ööttömys+N:ööttömy N_PUHTAHUS  "ööttömys" ;
