@@ -653,6 +653,11 @@ E1   !!≈ * @CODE@
  @P.NeedNoun.ON@    !!≈ |  **@CODE@** | (Dis)allow compounds with verbs unless nominalised
  @D.NeedNoun.ON@    !!≈ |  **@CODE@** | (Dis)allow compounds with verbs unless nominalised
  @C.NeedNoun@       !!≈ |  **@CODE@** | (Dis)allow compounds with verbs unless nominalised
+ @P.Num.Sg@         !!≈ |  **@CODE@** | singular-only noun (set in the stem entry)
+ @P.Num.Pl@         !!≈ |  **@CODE@** | plural-only noun (set in the stem entry)
+ @D.Num.Sg@         !!≈ |  **@CODE@** | on lines writing +Pl: not for singular-only nouns
+ @D.Num.Pl@         !!≈ |  **@CODE@** | on lines writing +Sg: not for plural-only nouns
+ @C.Num@            !!≈ |  **@CODE@** | cleared at the compound boundary
 !! 
 !! For languages that allow compounding, the following flag diacritics are needed
 !! to control position-based compounding restrictions for nominals. Their use is

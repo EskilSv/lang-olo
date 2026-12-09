@@ -1343,7 +1343,7 @@ olenduala+N:olendu#ala N_KALA ;
 oliifu+N:oliifa N_KNIIGU ;
 oliivu+N:oliiva N_KNIIGU ;
 oliivupuu+N:oliivu#puu N_KUU ;
-olimpiiskoit+N:olimpiiskoi N_JÄNÖI-PL ;
+@P.Num.Pl@olimpiiskoit+N:@P.Num.Pl@olimpiiskoi N_JÄNÖI ;
 olimpiuadu+N:olimpiuada N_KNIIGU ;
 olopaikku+N:olo#paikka N_AKKU ;
 olosija+N:olo#sija N_KALA ;

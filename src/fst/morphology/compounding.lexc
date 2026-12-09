@@ -2,13 +2,13 @@
 
 
 LEXICON R
- +Cmp#:# nouns ; ! NounRoot ;
- +Cmp/Hyph#:#- propernouns ;
+ @C.Num@+Cmp#:@C.Num@# nouns ; ! NounRoot ;
+ @C.Num@+Cmp/Hyph#:@C.Num@#- propernouns ;
 
 
 LEXICON RHyph
- +Cmp/Hyph#:0#- nouns ; ! evt restricting to NounRoot ;
- +Cmp/Hyph#:0#- propernouns ;
+ @C.Num@+Cmp/Hyph#:@C.Num@0#- nouns ; ! evt restricting to NounRoot ;
+ @C.Num@+Cmp/Hyph#:@C.Num@0#- propernouns ;
 
 LEXICON RNum
       +Use/Circ+Cmp/Hyph#:%-# nouns ; ! evt restricting to NounRoot ; ! For Num Cmp Noun, vi vil ikke ha Num Cmp Num 

@@ -8,10 +8,10 @@ test PROP_ "" ;
 !! ADD NOUNS BELOW!
 
 
-Sortavala+N+Prop:Sortavala N_KALA-SG "" ;
-Lahdenpohja+N+Prop:Lahden#pohja  N_KALA-SG "" ;
-Luadoga+N+Prop:Luadoga N_KALA-SG "" ;
-Moskva+N+Prop:Moakva N_KALA-SG "" ;
+Sortavala+N+Prop:Sortavala N_KALA "" ;
+Lahdenpohja+N+Prop:Lahden#pohja  N_KALA "" ;
+Luadoga+N+Prop:Luadoga N_KALA "" ;
+Moskva+N+Prop:Moakva N_KALA "" ;
 Abihud+N+Prop:Abihud PROP-MAL_KARJAL "" ;
 Ahas+N+Prop:Ahas PROP-MAL_KARJAL "" ;
 Aminadab+N+Prop:Aminadab PROP-MAL_KARJAL "" ;
@@ -53,12 +53,12 @@ Jefratjogi+N+Prop:Jefratjog N_JOGI ;
 Muikkuine+N+Prop:Muikku PRON_KARJALAINE "" ;
 Ninnineidoi+N+Prop:Ninnineidoi PROP_REBOI "" ;
 Ninnettäi+N+Prop:Ninnettäi N_ARTELI "" ;
-Muumitata+N+Prop:Muumitata N_KALA-SG "" ;
-Avia+N+Prop+Sem/Ant-Mal:Avia N_KALA-SG "" ;
-Hiskia+N+Prop+Sem/Ant-Mal:Hiskia N_KALA-SG "" ;
-Josia+N+Prop+Sem/Ant-Mal:Josia N_KALA-SG "" ;
-Salma+N+Prop+Sem/Ant-Mal:Salma N_KALA-SG "" ;
-Isaija+N+Prop+Sem/Ant-Mal:Isaija N_KALA-SG "" ;
+Muumitata+N+Prop:Muumitata N_KALA "" ;
+Avia+N+Prop+Sem/Ant-Mal:Avia N_KALA "" ;
+Hiskia+N+Prop+Sem/Ant-Mal:Hiskia N_KALA "" ;
+Josia+N+Prop+Sem/Ant-Mal:Josia N_KALA "" ;
+Salma+N+Prop+Sem/Ant-Mal:Salma N_KALA "" ;
+Isaija+N+Prop+Sem/Ant-Mal:Isaija N_KALA "" ;
 Hemuli+N+Prop:Hemuli N_ARTELI "" ;
 Galilei+N+Prop+Sem/Plc:Galilei N_ARTELI "" ;
 Matfei+N+Prop+Sem/Ant-Mal:Matfei N_ARTELI "" ;
@@ -104,7 +104,7 @@ Sroičanpäivy+N+Prop:Sroičanpäivä N_IŽÄNDY "" ;
 Äijypäivy+N+Prop:Äijypäivä N_IŽÄNDY "" ;
 
 Hurualistoliitto+N+Prop+Sem/Org:Hurualistoliitto PROP_KYNDÖ ;
-Vihandat+N+Prop+Sem/Org:Vihanda N_KNIIGU-PL ;
-Perussuomelazet+N+Prop+Sem/Org:Perussuomela N_KARJALAINE-PL ;
-Kristillisdemokruatat+N+Prop+Sem/Org:Kristillisdemokruatta N_AKKU-PL ;
+@P.Num.Pl@Vihandat+N+Prop+Sem/Org:@P.Num.Pl@Vihanda N_KNIIGU ;
+@P.Num.Pl@Perussuomelazet+N+Prop+Sem/Org:@P.Num.Pl@Perussuomela N_KARJALAINE ;
+@P.Num.Pl@Kristillisdemokruatat+N+Prop+Sem/Org:@P.Num.Pl@Kristillisdemokruatta N_AKKU ;
 Liike+N+Prop+Sem/Org:Liikkeh N_HUIKEH ; ! PROP_LIIKEH
