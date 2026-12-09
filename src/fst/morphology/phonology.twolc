@@ -832,10 +832,16 @@ d:z <=> [Vow | r | n ] _ (HarmDummy:) %^D2Z:0 %> i ;
 ! vuozi:vuod+d%{uy%}, armas:armas+d%{uy%}
 "d:t in partitive"
 !! **@RULENAME@**  
-d:t <=> [ d: | h | :t | (HarmDummy:) s ] (HarmDummy:) ( %^KS2S:0 ) %> _ ;
+d:t <=> [ d: | h | :t | (HarmDummy:) [ s | z:s ] ] (HarmDummy:) ( %^KS2S:0 ) %> _ ;
          [Vow | r | n ] _ (HarmDummy:) %> [ d: %{uy%}: | t y | t u ] ;
 !!€# pagis%>d%{aä%}%^WGStemh
 !!€0 pa0is%>ta0h
+
+"z:s before the partitive -tU"
+!! **@RULENAME@**  kuuzi: kuustu, as lapsi: lastu
+z:s <=> _ (HarmDummy:) %^KS2S:0 ;
+!!€ kuuz%^KS2S%>d%{uy%}
+!!€ kuus0%>tu
 
 "s:z"
 !! **Rule: @RULENAME@**
@@ -871,7 +877,7 @@ d:n <=>
      Vow: n _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: [(%^A2O:) %> i| %> | # ] ; ! kynzi: kynnen
      #: Cns* Vow (Vow) n _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: %^E1: %> ; ! passive -e- forms only in the first syllable: annettu, but rakendettu 53, čomendettu 49 (rakennettu 0)
      Vow: n _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural: randu rannoil
-     #: Cns* Vow (Vow) n _ e l (HarmDummy:) %^WGStem: ; ! kuundel- : kuunnella, kandel- : kannella (root -nd-, not derived -ndel-: juoksendella)
+     #: Cns* Vow (Vow) n _ e [ l | r ] (HarmDummy:) %^WGStem: ; ! kuundel- : kuunnella, kandel- : kannella (root -nd-, not derived -ndel-: juoksendella); mander- : manner, mannerdu (manderen)
 !     Vow: n _ Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ;
   Vow (HarmDummy:) ( %^WGStem:0 %> ) n %> _ [ GRC | e %^WGStem: ] ;
 !! mennä+Ind+Prs+ScPl3: mennäh

@@ -275,8 +275,8 @@ LEXICON A_VAŽEN !!≈ @CODE@ važen:važe
 +Pos:%^NoGrad%{H%} NMN_VAŽEN   ;
 
 
-LEXICON A_LÄMMIN !!≈ @CODE@ lämmin:lämbi
-+Pos:%{H%}	NMN_LÄMMIN   ;
+LEXICON A_LÄMMIN !!≈ @CODE@ lämmin:lämm
++Pos:%^NoGrad%{H%}	NMN_LÄMMIN   ;
 
 LEXICON A_TAIGIN !!≈ @CODE@ taigin:taigin
 +Pos:%^NoGrad%{H%}	NMN_TAIGIN   ;

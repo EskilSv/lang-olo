@@ -834,7 +834,7 @@ lähin+A:lähi A_ENIN  "lähin" ;
 lähine+A:lähi A_KIELINE  "läheinen" ;
 lähäine+A:lähä A_KARJALAINE  "läheinen" ;
 lämbyi+A:lämby A_OSTAI  "vääntyvä" ;
-lämmin+A:lämbi A_LÄMMIN  "lämmin" ;
+lämmin+A:lämm A_LÄMMIN  "lämmin" ;
 lämminsydämelline+A:lämmin#sydämelli A_KIELINE  "lämminsydäminen" ;
 lämmy+A:lämmä A_KOIRU  "lämmin" ;
 läpäččy+A:läpäččy A_HERY  "litteä" ;
