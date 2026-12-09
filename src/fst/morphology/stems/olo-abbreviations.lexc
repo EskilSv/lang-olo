@@ -20,15 +20,15 @@ LEXICON ITRAB
 !  eKr+Adv:eKr   ab-dot-adv-itrab  ;
 ! j.Kr+Adv:j.Kr  ab-dot-adv-itrab  ;
 !  jKr+Adv:jKr   ab-dot-adv-itrab  ;
-   preez+N:preez ab-dot-noun-itrab ;
-   ry+N:ry    ab-dot-noun-itrab ;
-   kok+N:kok   ab-dot-noun-itrab ;
-   kesk+N:kesk  ab-dot-noun-itrab ;
-   hur+N:hur   ab-dot-noun-itrab ; 
-   vih+N:vih  ab-dot-noun-itrab ;
-   ps+N:ps    ab-dot-noun-itrab ;
-   kd+N:kd    ab-dot-noun-itrab ;
-   liik+N:liik  ab-dot-noun-itrab ;
+   preez+N:preez ab-dot-adj-itrab ;
+   ry+N:ry    ab-dot-adj-itrab ;
+   kok+N:kok   ab-dot-adj-itrab ;
+   kesk+N:kesk  ab-dot-adj-itrab ;
+   hur+N:hur   ab-dot-adj-itrab ; 
+   vih+N:vih  ab-dot-adj-itrab ;
+   ps+N:ps    ab-dot-adj-itrab ;
+   kd+N:kd    ab-dot-adj-itrab ;
+   liik+N:liik  ab-dot-adj-itrab ;
 
 
 

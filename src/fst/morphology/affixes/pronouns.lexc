@@ -201,19 +201,6 @@ LEXICON PRON_TÄMÄ !!≈ @CODE@ tämä:tä
 +Dem+Sg+Par:dä K ;
 +Dem+Sg+Tra:kse K ;
 
-LEXICON PRON-DEM_NÄMMÄ !!≈ @CODE@ nämmä:nämmä
-!+Dem+Pl+Abl:l K ;
-!+Dem+Pl+Abl:lpäi K ;
-+Dem+Pl+Ade:%^RmVow%>il K ;
-+Dem+Pl+All:%^RmVow%>ile K ;
-+Dem+Pl+Ess:%^RmVow%>inny K ;
-+Dem+Pl+Gen:%^RmVow%>ien K ;
-+Dem+Pl+Ill:%^RmVow%>ih K ;
-+Dem+Pl+Ine:%^RmVow%>is K ;
-+Dem+Pl+Nom: K ;
-+Dem+Pl+Par:%^RmVow%>ii K ;
-!+Dem+Pl+Tra:kse K ;
-
 LEXICON PRON-DEM_NET !!≈ @CODE@ net:n
 +Dem+Pl+Nom:et K ;
 +Dem+Pl+Gen:iilöin K ;
@@ -402,7 +389,7 @@ LEXICON PRON-INTERR_KEN-01
 +Pl+Nom:t K ;
 
 LEXICON PRON-INTERR_KARJALAINE
-+Interr:%{back%} NMN_KARJALAINE/LIYGILÄINE ;
++Interr:%{H%} NMN_KARJALAINE/LIYGILÄINE ;
 
 !! ### REFLEXIVE PRONOUNS
 LEXICON PRON-REFL_ !!≈ **@CODE@** iče:ičče
@@ -430,33 +417,33 @@ LEXICON PRON-REFL_ !!≈ **@CODE@** iče:ičče
 
 !! ### RELATIVE PRONOUNS
 LEXICON PRON-REL_KUDAI !!≈ @CODE@ kudai:kuda
-+Rel:%{back%} NMN_KUDAI ;
-+Rel:%{back%} NMN_PIIRAI/VERÄI ; !2015-05-21
++Rel:%{H%} NMN_KUDAI ;
++Rel:%{H%} NMN_PIIRAI/VERÄI ; !2015-05-21
 
 LEXICON PRON-REFL_IS-SG-PAR
 +Refl+Sg+Par: K ;
 +Refl+Sg+Par+PxSg3:däh K ;
 
 LEXICON PRON_ARMAS !!≈ @CODE@ armas:arma
-:%{back%} NMN_ARMAS/EVAES        ;
+:%{H%} NMN_ARMAS/EVAES        ;
 
 LEXICON PRON_OZA !!≈ @CODE@ oza:oza
-:%{back%} NMN_OZA/SÄYNÄ        ;
+:%{H%} NMN_OZA/SÄYNÄ        ;
 
 LEXICON PRON-QNT_KIELI !!≈ @CODE@ kieli:kiel
-+Qnt:%{front%} NMN_SUARI/KIELI ;
++Qnt:%{H%} NMN_SUARI/KIELI ;
 
 LEXICON PRON_KARJALAINE
-:%{back%} NMN_KARJALAINE/LIYGILÄINE ;
+:%{H%} NMN_KARJALAINE/LIYGILÄINE ;
 
 LEXICON PRON_KIELINE
-:%{front%} NMN_NAINE/KIELINE ;
+:%{H%} NMN_NAINE/KIELINE ;
 
 LEXICON PRON_TOINE !!≈ @CODE@ toine:to
-:%{back%} NMN_TOINE ;
+:%{H%} NMN_TOINE ;
 
 LEXICON PRON_KAI !!≈ @CODE@ requires developing
-:%{back%} PRON_KAI_01 ;
+:%{H%} PRON_KAI_01 ;
 LEXICON PRON_KAI_01
 +Pl+Nom: K ;
 +Pl+Gen:kkien K ;
@@ -473,7 +460,7 @@ LEXICON PRON_KAI_01
 +Sg+Abl:kelpäi K ;
 
 LEXICON PRON_ENÄMBI !!≈ @CODE@ enämbi:enämb
-:%{front%} NMN_PAREMBI/ENÄMBI ;
+:%{H%} NMN_PAREMBI/ENÄMBI ;
 
 
 ! vim: set ft=xfst-lexc:

@@ -18,7 +18,7 @@ LEXICON ab-noun-trnumab
  +ABBR+Gram/TNumAbbr: ab-noun ;
 LEXICON ab-noun   !!≈ * **@CODE@**
           ab-nodot-noun ;
- +Use/NG: ab-dot-noun   ;
+ +Use/NG: ab-dot-adj   ;
 
 LEXICON ab-adj-itrab
  +ABBR+Gram/IAbbr: ab-adj ;
@@ -80,17 +80,8 @@ LEXICON ab-nodot-num   !!≈ * **@CODE@**
 
 !! ### Lexicons with final period
 
-LEXICON ab-dot-noun-itrab
-   +ABBR+Gram/IAbbr: ab-dot-noun ;
-!LEXICON ab-dot-noun-noab
-! +ABBR+Gram/NoAbbr: ab-dot-noun ;
-LEXICON ab-dot-noun-trab
- +ABBR+Gram/TAbbr: ab-dot-noun ;
 LEXICON ab-dot-noun-trnumab
- +ABBR+Gram/TNumAbbr: ab-dot-noun ;
-LEXICON ab-dot-noun   !!≈ * **@CODE@**  This is the lexicon for abbrs that must have a period.
-  dot-attrnomaccgen-infl ;
-
+ +ABBR+Gram/TNumAbbr: ab-dot-adj ;
 LEXICON ab-dot-adj-itrab   +ABBR+Gram/IAbbr:    ab-dot-adj ;
 !LEXICON ab-dot-adj-noab    +ABBR+Gram/NoAbbr:   ab-dot-adj ;
 LEXICON ab-dot-adj-trab    +ABBR+Gram/TAbbr:    ab-dot-adj ;

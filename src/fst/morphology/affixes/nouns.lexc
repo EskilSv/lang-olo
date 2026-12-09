@@ -17,71 +17,12 @@ LEXICON N_
 +Sg+Nom+TYÄ: # ;
 
 !! ### ONE-SYLLABLE VOWEL-FINAL STEMS ENDING IN LONG VOWEL SEGMENT
-LEXICON N_SUO !!≈ @CODE@ suo:suo
-!! Gradation: No
-!! Harmony: Back
-!:%{back%} ATTESTED-NOUN-STEM ; 
-:%{back%} NMN_KUU/PII ;
-
-LEXICON N_VYÖ !!≈ @CODE@ vyö:vyö
-!! Gradation: No
-!! Harmony: Front
-!: ATTESTED-NOUN-STEM ; 
-:%{front%} NMN_VYÖ ;
-
 LEXICON N_KUU !!≈ @CODE@ kuu:kuu
 !! Gradation: No
 !! Harmony: Back
-!:%{back%} ATTESTED-NOUN-STEM ; 
- N_KUU-SG ;
- N_KUU-PL ;
-LEXICON N_KUU-SG
-:%{back%} NMN_KUU/PII-SG ;
-LEXICON N_KUU-PL
-:%{back%} NMN_KUU/PII-PL ;
-
-LEXICON N_PII !!≈ @CODE@ pii:pii
-!! Gradation: No
-!! Harmony: front
-!:%{front%} ATTESTED-NOUN-STEM ; 
- N_PII-SG ;
- N_PII-PL ;
-LEXICON N_PII-SG
-:%{front%} NMN_KUU/PII-SG ;
-LEXICON N_PII-PL
-:%{front%} NMN_KUU/PII-PL ;
-
-LEXICON N_MUA !!≈ @CODE@ mua:mua
-!! Gradation: No
-!! Harmony: Back
-!:%{back%} ATTESTED-NOUN-STEM ; 
-:%{back%} NMN_MUA ;
-
-LEXICON N_PIÄ !!≈ @CODE@ piä:piä
-!! Gradation: No
-!! Harmony: Front
-!: ATTESTED-NOUN-STEM ; 
- N_PIÄ-SG ;
- N_PIÄ-PL ;
-LEXICON N_PIÄ-SG
-:%{front%} NMN_PIÄ-SG ;
-LEXICON N_PIÄ-PL
-:%{front%} NMN_PIÄ-PL ;
-
-!! ### TWO-SYLLABLE VOWEL-FINAL STEMS
-
-LEXICON N_PAPPI !!≈ @CODE@ pappi:pappi
-!! Gradation: Yes
-!! Harmony: Back
-!! stem final i is retained
-!: ATTESTED-NOUN-STEM ; 
-	N_PAPPI-SG ;
-	N_PAPPI-PL ;
-LEXICON N_PAPPI-SG
-:%{back%} NMN_PAPPI/HÄKKI-SG ;
-LEXICON N_PAPPI-PL
-:%{back%} NMN_PAPPI/HÄKKI-PL ;
-
+!:%{H%} ATTESTED-NOUN-STEM ; 
+ N_JÄNÖI-SG ;
+ N_HERY-PL ;
 LEXICON N_HÄKKI !!≈ @CODE@ häkki:häkki
 !! Gradation: Yes
 !! Harmony: Front
@@ -90,21 +31,9 @@ LEXICON N_HÄKKI !!≈ @CODE@ häkki:häkki
 	N_HÄKKI-SG ;
 	N_HÄKKI-PL ;
 LEXICON N_HÄKKI-SG
-:%{front%} NMN_PAPPI/HÄKKI-SG ;
+:%{H%} NMN_PADA-SG ;
 LEXICON N_HÄKKI-PL
-:%{front%} NMN_PAPPI/HÄKKI-PL ;
-
-LEXICON N_LEIRI !!≈ @CODE@ leiri:leiri
-!! Gradation NA
-!! Harmony: Front
-!! stem	final i is retained
-!: ATTESTED-NOUN-STEM ; 
-	N_LEIRI-SG ;
-	N_LEIRI-PL ;
-LEXICON N_LEIRI-SG
-:%{front%} NMN_ARTELI/LEIRI-SG ;
-LEXICON N_LEIRI-PL
-:%{front%} NMN_ARTELI/LEIRI-PL ;
+:%{H%} NMN_PAPPI/HÄKKI-PL ;
 
 LEXICON N_PADA !!≈ @CODE@ pada:pada
 !! Gradation Yes
@@ -115,9 +44,9 @@ LEXICON N_PADA !!≈ @CODE@ pada:pada
 	N_PADA-SG  ;
 	N_PADA-PL  ;
 LEXICON N_PADA-SG
-:%{back%} NMN_PADA ;
+:%{H%} NMN_PADA ;
 LEXICON N_PADA-PL
-:%{back%} NMN_PADA-PL ;
+:%{H%} NMN_PADA-PL ;
 
 
 LEXICON N_KALA !!≈ @CODE@ kala:kala
@@ -129,9 +58,9 @@ LEXICON N_KALA !!≈ @CODE@ kala:kala
 	N_KALA-SG  ;
 	N_KALA-PL  ;
 LEXICON N_KALA-SG
-:%{back%} NMN_KALA ;
+:%{H%} NMN_KALA ;
 LEXICON N_KALA-PL
-:%{back%} NMN_KALA-PL ;
+:%{H%} NMN_KALA-PL ;
 LEXICON N-HUM_KALA
 +Sem/Hum: NMN_KALA ;
 
@@ -141,60 +70,11 @@ LEXICON N_OZA !!≈ @CODE@ oza:oza
 !! stem final a changes to u in Sg Par
 !! stem final a changes to 0 before i in Pl stem
 !: ATTESTED-NOUN-STEM ; 
-	N_OZA-SG  ;
+	N_ARTELI-SG  ;
 	N_OZA-PL  ;
 
-LEXICON N_OZA-SG
-:%{back%} NMN_OZA/SÄYNÄ-SG ;
-
 LEXICON N_OZA-PL
-:%{back%} NMN_OZA/SÄYNÄ-PL ;
-
-LEXICON N_SÄYNÄ !!≈ @CODE@ säynä:säynä
-!! Gradation NA
-!! Harmony: Front
-!! stem final ä changes to i in Sg Par
-!! stem final ä changes to 0 before i in Pl stem
-
-!: ATTESTED-NOUN-STEM ; 
-	N_SÄYNÄ-SG  ;
-	N_SÄYNÄ-PL  ;
-
-LEXICON N_SÄYNÄ-SG
-:%{front%} NMN_OZA/SÄYNÄ-SG ;
-
-LEXICON N_SÄYNÄ-PL
-:%{front%} NMN_OZA/SÄYNÄ-PL ;
-
-!LEXICON N_BOBA !!≈ @CODE@ boba:boba
-!!! Gradation YES
-!!! Harmony: Back
-!!! stem final a changes to u in Sg Par
-!!! stem final a changes to 0 before i in Pl stem
-!: ATTESTED-NOUN-STEM ; 
-!	N_BOBA-SG  ;
-!	N_BOBA-PL  ;
-
-!LEXICON N_BOBA-SG
-!:%{back%} NMN_BOBA/XX-SG ;
-
-!LEXICON N_BOBA-PL
-!:%{back%} NMN_BOBA/XX-PL ;
-
-LEXICON N_KOIVU !!≈ @CODE@ koivu:koivu
-!! Gradation NA
-!! Harmony: Back
-!! There are no changes in stem-final **u**
-!! Plural stem in **loi**
-!: ATTESTED-NOUN-STEM ; 
-        N_KOIVU-SG ;
-        N_KOIVU-PL ;
-
-LEXICON N_KOIVU-SG
-:%{back%} NMN_KOIVU/HERY-SG        ;
-
-LEXICON N_KOIVU-PL
-:%{back%} NMN_KOIVU/HERY-PL        ;
+:%{H%} NMN_OZA/SÄYNÄ-PL ;
 
 LEXICON N_HERY !!≈ @CODE@ hery:hery
 !! Gradation NA
@@ -206,10 +86,10 @@ LEXICON N_HERY !!≈ @CODE@ hery:hery
         N_HERY-PL ;
 
 LEXICON N_HERY-SG
-:%{front%} NMN_KOIVU/HERY-SG        ;
+:%{H%} NMN_KOIVU/HERY-SG        ;
 
 LEXICON N_HERY-PL
-:%{front%} NMN_KOIVU/HERY-PL        ;
+:%{H%} NMN_KOIVU/HERY-PL        ;
 
 LEXICON N_IDY !!≈ @CODE@ idy:idy
 !! Gradation Yes
@@ -221,39 +101,10 @@ LEXICON N_IDY !!≈ @CODE@ idy:idy
         N_IDY-PL ;
 
 LEXICON N_IDY-SG
-:%{front%} NMN_LUGU/IDY-SG        ;
+:%{H%} NMN_LUGU/IDY-SG        ;
 
 LEXICON N_IDY-PL
-:%{front%} NMN_LUGU/IDY-PL        ;
-
-LEXICON N_LUGU !!≈ @CODE@ lugu:lugu
-!! Gradation Yes
-!! Harmony: Back
-!! There are no changes in stem-final **u**
-!! Plural stem in **loi**
-!: ATTESTED-NOUN-STEM ;
-        N_LUGU-SG ;
-        N_LUGU-PL ;
-
-LEXICON N_LUGU-SG
-:%{back%} NMN_LUGU/IDY-SG        ;
-
-LEXICON N_LUGU-PL
-:%{back%} NMN_LUGU/IDY-PL        ;
-
-LEXICON N_RUNO !!≈ @CODE@ runo:runo
-!! Gradation NA
-!! Harmony: Back
-!! Stem-fianl o changes to u in Sg Par
-!! Plural stem in **loi**
-!: ATTESTED-NOUN-STEM ;
-	 N_RUNO-SG ;
-	 N_RUNO-PL ;
-
-LEXICON N_RUNO-SG
-:%{back%} NMN_RUNO/HÖRÖ-SG   ;
-LEXICON N_RUNO-PL
-:%{back%} NMN_RUNO/HÖRÖ-PL   ;
+:%{H%} NMN_LUGU/IDY-PL        ;
 
 LEXICON N_HÖRÖ !!≈ @CODE@ hörö:hörö
 !! Gradation NA
@@ -263,21 +114,9 @@ LEXICON N_HÖRÖ !!≈ @CODE@ hörö:hörö
 	 N_HÖRÖ-PL ;
 
 LEXICON N_HÖRÖ-SG
-:%{front%} NMN_RUNO/HÖRÖ-SG   ;
+:%{H%} NMN_RUNO/HÖRÖ-SG   ;
 LEXICON N_HÖRÖ-PL
-:%{front%} NMN_RUNO/HÖRÖ-PL   ;
-
-LEXICON N_RUADO !!≈ @CODE@ ruado:ruado
-!! Gradation Yes
-!! Harmony: Back
-!: ATTESTED-NOUN-STEM ;
-	 N_RUADO-SG ;
-	 N_RUADO-PL ;
-
-LEXICON N_RUADO-SG
-:%{back%} NMN_RUADO/KYNDÖ-SG   ;
-LEXICON N_RUADO-PL
-:%{back%} NMN_RUADO/KYNDÖ-PL   ;
+:%{H%} NMN_RUNO/HÖRÖ-PL   ;
 
 LEXICON N_KYNDÖ !!≈ @CODE@ kyndö:kyndö
 !! Gradation Yes
@@ -287,23 +126,11 @@ LEXICON N_KYNDÖ !!≈ @CODE@ kyndö:kyndö
 	 N_KYNDÖ-PL ;
 
 LEXICON N_KYNDÖ-SG
-:%{front%} NMN_RUADO/KYNDÖ-SG   ;
+:%{H%} NMN_RUADO/KYNDÖ-SG   ;
 LEXICON N_KYNDÖ-PL
-:%{front%} NMN_RUADO/KYNDÖ-PL   ;
+:%{H%} NMN_RUADO/KYNDÖ-PL   ;
 
 !! ### TWO-SYLLABLE VOWEL-FINAL STEM WITH UNIQUE +Nom+Sg VOWEL
-
-LEXICON N_JÄLGI  !!≈ @CODE@ jälgi:jälg
-!! Gradation Yes
-!! Harmony: Front
-!:i ATTESTED-NOUN-STEM ;
- N_JÄLGI-SG ;
- N_JÄLGI-PL ;
-
-LEXICON N_JÄLGI-SG
-:%{front%} NMN_JÄLGI-SG ;
-LEXICON N_JÄLGI-PL
-:%{front%} NMN_JÄLGI-PL ;
 
 LEXICON N_JOGI  !!≈ @CODE@ jogi:jog
 !! Gradation Yes
@@ -313,22 +140,9 @@ LEXICON N_JOGI  !!≈ @CODE@ jogi:jog
  N_JOGI-PL ;
 
 LEXICON N_JOGI-SG
-:%{back%} NMN_JOGI-SG ;
+:%{H%} NMN_JOGI-SG ;
 LEXICON N_JOGI-PL
-:%{back%} NMN_JOGI-PL ;
-
-
-LEXICON N_MUAMO !!≈ @CODE@ muamo:muama
-!! Gradation NA
-!! Harmony: Back
-!:%^A2O ATTESTED-NOUN-STEM ;
- N_MUAMO-SG ;
- N_MUAMO-PL ;
-
-LEXICON N_MUAMO-SG
-:%{back%} NMN_MUAMO-SG ;
-LEXICON N_MUAMO-PL
-:%{back%} NMN_MUAMO-PL ;
+:%{H%} NMN_JOGI-PL ;
 
 
 LEXICON N_TUATTO !!≈ @CODE@ tuatto:tuatta
@@ -339,9 +153,9 @@ LEXICON N_TUATTO !!≈ @CODE@ tuatto:tuatta
  N_TUATTO-PL ;
 
 LEXICON N_TUATTO-SG
-:%{back%} NMN_TUATTO-SG ;
+:%{H%} NMN_TUATTO-SG ;
 LEXICON N_TUATTO-PL
-:%{back%} NMN_TUATTO-PL ;
+:%{H%} NMN_TUATTO-PL ;
 
 LEXICON N_DIÄDÖ !!≈ @CODE@ diädö:diädä
 !! Gradation No
@@ -351,86 +165,19 @@ LEXICON N_DIÄDÖ !!≈ @CODE@ diädö:diädä
  N_DIÄDÖ-PL ;
 
 LEXICON N_DIÄDÖ-SG
-:%{front%} NMN_DIÄDÖ-SG ;
+:%{H%} NMN_DIÄDÖ-SG ;
 LEXICON N_DIÄDÖ-PL
-:%{front%} NMN_DIÄDÖ-PL ;
-
-LEXICON N_MUARJU !!≈ @CODE@ muarju:muarja
-!! Gradation No
-!! Harmony: Back
-!! two forms for accusative
-!! two forms for elative, ablative phrases
-!!€gt-norm:   Noun 'berry / marja' - full paradigm: Noun - muarju
-!!€  muarju: muarju+N+Sg+Nom
-!!€  muarjan: muarju+N+Sg+Gen
-!  muarju: muarju+N+Sg+Acc
-!  muarjan: muarju+N+Sg+Acc
-!!€  muarjua: muarju+N+Sg+Par
-!!€  muarjakse: muarju+N+Sg+Tra
-!!€  muarjata: muarju+N+Sg+Abe
-!!€  muarjanke: muarju+N+Sg+Com
-!!€  muarjas: muarju+N+Sg+Ine
-!!€  muarjaspäi: muarju+N+Sg+Ela
-!  muarjas: muarju+N+Sg+Ela
-!!€  muarjah: muarju+N+Sg+Ill
-!!€  muarjal: muarju+N+Sg+Ade
-!!€  muarjalpäi: muarju+N+Sg+Abl
-!  muarjal: muarju+N+Sg+Abl
-!!€  muarjale: muarju+N+Sg+All
-!!€  muarjannu: muarju+N+Sg+Ess
-!!€  muarjassah: muarju+N+Sg+Ter
-!!€  muarjalluo: muarju+N+Sg+Apr
-!!€  muarjat: muarju+N+Pl+Nom
-!!€  muarjoin: muarju+N+Pl+Gen
-!  muarjat: muarju+N+Pl+Acc
-!!€  muarjoi: muarju+N+Pl+Par
-!!€  muarjoikse: muarju+N+Pl+Tra
-!!€  muarjoita: muarju+N+Pl+Abe
-!!€  muarjoinke: muarju+N+Pl+Com
-!!€  muarjois: muarju+N+Pl+Ine
-!!€  muarjoispäi: muarju+N+Pl+Ela
-!  muarjois: muarju+N+Pl+Ela
-!!€  muarjoih: muarju+N+Pl+Ill
-!!€  muarjoil: muarju+N+Pl+Ade
-!!€  muarjoilpäi: muarju+N+Pl+Abl
-! muarjoil: muarju+N+Pl+Abl
-!!€  muarjoile: muarju+N+Pl+All
-!!€  muarjoinnu: muarju+N+Pl+Ess
-!!€  muarjoin: muarju+N+Pl+Ins
-!!€  muarjoilluo: muarju+N+Pl+Apr
-!:%^A2UÄ2Y ATTESTED-NOUN-STEM ;
- N_MUARJU-SG ;
- N_MUARJU-PL ;
-
-LEXICON N_MUARJU-SG
-:%{back%} NMN_MUARJU/PIÄSTÄNDY-SG ;
-LEXICON N_MUARJU-PL
-:%{back%} NMN_MUARJU/PIÄSTÄNDY-PL ;
-
-LEXICON N_PIÄSTÄNDY !!≈ @CODE@ piäständy:piäständä
-!! Gradation No
-!! Harmony: Front
-!:%^A2UÄ2Y ATTESTED-NOUN-STEM ;
- N_PIÄSTÄNDY-SG ;
- N_PIÄSTÄNDY-PL ;
-
-LEXICON N_PIÄSTÄNDY-SG
-:%{front%} NMN_MUARJU/PIÄSTÄNDY-SG ;
-LEXICON N_PIÄSTÄNDY-PL
-:%{front%} NMN_MUARJU/PIÄSTÄNDY-PL ;
-
+:%{H%} NMN_DIÄDÖ-PL ;
 
 LEXICON N_SUAJU !!≈ @CODE@ suaju:suaja
 !! Gradation No
 !! Harmony: Back
 !:%^A2UÄ2Y ATTESTED-NOUN-STEM ;
- N_SUAJU-SG ;
+ N_KNIIGU-SG ;
  N_SUAJU-PL ;
 
-LEXICON N_SUAJU-SG
-:%{back%} NMN_SUAJU/XX-SG ;
 LEXICON N_SUAJU-PL
-:%{back%} NMN_SUAJU/XX-PL ;
+:%{H%} NMN_SUAJU/XX-PL ;
 
 LEXICON N_AKKU_errorth !!≈ @CODE@ akku:akka
 +Err/Orth: N_AKKU ;
@@ -442,34 +189,21 @@ LEXICON N_AKKU !!≈ @CODE@ akku:akka
  N_AKKU-PL ;
 
 LEXICON N_AKKU-SG
-:%{back%} NMN_AKKU-SG ;
+:%{H%} NMN_AKKU-SG ;
 LEXICON N_AKKU-PL
-:%{back%} NMN_AKKU-PL ;
+:%{H%} NMN_AKKU-PL ;
 
 LEXICON N_KNIIGU !!≈ @CODE@ kniigu:kniiga
 !! Gradation No
 !! Harmony: Back
-!:%{back%}%^A2U ATTESTED-NOUN-STEM ;
+!:%{H%}%^A2U ATTESTED-NOUN-STEM ;
  N_KNIIGU-SG ;
  N_KNIIGU-PL ;
 
 LEXICON N_KNIIGU-SG
-:%{back%} NMN_KNIIGU-SG ;
+:%{H%} NMN_KNIIGU-SG ;
 LEXICON N_KNIIGU-PL
-:%{back%} NMN_KNIIGU-PL ;
-
-LEXICON N_SULGU !!≈ @CODE@ sulgu:sulga
-!! Gradation Yes
-!! Harmony: Back
-!:%^A2U ATTESTED-NOUN-STEM ;
- N_SULGU-SG ;
- N_SULGU-PL ;
-
-LEXICON N_SULGU-SG
-:%{back%} NMN_SULGU-SG ;
-
-LEXICON N_SULGU-PL
-:%{back%} NMN_SULGU-PL ;
+:%{H%} NMN_KNIIGU-PL ;
 
 LEXICON N_MÄRGY !!≈ @CODE@ märgy:märgä
 !! Gradation Yes
@@ -480,38 +214,12 @@ LEXICON N_MÄRGY !!≈ @CODE@ märgy:märgä
  N_MÄRGY-PL ;
 
 LEXICON N_MÄRGY-SG
-:%{front%} NMN_MÄRGY-SG ;
+:%{H%} NMN_MÄRGY-SG ;
 
 LEXICON N_MÄRGY-PL
-:%{front%} NMN_MÄRGY-PL ;
+:%{H%} NMN_MÄRGY-PL ;
 
 
-
-LEXICON N_KOIRU !!≈ @CODE@ koiru:koira
-!! Gradation NA
-!! Harmony: Back
-!:%^A2U ATTESTED-NOUN-STEM ;
- N_KOIRU-SG ;
- N_KOIRU-PL ;
-
-LEXICON N_KOIRU-SG
-:%{back%} NMN_KOIRU/PÄIVY-SG ;
-
-LEXICON N_KOIRU-PL
-:%{back%} NMN_KOIRU/PÄIVY-PL ;
-
-LEXICON N_NIMI !!≈ @CODE@ nimi:nim
-!! Gradation NA
-!! Harmony: Front
-!:i ATTESTED-NOUN-STEM ;
-	N_NIMI-SG  ;
-	N_NIMI-PL  ;
-
-LEXICON N_NIMI-SG
-:%{front%} NMN_HANGI/NIMI-SG ;
-
-LEXICON N_NIMI-PL
-:%{front%} NMN_HANGI/NIMI-PL ;
 
 LEXICON N_HANGI !!≈ @CODE@ hangi:hang
 !! Gradation NA
@@ -521,41 +229,26 @@ LEXICON N_HANGI !!≈ @CODE@ hangi:hang
 	N_HANGI-PL  ;
 
 LEXICON N_HANGI-SG
-:%{back%} NMN_HANGI/NIMI-SG ;
+:%{H%} NMN_HANGI/NIMI-SG ;
 
 LEXICON N_HANGI-PL
-:%{back%} NMN_HANGI/NIMI-PL ;
+:%{H%} NMN_HANGI/NIMI-PL ;
 
 LEXICON N_YLE
 	N_YLE-SG ;
 
 LEXICON N_YLE-SG
-:%{front%} NMN_YLE-SG ;
-
-LEXICON N_PÄIVY !!≈ @CODE@ päivy:päivä
-!! Gradation NA
-!! Harmony: Front
-!:%^A2U ATTESTED-NOUN-STEM ;
-	N_PÄIVY-SG ;
-	N_PÄIVY-PL ;
-
-LEXICON N_PÄIVY-SG
-:%{front%} NMN_KOIRU/PÄIVY-SG	;
-
-LEXICON N_PÄIVY-PL
-:%{front%} NMN_KOIRU/PÄIVY-PL	;
+:%{H%} NMN_YLE-SG ;
 
 LEXICON N_MEČČY !!≈ @CODE@ meččy:meččä
 !! Gradation Yes
 !! Harmony: Front
 !:%^A2U ATTESTED-NOUN-STEM ;
- N_MEČČY-SG ;
+ N_AKKU-SG ;
  N_MEČČY-PL ;
 
-LEXICON N_MEČČY-SG
-:%{front%} NMN_MEČČY-SG ;
 LEXICON N_MEČČY-PL
-:%{front%} NMN_MEČČY-PL ;
+:%{H%} NMN_MEČČY-PL ;
 
 
 LEXICON N_IŽÄNDY !!≈ @CODE@ ižändy:ižändä
@@ -566,37 +259,20 @@ LEXICON N_IŽÄNDY !!≈ @CODE@ ižändy:ižändä
 	N_IŽÄNDY-PL ;
 
 LEXICON N_IŽÄNDY-SG
-:%{front%} NMN_IŽÄNDY-SG	;
+:%{H%} NMN_IŽÄNDY-SG	;
 
 LEXICON N_IŽÄNDY-PL
-:%{front%} NMN_IŽÄNDY-PL	;
+:%{H%} NMN_IŽÄNDY-PL	;
 
 LEXICON N_LATE !!≈ @CODE@ late:latte
 !! Gradation Yes
 !! Harmony: Back
 !!: ATTESTED-NOUN-STEM ; Work needed
 	N_LATE-SG	;
-	N_LATE-PL	;
+	N_BEMMEL-PL	;
 LEXICON N_LATE-SG
-:%{back%}	NMN_LATE/SIVE-SG	;
+:%{H%}	NMN_LATE/SIVE-SG	;
 
-LEXICON N_LATE-PL
-:%{back%}	NMN_LATE/SIVE-PL	;
-
-LEXICON N_SIVE !!≈ @CODE@ sive:side
-!! Gradation Yes
-!! Harmony: Front
-!: ATTESTED-NOUN-STEM ; Work needed
-	N_SIVE-SG	;
-	N_SIVE-PL	;
-LEXICON N_SIVE-SG
-:%{front%}	NMN_LATE/SIVE-SG	;
-
-LEXICON N_SIVE-PL
-:%{front%}	NMN_LATE/SIVE-PL	;
-
-!LEXICON N_HARDIE_SUB
-!+Err/Orth: N_HARDIE ;
 LEXICON N_HARDIE !!≈ @CODE@ hardie:hardie
 !! Gradation NA
 !! Harmony: Back
@@ -605,10 +281,10 @@ LEXICON N_HARDIE !!≈ @CODE@ hardie:hardie
         N_HARDIE-PL ;
 
 LEXICON N_HARDIE-SG
-:%{back%} NMN_HARDIE-SG        ;
+:%{H%} NMN_HARDIE-SG        ;
 
 LEXICON N_HARDIE-PL
-:%{back%} NMN_HARDIE-PL        ;
+:%{H%} NMN_HARDIE-PL        ;
 
 LEXICON N_KONDII !!≈ @CODE@ kondii:kondi
 !! Gradation NA
@@ -618,34 +294,10 @@ LEXICON N_KONDII !!≈ @CODE@ kondii:kondi
         N_KONDII-PL ;
 
 LEXICON N_KONDII-SG
-:%{back%} NMN_KONDII/STIPENDII-SG        ;
+:%{H%} NMN_KONDII/STIPENDII-SG        ;
 
 LEXICON N_KONDII-PL
-:%{back%} NMN_KONDII/STIPENDII-PL        ;
-
-LEXICON N_STIPENDII !!≈ @CODE@ stipendii:stipendi
-!! Gradation NA
-!! Harmony: Back
-!:i ATTESTED-NOUN-STEM ;
-        N_STIPENDII-SG ;
-        N_STIPENDII-PL ;
-
-LEXICON N_STIPENDII-SG
-:%{front%} NMN_KONDII/STIPENDII-SG        ;
-
-LEXICON N_STIPENDII-PL
-:%{front%} NMN_KONDII/STIPENDII-PL        ;
-
-LEXICON N_REBOI !!≈ @CODE@ reboi:reboi
-!! Gradation No
-!! Harmony: Back
-!: ATTESTED-NOUN-STEM ;
-        N_REBOI-SG ;
-        N_REBOI-PL ;
-LEXICON N_REBOI-SG
-:%{back%} NMN_REBOI/JÄNÖI-SG ;
-LEXICON N_REBOI-PL
-:%{back%} NMN_REBOI/JÄNÖI-PL ;
+:%{H%} NMN_KONDII/STIPENDII-PL        ;
 
 LEXICON N_JÄNÖI !!≈ @CODE@ jänöi:jänöi
 !! Gradation No
@@ -654,9 +306,9 @@ LEXICON N_JÄNÖI !!≈ @CODE@ jänöi:jänöi
         N_JÄNÖI-SG ;
         N_JÄNÖI-PL ;
 LEXICON N_JÄNÖI-SG
-:%{front%} NMN_REBOI/JÄNÖI-SG ;
+:%{H%} NMN_KUU/PII-SG ;
 LEXICON N_JÄNÖI-PL
-:%{front%} NMN_REBOI/JÄNÖI-PL ;
+:%{H%} NMN_REBOI/JÄNÖI-PL ;
 
 LEXICON N_PÖČÖI !!≈ @CODE@ pöčöi:pöččö
 !! Gradation Yes
@@ -665,22 +317,9 @@ LEXICON N_PÖČÖI !!≈ @CODE@ pöčöi:pöččö
         N_PÖČÖI-SG ;
         N_PÖČÖI-PL ;
 LEXICON N_PÖČÖI-SG
-:%{front%} NMN_PÖČÖI-SG ;
+:%{H%} NMN_PÖČÖI-SG ;
 LEXICON N_PÖČÖI-PL
-:%{front%} NMN_PÖČÖI-PL ;
-
-LEXICON N_VALGEI !!≈ @CODE@ valgei:valge
-!! Gradation NA
-!! Harmony: Back
-!:i ATTESTED-NOUN-STEM ;
-        N_VALGEI-SG ;
-        N_VALGEI-PL ;
-
-LEXICON N_VALGEI-SG
-:%{back%} NMN_VALGEI/LIBEI-SG        ;
-
-LEXICON N_VALGEI-PL
-:%{back%} NMN_VALGEI/LIBEI-PL        ;
+:%{H%} NMN_PÖČÖI-PL ;
 
 LEXICON N_LIBEI !!≈ @CODE@ libei:libe
 !! Gradation NA
@@ -690,10 +329,10 @@ LEXICON N_LIBEI !!≈ @CODE@ libei:libe
         N_LIBEI-PL ;
 
 LEXICON N_LIBEI-SG
-:%{front%} NMN_VALGEI/LIBEI-SG        ;
+:%{H%} NMN_VALGEI/LIBEI-SG        ;
 
 LEXICON N_LIBEI-PL
-:%{front%} NMN_VALGEI/LIBEI-PL        ;
+:%{H%} NMN_VALGEI/LIBEI-PL        ;
 
 LEXICON N_OSTAI !!≈ @CODE@ ostai:osta
 !! Gradation NA
@@ -713,14 +352,10 @@ LEXICON N_PEZII !!≈ @CODE@ pezii:pezi
 !! Harmony: Front
 !:i ATTESTED-NOUN-STEM ;
         N_PEZII-SG ;
-        N_PEZII-PL ;
+        N_PAGIZII-PL ;
 
 LEXICON N_PEZII-SG
-:%{front%}%>%{ijPRC%} NMN_PEZII-SG        ;
-
-LEXICON N_PEZII-PL
-:%{front%}%>%{ijPRC%} NMN_PEZII-PL        ;
-
+:%{H%}%>%{ijPRC%} NMN_ABRAMOV-SG        ;
 
 LEXICON N_KESTÄY !!≈ @CODE@ kestäy:kestä
 !! Gradation NA
@@ -743,27 +378,25 @@ LEXICON N_UKSI !!≈ @CODE@ uksi:uks
 	N_UKSI-SG ;
 	N_UKSI-PL ;
 LEXICON N_UKSI-SG
-:%{back%} NMN_UKSI-SG ;
+:%{H%} NMN_UKSI-SG ;
 LEXICON N_UKSI-PL
-:%{back%} NMN_UKSI-PL ;
+:%{H%} NMN_UKSI-PL ;
 
 LEXICON N_SUARI !!≈ @CODE@ suari:suar
 !! Harmony: Back
-:%{back%} N_SUARI/KIELI_01 ;
+:%{H%} N_SUARI/KIELI_01 ;
 LEXICON N_SUARI-PL !!≈ @CODE@ suari:suar
 !! Harmony: Back
-:%{back%} N_SUARI/KIELI-PL ;
+:%{H%} N_SUARI/KIELI-PL ;
 
 LEXICON N_SUARI/KIELI_01 !!≈ @CODE@ kieli:kiel
 !! Gradation No
 !:i ATTESTED-NOUN-STEM ;
- N_SUARI/KIELI-SG ;
+ N_KIELI-SG ;
  N_SUARI/KIELI-PL ;
 
-LEXICON N_SUARI/KIELI-SG
-:%{front%} 	NMN_SUARI/KIELI-SG ;
 LEXICON N_SUARI/KIELI-PL
-:%{front%} 	NMN_SUARI/KIELI-PL ;
+:%{H%} 	NMN_SUARI/KIELI-PL ;
 
 LEXICON N_KIELI !!≈ @CODE@ kieli:kiel
 !! Harmony: Front
@@ -771,10 +404,10 @@ LEXICON N_KIELI !!≈ @CODE@ kieli:kiel
  N_KIELI-PL ;
 
 LEXICON N_KIELI-SG !!≈ @CODE@ kieli:kiel
-:%{front%} NMN_KIELI-SG ;
+:%{H%} NMN_KIELI-SG ;
 LEXICON N_KIELI-PL !!≈ @CODE@ kieli:kiel
 !! Harmony: Front
-:%{front%} NMN_KIELI-PL ;
+:%{H%} NMN_KIELI-PL ;
 
 
 
@@ -783,13 +416,10 @@ LEXICON N_LAPSI !!≈ @CODE@ lapsi:laps lapsi:laps
 !! Harmony: Back
 !:i ATTESTED-NOUN-STEM ;
         N_LAPSI-SG  ;
-        N_LAPSI-PL  ;
+        N_ALUS-PL  ;
 
 LEXICON N_LAPSI-SG
-:%{back%} NMN_LAPSI-SG ;
-
-LEXICON N_LAPSI-PL
-:%{back%} NMN_LAPSI-PL ;
+:%{H%} NMN_LAPSI-SG ;
 
 LEXICON N_VEZI !!≈ @CODE@ vezi:ved
 !! Gradation NA
@@ -799,10 +429,10 @@ LEXICON N_VEZI !!≈ @CODE@ vezi:ved
  N_VEZI-PL ;
 
 LEXICON N_VEZI-SG
-:%{front%} NMN_VUOZI/VEZI-SG ;
+:%{H%} NMN_VUOZI/VEZI-SG ;
 
 LEXICON N_VEZI-PL
-:%{front%} NMN_VUOZI/VEZI-PL ;
+:%{H%} NMN_VUOZI/VEZI-PL ;
 
 LEXICON N_SUZI !!≈ @CODE@ suzi:su
 !! Gradation NA
@@ -812,36 +442,10 @@ LEXICON N_SUZI !!≈ @CODE@ suzi:su
  N_SUZI-PL ;
 
 LEXICON N_SUZI-SG
-:%{back%} NMN_SUZI-SG ;
+:%{H%} NMN_SUZI-SG ;
 
 LEXICON N_SUZI-PL
-:%{back%} NMN_SUZI-PL ;
-
-LEXICON N_VUOZI !!≈ @CODE@ vuozi:vuod
-!! Gradation NA
-!! Harmony: Back
-!:%^D2Z%>i ATTESTED-NOUN-STEM ;
- N_VUOZI-SG        ;
- N_VUOZI-PL        ;
-
-LEXICON N_VUOZI-SG
-:%{back%} NMN_VUOZI/VEZI-SG	;
-LEXICON N_VUOZI-PL
-:%{back%} NMN_VUOZI/VEZI-PL	;
-
-!! ### THREE-SYLLABLE VOWEL-FINAL STEMS
-LEXICON N_SYGYZY !!≈ @CODE@ sygyzy:sygyzy
-!! Gradation NA
-!! Harmony: Front
-!: ATTESTED-NOUN-STEM ;
-        N_SYGYZY-SG ;
-        N_SYGYZY-PL ;
-
-LEXICON N_SYGYZY-SG
-:%{front%} NMN_SYGYZY-SG        ;
-
-LEXICON N_SYGYZY-PL
-:%{front%} NMN_SYGYZY-PL        ;
+:%{H%} NMN_SUZI-PL ;
 
 LEXICON N_VASKIČČU !!≈ @CODE@ vaskičču:vaskičča
 !! Gradation Yes
@@ -851,10 +455,10 @@ LEXICON N_VASKIČČU !!≈ @CODE@ vaskičču:vaskičča
         N_VASKIČČU-PL ;
 
 LEXICON N_VASKIČČU-SG
-:%{back%} NMN_VASKIČČU-SG        ;
+:%{H%} NMN_VASKIČČU-SG        ;
 
 LEXICON N_VASKIČČU-PL
-:%{back%} NMN_VASKIČČU-PL        ;
+:%{H%} NMN_VASKIČČU-PL        ;
 
 !! ### THREE-SYLLABLE STEMS WITH TWO-SYLLABLE NOMINATIVE SINGULAR
 LEXICON N_KARJAL !!≈ @CODE@ karjal:karjal
@@ -872,10 +476,8 @@ LEXICON N_MADAL !!≈ @CODE@ madal:madal
 !! Gradation No
 !! Harmony: Back
 !: ATTESTED-NOUN-STEM ;
-	N_MADAL-SG ;
+	N_KARJAL-SG ;
 	N_MADAL-PL ;
-LEXICON N_MADAL-SG !!≈ @CODE@ madal:madal
-:	NMN_MADAL-SG ;
 LEXICON N_MADAL-PL !!≈ @CODE@ madal:madal
 :	NMN_MADAL-PL ;
 
@@ -887,37 +489,16 @@ LEXICON N_PIIRAI !!≈ @CODE@ piirai:piira CHECK THIS
         N_PIIRAI-PL ;
 
 LEXICON N_PIIRAI-SG
-:%{back%} NMN_PIIRAI/VERÄI-SG ;
+:%{H%} NMN_PIIRAI/VERÄI-SG ;
 
 LEXICON N_PIIRAI-PL
-:%{back%} NMN_PIIRAI/VERÄI-PL ;
-
-LEXICON N_VERÄI !!≈ @CODE@ veräi:verä CHECK THIS
-!! Gradation NA
-!! Harmony: Back
-!:i ATTESTED-NOUN-STEM ;
-        N_VERÄI-SG ;
-        N_VERÄI-PL ;
-
-LEXICON N_VERÄI-SG
-:%{front%} NMN_PIIRAI/VERÄI-SG ;
-
-LEXICON N_VERÄI-PL
-:%{front%} NMN_PIIRAI/VERÄI-PL ;
-
-
-LEXICON N_KANDAI !!≈ @CODE@ kandai:kanda
-!! Gradation NA
-!! Harmony: Back
-!:i ATTESTED-NOUN-STEM ;
-        N_KANDAI-SG ;
-        N_KANDAI-PL ;
+:%{H%} NMN_PIIRAI/VERÄI-PL ;
 
 LEXICON N_KANDAI-SG
-:%{back%} NMN_KANDAI-SG ;
+:%{H%} NMN_KANDAI-SG ;
 
 LEXICON N_KANDAI-PL
-:%{back%} NMN_KANDAI-PL ;
+:%{H%} NMN_KANDAI-PL ;
 
 LEXICON  N_AVUAJU !!≈ @CODE@ kuvuaju:kuvua
 !! Gradation NA
@@ -927,21 +508,6 @@ LEXICON  N_AVUAJU !!≈ @CODE@ kuvuaju:kuvua
  N_KANDAI-SG ;
  N_KANDAI-PL ;
 
-LEXICON  N_KERIÄJY !!≈ @CODE@ piästäjy:piästä
-!! Gradation NA
-!! Harmony: Front
-!! Agent noun in -jy / -äi: front twin of N_KANDAI (keriäjy/keriäi, keriäjän, keriäjiä, keriäjät, keriäjien, keriäjii;
-!! Pyöli pp. 23, 129-130: süöjü, kiändäi). Stem without -jä.
- N_KERIÄJY-SG ;
- N_KERIÄJY-PL ;
-
-LEXICON N_KERIÄJY-SG
-:%{front%} NMN_KANDAI-SG ;
-
-LEXICON N_KERIÄJY-PL
-:%{front%} NMN_KANDAI-PL ;
-
-
 LEXICON N_PAGIZII !!≈ @CODE@ pagizii:pagizi
 !! Gradation NA
 !! Harmony: Back
@@ -949,9 +515,9 @@ LEXICON N_PAGIZII !!≈ @CODE@ pagizii:pagizi
  N_PAGIZII-SG ;
  N_PAGIZII-PL ;
 LEXICON N_PAGIZII-SG !!≈ @CODE@ 
-:%{back%}%>%{ijPRC%} NMN_PAGIZII-SG ;
+:%{H%}%>%{ijPRC%} NMN_PAGIZII-SG ;
 LEXICON N_PAGIZII-PL !!≈ @CODE@ 
-:%{back%}%>%{ijPRC%} NMN_PAGIZII-PL ;
+:%{H%}%>%{ijPRC%} NMN_PAGIZII-PL ;
 
 LEXICON N_HUOLETOI !!≈ @CODE@ huoletoi: huolet
 !! Gradation Yes
@@ -961,10 +527,10 @@ LEXICON N_HUOLETOI !!≈ @CODE@ huoletoi: huolet
  N_HUOLETOI-PL ;
 
 LEXICON N_HUOLETOI-SG
-:%{back%} NMN_HUOLETOI/JIÄTÖI-SG ;
+:%{H%} NMN_HUOLETOI/JIÄTÖI-SG ;
 
 LEXICON N_HUOLETOI-PL
-:%{back%} NMN_HUOLETOI/JIÄTÖI-PL ;
+:%{H%} NMN_HUOLETOI/JIÄTÖI-PL ;
 
 
 LEXICON N_SAMMAL !!≈ @CODE@ sammal:sammal
@@ -972,23 +538,10 @@ LEXICON N_SAMMAL !!≈ @CODE@ sammal:sammal
 !! Harmony: Back
 !: ATTESTED-NOUN-STEM ;
  N_SAMMAL-SG ;
- N_SAMMAL-PL ;
+ N_BEMMEL-PL ;
 
 LEXICON N_SAMMAL-SG
-:%{back%} NMN_SAMMAL-SG ;
-
-LEXICON N_SAMMAL-PL
-:%{back%} NMN_SAMMAL-PL ;
-
-!LEXICON N_TVER !!≈ @CODE@ tver:tver
-! N_TVER-SG ;
-! N_TVER-PL ;
-
-!LEXICON N_TVER-SG
-!:%{front%} NMN_TVER-SG ;
-
-!LEXICON N_TVER-PL
-!:%{front%} NMN_TVER-PL ;
+:%{H%} NMN_SAMMAL-SG ;
 
 LEXICON N_ŠOUFER !!≈ @CODE@ šoufer:šoufer
 !! Vowel Harmony: Back
@@ -996,10 +549,10 @@ LEXICON N_ŠOUFER !!≈ @CODE@ šoufer:šoufer
  N_ŠOUFER-PL ;
 
 LEXICON N_ŠOUFER-SG
-:%{back%} NMN_ŠOUFER-SG ;
+:%{H%} NMN_TVER-SG ;
 
 LEXICON N_ŠOUFER-PL
-:%{back%} NMN_ŠOUFER-PL ;
+:%{H%} NMN_TVER-PL ;
 
 LEXICON N_VANUIN !!≈ @CODE@ vanuin:vanui
 !! Gradation Yes
@@ -1009,29 +562,10 @@ LEXICON N_VANUIN !!≈ @CODE@ vanuin:vanui
 !! Plural stem vowel i
 !:n ATTESTED-NOUN-STEM ;
  N_VANUIN-SG ;
- N_VANUIN-PL ;
+ N_KEITIN-PL ;
 
 LEXICON N_VANUIN-SG
-:%{back%} NMN_VANUIN-SG ;
-
-LEXICON N_VANUIN-PL
-:%{back%} NMN_VANUIN-PL ;
-
-LEXICON N_SAMMUTIN !!≈ @CODE@ sammutin:sammutti
-!! Gradation Yes
-!! Harmony: Back
-!! Stem consonant n/m
-!! Singular stem vowel 0/0/e
-!! Plural stem vowel i
-!:%^WGStem%>n ATTESTED-NOUN-STEM ;
- N_SAMMUTIN-SG ;
- N_SAMMUTIN-PL ;
-
-LEXICON N_SAMMUTIN-SG
-:%{back%} NMN_SAMMUTIN/KEITIN-SG ;
-
-LEXICON N_SAMMUTIN-PL
-:%{back%} NMN_SAMMUTIN/KEITIN-PL ;
+:%{H%} NMN_VANUIN-SG ;
 
 LEXICON N_KEITIN !!≈ @CODE@ keitin:keitti
 !! Gradation Yes
@@ -1044,10 +578,10 @@ LEXICON N_KEITIN !!≈ @CODE@ keitin:keitti
  N_KEITIN-PL ;
 
 LEXICON N_KEITIN-SG
-:%{front%} NMN_SAMMUTIN/KEITIN-SG ;
+:%{H%} NMN_SAMMUTIN/KEITIN-SG ;
 
 LEXICON N_KEITIN-PL
-:%{front%} NMN_SAMMUTIN/KEITIN-PL ;
+:%{H%} NMN_SAMMUTIN/KEITIN-PL ;
 
 LEXICON N_LÄMMIN !!≈ @CODE@ lämmin:lämbi
 !! Gradation Yes
@@ -1057,10 +591,10 @@ LEXICON N_LÄMMIN !!≈ @CODE@ lämmin:lämbi
  N_LÄMMIN-PL ;
 
 LEXICON N_LÄMMIN-SG
-:%{front%} NMN_LÄMMIN-SG ;
+:%{H%} NMN_LÄMMIN-SG ;
 
 LEXICON N_LÄMMIN-PL
-:%{front%} NMN_LÄMMIN-PL ;
+:%{H%} NMN_LÄMMIN-PL ;
 
 LEXICON N_TAIGIN !!≈ @CODE@ taigin:taigin
 !! Gradation No
@@ -1070,10 +604,10 @@ LEXICON N_TAIGIN !!≈ @CODE@ taigin:taigin
  N_TAIGIN-PL ;
 
 LEXICON N_TAIGIN-SG
-:%{back%} NMN_TAIGIN-SG ;
+:%{H%} NMN_TAIGIN-SG ;
 
 LEXICON N_TAIGIN-PL
-:%{back%} NMN_TAIGIN-PL ;
+:%{H%} NMN_KARJAL-PL ;
 
 LEXICON N_KARJALAINE !!≈ @CODE@ karjalaine:karjala
 !! Gradation NA
@@ -1083,48 +617,20 @@ LEXICON N_KARJALAINE !!≈ @CODE@ karjalaine:karjala
  N_KARJALAINE-PL     ;
 
 LEXICON N_KARJALAINE-SG
-:%{back%} NMN_KARJALAINE/LIYGILÄINE-SG	 ;
+:%{H%} NMN_KARJALAINE/LIYGILÄINE-SG	 ;
 
 LEXICON N_KARJALAINE-PL
-:%{back%} NMN_KARJALAINE/LIYGILÄINE-PL	 ;
-
-LEXICON N_LIYGILÄINE !!≈ @CODE@ liygiläine:liygilä
-!! Gradation NA
-!! Harmony: Front
-+Cmp/Sh:s ATTESTED-NOUN-STEM ;
- N_LIYGILÄINE-SG     ;
- N_LIYGILÄINE-PL     ;
-
-LEXICON N_LIYGILÄINE-SG
-:%{front%} NMN_KARJALAINE/LIYGILÄINE-SG	 ;
-
-LEXICON N_LIYGILÄINE-PL
-:%{front%} NMN_KARJALAINE/LIYGILÄINE-PL	 ;
-
-LEXICON N_NAINE !!≈ @CODE@ naine:nai
-!! Gradation NA
-!! Harmony: Back
-+Cmp/Sh:s ATTESTED-NOUN-STEM ;
- N_NAINE-SG     ;
- N_NAINE-PL     ;
-
-LEXICON N_NAINE-SG
-:%{back%}    NMN_NAINE/KIELINE-SG         ;
-LEXICON N_NAINE-PL
-:%{back%}    NMN_NAINE/KIELINE-PL         ;
+:%{H%} NMN_KARJALAINE/LIYGILÄINE-PL	 ;
 
 LEXICON N_KIELINE !!≈ @CODE@ kieline:kieli
 !! Gradation NA
 !! Harmony: Front
 +Cmp/Sh:s ATTESTED-NOUN-STEM ;
  N_KIELINE-SG     ;
- N_KIELINE-PL     ;
+ N_KARJALAINE-PL     ;
 
 LEXICON N_KIELINE-SG
-:%{front%}    NMN_NAINE/KIELINE-SG         ;
-LEXICON N_KIELINE-PL
-:%{front%}    NMN_NAINE/KIELINE-PL         ;
-
+:%{H%}    NMN_NAINE/KIELINE-SG         ;
 LEXICON N_TOINE !!≈ @CODE@ toine:to
 !! Gradation NA
 !! Harmony: Back
@@ -1133,10 +639,10 @@ LEXICON N_TOINE !!≈ @CODE@ toine:to
  N_TOINE-PL     ;
 
 LEXICON N_TOINE-SG
-:%{back%} NMN_TOINE-SG         ;
+:%{H%} NMN_TOINE-SG         ;
 
 LEXICON N_TOINE-PL
-:%{back%} NMN_TOINE-PL         ;
+:%{H%} NMN_TOINE-PL         ;
 
 
 
@@ -1152,53 +658,23 @@ LEXICON N_RAIŠ-SG
 LEXICON N_RAIŠ-PL
 :	NMN_RAIŠ-PL	;
 
-LEXICON N_TOVESTEH !!≈ @CODE@ tovesteh:tovesteh
-!! Gradation No
-!! Harmony: Back
-!: ATTESTED-NOUN-STEM ;
-	N_TOVESTEH-SG	;
-	N_TOVESTEH-PL	;
-LEXICON N_TOVESTEH-SG
-:%{back%}	NMN_TOVESTEH/PEREH-SG	;
-
-LEXICON N_TOVESTEH-PL
-:%{back%}	NMN_TOVESTEH/PEREH-PL	;
-
 LEXICON N_PEREH !!≈ @CODE@ pereh:pereh
 !! Gradation No
 !! Harmony: Front
 !: ATTESTED-NOUN-STEM ;
 	N_PEREH-SG	;
-	N_PEREH-PL	;
+	N_BEMMEL-PL	;
 LEXICON N_PEREH-SG
-:%{front%}	NMN_TOVESTEH/PEREH-SG	;
-
-LEXICON N_PEREH-PL
-:%{front%}	NMN_TOVESTEH/PEREH-PL	;
+:%{H%}	NMN_PENGER-SG	;
 
 LEXICON N_HUIKEH !!≈ @CODE@ huikeh:huikkeh
 !! Gradation Yes
 !! Harmony: Front
 !:%^WGStem ATTESTED-NOUN-STEM ;
 	N_HUIKEH-SG	;
-	N_HUIKEH-PL	;
+	N_BEMMEL-PL	;
 LEXICON N_HUIKEH-SG
-:%{back%}	NMN_HUIKEH/LIIKEH-SG	;
-
-LEXICON N_HUIKEH-PL
-:%{back%}	NMN_HUIKEH/LIIKEH-PL	;
-
-LEXICON N_LIIKEH !!≈ @CODE@ liikeh:liikkeh
-!! Gradation Yes
-!! Harmony: Front
-!:%^WGStem ATTESTED-NOUN-STEM ;
-	N_LIIKEH-SG	;
-	N_LIIKEH-PL	;
-LEXICON N_LIIKEH-SG
-:%{front%}	NMN_HUIKEH/LIIKEH-SG	;
-
-LEXICON N_LIIKEH-PL
-:%{front%}	NMN_HUIKEH/LIIKEH-PL	;
+:%{H%}	NMN_HUIKEH/LIIKEH-SG	;
 
 LEXICON N_PENGER !!≈ @CODE@ penger:penger
 !! Gradation No
@@ -1210,41 +686,29 @@ LEXICON N_PENGER-SG
 :	NMN_PENGER-SG	;
 
 LEXICON N_PENGER-PL
-:	NMN_PENGER-PL	;
+:	NMN_BEMMEL-PL	;
 
 LEXICON N_ARTELI !!≈ @CODE@ arteli:arteli
 !! Gradation No
 !! Harmony: Back
-!:%{back%} ATTESTED-NOUN-STEM ;
+!:%{H%} ATTESTED-NOUN-STEM ;
 	N_ARTELI-SG ;
 	N_ARTELI-PL ;
 LEXICON N_ARTELI-SG
-:%{back%} NMN_ARTELI/LEIRI-SG ;
+:%{H%} NMN_ARTELI/LEIRI-SG ;
 LEXICON N_ARTELI-PL
-:%{back%} NMN_ARTELI/LEIRI-PL ;
+:%{H%} NMN_ARTELI/LEIRI-PL ;
 
 LEXICON N_PUHTAHUS !!≈ @CODE@ puhtahus:puhtahu
 !! Harmony: Back
 !! Gradation NA
-!:%{back%}%>s ATTESTED-NOUN-STEM ;
+!:%{H%}%>s ATTESTED-NOUN-STEM ;
 	N_PUHTAHUS-SG ;
         N_PUHTAHUS-PL ;
 LEXICON N_PUHTAHUS-SG
-:%{back%} NMN_PUHTAHUS/VÄHYS-SG ;
+:%{H%} NMN_PUHTAHUS/VÄHYS-SG ;
 LEXICON N_PUHTAHUS-PL
-:%{back%} NMN_PUHTAHUS/VÄHYS-PL ;
-
-LEXICON N_VÄHYS !!≈ @CODE@ vähys:vähy
-!! Harmony: Back
-!! Gradation NA
-!:%{back%}%>s ATTESTED-NOUN-STEM ;
-	N_VÄHYS-SG ;
-        N_VÄHYS-PL ;
-LEXICON N_VÄHYS-SG
-:%{front%} NMN_PUHTAHUS/VÄHYS-SG ;
-LEXICON N_VÄHYS-PL
-:%{front%} NMN_PUHTAHUS/VÄHYS-PL ;
-
+:%{H%} NMN_PUHTAHUS/VÄHYS-PL ;
 
 LEXICON N_AIGOMUS
  N_ALUS ;
@@ -1257,23 +721,10 @@ LEXICON N_ALUS !!≈ @CODE@ alus:aluks
  N_ALUS-PL ;
 
 LEXICON N_ALUS-SG !!≈ @CODE@ alus:aluks
-:%{back%} NMN_ALUS/ILVES-SG ;
+:%{H%} NMN_ALUS/ILVES-SG ;
 
 LEXICON N_ALUS-PL !!≈ @CODE@ alus:aluks
-:%{back%} NMN_ALUS/ILVES-PL ;
-
-LEXICON N_ILVES !!≈ @CODE@ ilves:ilveks
-!! Gradation No
-!! Harmony: Front
-!:%^KS2S ATTESTED-NOUN-STEM ;
- N_ILVES-SG ;
- N_ILVES-PL ;
-
-LEXICON N_ILVES-SG !!≈ @CODE@ ilves:ilveks
-:%{front%} NMN_ALUS/ILVES-SG ;
-
-LEXICON N_ILVES-PL !!≈ @CODE@ ilves:ilveks
-:%{front%} NMN_ALUS/ILVES-PL ;
+:%{H%} NMN_ALUS/ILVES-PL ;
 
 LEXICON N_MIES !!≈ @CODE@ mies:mie
 !! Gradation No
@@ -1283,10 +734,10 @@ LEXICON N_MIES !!≈ @CODE@ mies:mie
  N_MIES-PL ;
 
 LEXICON N_MIES-SG !!≈ @CODE@ mies:mie
-:%{front%} NMN_MIES-SG ;
+:%{H%} NMN_MIES-SG ;
 
 LEXICON N_MIES-PL !!≈ @CODE@ mies:mie
-:%{front%} NMN_MIES-PL ;
+:%{H%} NMN_MIES-PL ;
 
 LEXICON N_KUURNIS !!≈ @CODE@ kuurnis:kuurne
 !! Gradation NA
@@ -1295,22 +746,19 @@ LEXICON N_KUURNIS !!≈ @CODE@ kuurnis:kuurne
 	N_KUURNIS-SG ;
         N_KUURNIS-PL ;
 LEXICON N_KUURNIS-SG
-:%{back%} NMN_KUURNIS-SG ;
+:%{H%} NMN_KUURNIS-SG ;
 LEXICON N_KUURNIS-PL
-:%{back%} NMN_KUURNIS-PL ;
+:%{H%} NMN_KUURNIS-PL ;
 
 LEXICON N_SUALIŠ !!≈ @CODE@ suališ:suali
 !! Gradation NA
 !! Harmony: Back
 !:š ATTESTED-NOUN-STEM ;
  N_SUALIŠ-SG ;
- N_SUALIŠ-PL ;
+ N_KUURNIS-PL ;
 
 LEXICON N_SUALIŠ-SG !!≈ @CODE@ suališ:suali
-:%{back%} NMN_SUALIŠ-SG ;
-
-LEXICON N_SUALIŠ-PL !!≈ @CODE@ suališ:suali
-:%{back%} NMN_SUALIŠ-PL ;
+:%{H%} NMN_SUALIŠ-SG ;
 
 LEXICON N_OLUT !!≈ @CODE@ olut:olu
 !! Gradation No
@@ -1320,10 +768,10 @@ LEXICON N_OLUT !!≈ @CODE@ olut:olu
  N_OLUT-PL ;
 
 LEXICON N_OLUT-SG
-:%{back%} NMN_OLUT-SG ;
+:%{H%} NMN_OLUT-SG ;
 
 LEXICON N_OLUT-PL
-:%{back%} NMN_OLUT-PL ;
+:%{H%} NMN_OLUT-PL ;
 
 LEXICON N_KEVÄT !!≈ @CODE@ kevät:kevä
 !! Gradation No
@@ -1333,10 +781,10 @@ LEXICON N_KEVÄT !!≈ @CODE@ kevät:kevä
  N_KEVÄT-PL ;
 
 LEXICON N_KEVÄT-SG
-:%{front%} NMN_KEVÄT-SG ;
+:%{H%} NMN_KEVÄT-SG ;
 
 LEXICON N_KEVÄT-PL
-:%{front%} NMN_KEVÄT-PL ;
+:%{H%} NMN_KEVÄT-PL ;
 
 LEXICON N_TUHAT !!≈ @CODE@ tuhat:tuha
 !! Gradation No
@@ -1346,10 +794,10 @@ LEXICON N_TUHAT !!≈ @CODE@ tuhat:tuha
  N_TUHAT-PL ;
 
 LEXICON N_TUHAT-SG
-:%{back%} NMN_TUHAT-SG ;
+:%{H%} NMN_TUHAT-SG ;
 
 LEXICON N_TUHAT-PL
-:%{back%} NMN_TUHAT-PL ;
+:%{H%} NMN_TUHAT-PL ;
 
 LEXICON N_ARMAS !!≈ @CODE@ armas:arma
 !! Gradation NA
@@ -1358,9 +806,9 @@ LEXICON N_ARMAS !!≈ @CODE@ armas:arma
     N_ARMAS-SG        ;
     N_ARMAS-PL        ;
 LEXICON N_ARMAS-SG
-:%{back%} NMN_ARMAS/EVAES-SG	;
+:%{H%} NMN_ARMAS/EVAES-SG	;
 LEXICON N_ARMAS-PL
-:%{back%} NMN_ARMAS/EVAES-PL	;
+:%{H%} NMN_ARMAS/EVAES-PL	;
 
 !LEXICON N_EVAES !!≈ @CODE@ eväs:evä
 !!! Gradation Yes
@@ -1369,21 +817,9 @@ LEXICON N_ARMAS-PL
 !    N_EVAES-SG        ;
 !    N_EVAES-PL        ;
 !LEXICON N_EVAES-SG
-!:%{front%} NMN_ARMAS/EVAES-SG	;
+!:%{H%} NMN_ARMAS/EVAES-SG	;
 !LEXICON N_EVAES-PL
-!:%{front%} NMN_ARMAS/EVAES-PL	;
-
-LEXICON N_VARVAS !!≈ @CODE@ varvas:varba
-!! Gradation NA
-!! Harmony: Back
-!:%^WGStem%>s ATTESTED-NOUN-STEM ;
-    N_VARVAS-SG        ;
-    N_VARVAS-PL        ;
-LEXICON N_VARVAS-SG
-:%{back%} NMN_VARVAS-SG	;
-LEXICON N_VARVAS-PL
-:%{back%} NMN_VARVAS-PL	;
-
+!:%{H%} NMN_ARMAS/EVAES-PL	;
 
 LEXICON N_PAREMBI !!≈ @CODE@ parembi:paremb
 !! Gradation NA
@@ -1393,9 +829,9 @@ LEXICON N_PAREMBI !!≈ @CODE@ parembi:paremb
  N_PAREMBI-PL	  ;
 
 LEXICON N_PAREMBI-SG
-:%{back%} NMN_PAREMBI/ENÄMBI-SG   ;
+:%{H%} NMN_PAREMBI/ENÄMBI-SG   ;
 LEXICON N_PAREMBI-PL
-:%{back%} NMN_PAREMBI/ENÄMBI-PL   ;
+:%{H%} NMN_PAREMBI/ENÄMBI-PL   ;
 
 LEXICON N_PESSYH !!≈ @CODE@ pessyh:pessy
 !! Gradation NA
@@ -1404,9 +840,9 @@ LEXICON N_PESSYH !!≈ @CODE@ pessyh:pessy
  N_PESSYH-SG ;
  N_PESSYH-PL ;
 LEXICON N_PESSYH-SG
-:%{front%} NMN_TULLUH/PESSYH-SG ;
+:%{H%} NMN_TULLUH-SG ;
 LEXICON N_PESSYH-PL
-:%{front%} NMN_TULLUH/PESSYH-PL ;
+:%{H%} NMN_TULLUH-PL ;
 
 !LEXICON N_TULLUH !!≈ @CODE@ tulluh
 !!! Gradation NA
@@ -1415,9 +851,9 @@ LEXICON N_PESSYH-PL
 ! N_TULLUH-SG ;
 ! N_TULLUH-PL ;
 !LEXICON N_TULLUH-SG
-!:%{back%} NMN_TULLUH/PESSYH-SG ;
+!:%{H%} NMN_TULLUH/PESSYH-SG ;
 !LEXICON N_TULLUH-PL
-!:%{back%} NMN_TULLUH/PESSYH-PL ;
+!:%{H%} NMN_TULLUH/PESSYH-PL ;
 
 
 
@@ -1428,9 +864,9 @@ LEXICON N_BEMMEL !!≈ @CODE@ bemmel:bembel
     N_BEMMEL-SG        ;
     N_BEMMEL-PL        ;
 LEXICON N_BEMMEL-SG
-:%{front%} NMN_BEMMEL-SG	;
+:%{H%} NMN_BEMMEL-SG	;
 LEXICON N_BEMMEL-PL
-:%{front%} NMN_BEMMEL-PL	;
+:%{H%} NMN_BEMMEL-PL	;
 
 !LEXICON N_VIDEL !!≈ @CODE@ videl:videl
 !!! Gradation NA
@@ -1439,9 +875,9 @@ LEXICON N_BEMMEL-PL
 !    N_VIDEL-SG        ;
 !    N_VIDEL-PL        ;
 !LEXICON N_VIDEL-SG
-!:%{front%} NMN_VIDEL-SG	;
+!:%{H%} NMN_VIDEL-SG	;
 !LEXICON N_VIDEL-PL
-!:%{front%} NMN_VIDEL-PL	;
+!:%{H%} NMN_VIDEL-PL	;
 
 
 
@@ -1453,50 +889,20 @@ LEXICON N_SUURIM !!≈ @CODE@ suurim:suurim
         N_SUURIM-PL  ;
 
 LEXICON N_SUURIM-SG
-:%{back%} NMN_SUURIM-SG ;
+:%{H%} NMN_SUURIM-SG ;
 
 LEXICON N_SUURIM-PL
-:%{back%} NMN_SUURIM-PL ;
-
-LEXICON N_TUATINDAM !!≈ @CODE@ tuatindam:tuatindam
-!! Gradation NA
-!! Harmony: Back
-!: ATTESTED-NOUN-STEM ;
-        N_TUATINDAM-SG  ;
-        N_TUATINDAM-PL  ;
-
-LEXICON N_TUATINDAM-SG
-:%{back%} NMN_TUATINDAM-SG ;
-
-LEXICON N_TUATINDAM-PL
-:%{back%} NMN_TUATINDAM-PL ;
-
+:%{H%} NMN_SUURIM-PL ;
 
 LEXICON N_TUATANDIM !!≈ @CODE@ tuatandim:tuatandim
 !! Gradation NA
 !! Harmony: Back
 !: ATTESTED-NOUN-STEM ;
         N_TUATANDIM-SG  ;
-        N_TUATANDIM-PL  ;
+        N_SUURIM-PL  ;
 
 LEXICON N_TUATANDIM-SG
-:%{back%} NMN_TUATANDIM-SG ;
-
-LEXICON N_TUATANDIM-PL
-:%{back%} NMN_TUATANDIM-PL ;
-
-!LEXICON N_TYTÄRDIM !!≈ @CODE@ tytärdim:tytärdim
-!!! Gradation NA
-!!! Harmony: Front
-!: ATTESTED-NOUN-STEM ;
-!        N_TYTÄRDIM-SG  ;
-!        N_TYTÄRDIM-PL  ;
-
-!LEXICON N_TYTÄRDIM-SG
-!:%{front%} NMN_TYTÄRDIM-SG ;
-
-!LEXICON N_TYTÄRDIM-PL
-!:%{front%} NMN_TYTÄRDIM-PL ;
+:%{H%} NMN_TUATANDIM-SG ;
 
 LEXICON N_SIEMEN !!≈ @CODE@ siemen:siemen
 !! Gradation NA
@@ -1506,9 +912,9 @@ LEXICON N_SIEMEN !!≈ @CODE@ siemen:siemen
         N_SIEMEN-PL  ;
 
 LEXICON N_SIEMEN-SG
-        N_PAIMEN-SG  ;
+        N_BEMMEL-SG  ;
 LEXICON N_SIEMEN-PL
-        N_PAIMEN-PL  ;
+        N_HANGI-PL  ;
 
 
 !LEXICON N_PAIMEN !!≈ @CODE@ paimen:paimen
@@ -1518,13 +924,6 @@ LEXICON N_SIEMEN-PL
 !        N_PAIMEN-SG  ;
 !        N_PAIMEN-PL  ;
 
-LEXICON N_PAIMEN-SG
-:%{back%} NMN_PIENAR-SG ;
-
-LEXICON N_PAIMEN-PL
-:%{back%} NMN_PIENAR-PL ;
-
-
 LEXICON N_SALBOIN !!≈ @CODE@ salboin:salboi
 !! Gradation No
 !! Harmony: Back
@@ -1533,10 +932,10 @@ LEXICON N_SALBOIN !!≈ @CODE@ salboin:salboi
         N_SALBOIN-PL  ;
 
 LEXICON N_SALBOIN-SG
-:%{back%} NMN_SALBOIN-SG ;
+:%{H%} NMN_SALBOIN-SG ;
 
 LEXICON N_SALBOIN-PL
-:%{back%} NMN_SALBOIN-PL ;
+:%{H%} NMN_SALBOIN-PL ;
 
 
 !LEXICON N_ENIN !!≈ @CODE@ enin:eni
@@ -1547,77 +946,17 @@ LEXICON N_SALBOIN-PL
 !        N_ENIN-PL  ;
 
 !LEXICON N_ENIN-SG
-!:%{front%} NMN_ENIN-SG ;
+!:%{H%} NMN_ENIN-SG ;
 
 !LEXICON N_ENIN-PL
-!:%{front%} NMN_ENIN-PL ;
-
-LEXICON N_UDAR !!≈ @CODE@ udar:udar
-!! Gradation No
-!! Harmony: Back
-!: ATTESTED-NOUN-STEM ;
-        N_UDAR-SG  ;
-        N_UDAR-PL  ;
-
-LEXICON N_UDAR-SG
-:%{back%} NMN_UDAR-SG ;
-
-LEXICON N_UDAR-PL
-:%{back%} NMN_UDAR-PL ;
-
+!:%{H%} NMN_ENIN-PL ;
 
 LEXICON N_PIENAR !!≈ @CODE@ pienar:piendar
 !! Gradation Yes
 !! Harmony: Back
 !:%^WGStem ATTESTED-NOUN-STEM ;
-        N_PIENAR-SG  ;
-        N_PIENAR-PL  ;
-
-LEXICON N_PIENAR-SG
-:%{back%} NMN_PIENAR-SG ;
-
-LEXICON N_PIENAR-PL
-:%{back%} NMN_PIENAR-PL ;
-
-!LEXICON N_TYTÄR !!≈ @CODE@ tytär:tyttär
-!!! Gradation Yes
-!!! Harmony: Front
-!:%^WGStem ATTESTED-NOUN-STEM ;
-!        N_TYTÄR-SG  ;
-!        N_TYTÄR-PL  ;
-
-!LEXICON N_TYTÄR-SG
-!:%{front%} NMN_TYTÄR-SG ;
-
-!LEXICON N_TYTÄR-PL
-!:%{front%} NMN_TYTÄR-PL ;
-
-!! ### NOMINAL DECLENSION BEGINS
-
-!LEXICON NMN_MUAMO !!≈ @CODE@ muamo:muama
-!!! Back vowel
-!!! gradation NA
-! NMN_MUAMO-SG ;
-! NMN_MUAMO-PL ;
-
-LEXICON NMN_MUAMO-SG
-:%^A2O SGNOMSUF ;
- SGNOM/PXSP3 ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_A2 ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_MUAMO-PL
- PLNOMSUF-USUALLY-WEAK ;
-:%>i PL-GEN/COM/APRSUF_N ;			! muamoloin
-:%>i PLPARSUF_Zero ;
-:%>i PLINSSUF ;
-+Pl:%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_TUATTO !!≈ @CODE@ tuatto:tuatta
-!! Back vowel
-!! gradation Yes
-! NMN_TUATTO-SG ;
-! NMN_TUATTO-PL ;
+        N_BEMMEL-SG  ;
+        N_HANGI-PL  ;
 
 LEXICON NMN_TUATTO-SG
 :%^A2O SGNOMSUF ;
@@ -1657,35 +996,6 @@ LEXICON NMN_DIÄDÖ-PL
 :%>i PLINSSUF ;
 +Pl:%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
-LEXICON NMN_MUARJU/PIÄSTÄNDY !!≈ @CODE@ muarju:muarja
-!! gradation NA
- NMN_MUARJU/PIÄSTÄNDY-SG ;
- NMN_MUARJU/PIÄSTÄNDY-PL ;
-
-LEXICON NMN_MUARJU/PIÄSTÄNDY-SG
-:%^A2UÄ2Y SGNOMSUF ;
- SGNOM/PXSP3 ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_A2 ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_MUARJU/PIÄSTÄNDY-PL
- PLNOMSUF-USUALLY-WEAK ;
-:%^A2O%>i PL-GEN/COM/APRSUF_N ; 
-:%^A2O%>i PLPARSUF_Zero ;
-:%^A2O%>i PLINSSUF ;
-+Pl:%^A2O%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_SUAJU/XX !!≈ @CODE@ muarju:muarja
-!!! gradation NA
-! NMN_SUAJU/XX-SG ;
-! NMN_SUAJU/XX-PL ;
-
-LEXICON NMN_SUAJU/XX-SG
-:%^A2UÄ2Y SGNOMSUF ;
- SGNOM/PXSP3 ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_A2 ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 LEXICON NMN_SUAJU/XX-PL
  PLNOMSUF-USUALLY-WEAK ;
 :%^A2O%>i PL-GEN/COM/APRSUF_N ; 
@@ -1744,40 +1054,6 @@ LEXICON NMN_LAPSI-SG
 :e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :%^KS2S SGPARSUF_dU ;
 +Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_LAPSI-PL
-:e PLNOMSUF-USUALLY-WEAK ;
-:%>i PL-GEN/COM/APRSUF_EN ; 
-:%>i PLPARSUF_i ;
-:%>i PLINSSUF ;
-+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_VEZI !!≈ @CODE@ vezi:ved
-! NMN_VEZI-SG ;
-! NMN_VEZI-PL ;
-
-!LEXICON NMN_VEZI-SG
-!:%^D2Z%>i SGNOMSUF ;
-!:e%^WGStem SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-!: SGPARSUF_dU ;
-!+Sg:e%^WGStem OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ;
-!+Sg:e OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ;
-
-!LEXICON NMN_VEZI-PL
-!:e%^WGStem PLNOMSUF-USUALLY-WEAK ;
-!:%^D2Z%>i PL-GEN/COM/APRSUF_EN ;		! vezien
-!!:%^D2Z%>i PLPARSUF_Zero ;
-!:%^D2Z%>i PLINSSUF ;
-!+Pl:%^D2Z%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!:%^D2Z%>i%>l%{oö%}i PL-GEN/COM/APRSUF_EN ; 
-!:%^D2Z%>i%>l%{oö%}i PLPARSUF_Zero ;
-!:%^D2Z%>i%>l%{oö%}i PLINSSUF ;
-!+Pl:%^D2Z%>i%>l%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_SUZI !!≈ @CODE@ suzi:su
-! NMN_SUZI-SG ;
-! NMN_SUZI-PL ;
-
 LEXICON NMN_SUZI-SG
 :z%>i SGNOMSUF ;
 :ze SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
@@ -1822,33 +1098,8 @@ LEXICON NMN_YLE-SG
 LEXICON NMN_JÄLGI
 !! Front Vowel
 !! Gradation Yes
-	NMN_JÄLGI-SG	;
-	NMN_JÄLGI-PL	;
-
-LEXICON NMN_JÄLGI-SG
-:i SGNOMSUF ;
-:e SGPARSUF_A2 ;
-:e%^WGStem SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-+Sg:e%^WGStem OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ;
-+Sg:e OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ;
-
-LEXICON NMN_JÄLGI-PL
-:e%^WGStem PLNOMSUF-USUALLY-WEAK	;
-:%>i PL-GEN/COM/APRSUF_EN ; 
-:%>i PLPARSUF_i ;
-:%>i%^WGStem PLINSSUF ;
-+Pl:i%^WGStem OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ;
-+Pl:i OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ;
-:il%{oö%}i PL-GEN/COM/APRSUF_N ;
-:il%{oö%}i PLPARSUF_Zero ;
-:il%{oö%}i PLINSSUF ;
-+Pl:il%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_JOGI !!≈ @CODE@ jogi:jog
-!!! Back Vowel
-!!! Gradation Yes
-!	NMN_JOGI-SG	;
-!	NMN_JOGI-PL	;
+	NMN_JOGI-SG	;
+	NMN_JOGI-PL	;
 
 LEXICON NMN_JOGI-SG
 :i SGNOMSUF ;
@@ -1870,14 +1121,8 @@ LEXICON NMN_JOGI-PL
 +Pl:il%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_SUARI/KIELI
-	NMN_SUARI/KIELI-SG ;
+	NMN_KIELI-SG ;
 	NMN_SUARI/KIELI-PL ;
-LEXICON NMN_SUARI/KIELI-SG
-:i SGNOMSUF ;
-:e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-: SGPARSUF_dU ;
-+Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
 LEXICON NMN_SUARI/KIELI-PL
 :e PLNOMSUF-USUALLY-WEAK ;
 :i PL-GEN/COM/APRSUF_EN ;
@@ -1993,21 +1238,12 @@ LEXICON NMN_PAREMBI/ENÄMBI-PL
 
 LEXICON	NMN_KUDAI !!≈ @CODE@ kudai:kuda
  NMN_KUDAI-SG ;
- NMN_KUDAI-PL ;
+ NMN_ENIN-PL ;
 LEXICON NMN_KUDAI-SG
 :i SGNOMSUF ;
 :m%>%{aä%} SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :m%>%{ui%} SGPARSUF_A2 ;
 +Sg:m%>%{aä%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_KUDAI-PL
-:m%>%{aä%} PLNOMSUF-USUALLY-WEAK ;
-:mi PL-GEN/COM/APRSUF_EN ;
-:mi PLPARSUF_i ;
-:mi PLINSSUF ;
-+Pl:mi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-
 
 LEXICON NMN_PIIRAI/VERÄI !!≈ @CODE@ piirai:piira
 	NMN_PIIRAI/VERÄI-SG ;
@@ -2073,27 +1309,6 @@ LEXICON NMN_HUOLETOI/JIÄTÖI-PL
 ! NMN_SULGU-SG ;
 ! NMN_SULGU-PL ;
 
-LEXICON NMN_SULGU-SG
-:%^A2UÄ2Y SGNOMSUF ;
-:%^WGStem SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_A2 ;
-+Sg:%^WGStem  OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ;
-+Sg:  OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ;
-
-LEXICON NMN_SULGU-PL
-:%^WGStem PLNOMSUF-USUALLY-WEAK ;
-:%^RmVow%>i PL-GEN/COM/APRSUF_EN ; 
-:%^RmVow%>i PLPARSUF_i ;
-:%^WGStem%^RmVow%>i PLINSSUF ;
-+Pl:%^WGStem%^RmVow%>i  OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ;
-+Pl:%^RmVow%>i OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ;
-
-!LEXICON NMN_MÄRGY !!≈ @CODE@ sulgu:sulga
-!! Gradation Yes
-!! Vowel Harmony Back
-! NMN_MÄRGY-SG ;
-! NMN_MÄRGY-PL ;
-
 LEXICON NMN_MÄRGY-SG
 :%^A2UÄ2Y SGNOMSUF ;
 :%^WGStem SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
@@ -2112,34 +1327,9 @@ LEXICON NMN_MÄRGY-PL
 LEXICON NMN_KOIRU/PÄIVY !!≈ @CODE@ koiru:koira
 !! Gradation NA
 !! Vowel Harmony Back
- NMN_KOIRU/PÄIVY-SG ;
- NMN_KOIRU/PÄIVY-PL ;
+ NMN_IŽÄNDY-SG ;
+ NMN_IŽÄNDY-PL ;
 
-LEXICON NMN_KOIRU/PÄIVY-SG
-:%^A2UÄ2Y SGNOMSUF ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_A2 ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_KOIRU/PÄIVY-PL
- PLNOMSUF-USUALLY-WEAK ;
-:%^RmVow%>i PL-GEN/COM/APRSUF_EN ; 
-:%^RmVow%>i PLPARSUF_i ;
-:%^RmVow%>i PLINSSUF ;
-+Pl:%^RmVow%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_MEČČY !!≈ @CODE@ meččy:meččä
-!! gradation Yes
-! NMN_MEČČY-SG ;
-! NMN_MEČČY-PL ;
-
-LEXICON NMN_MEČČY-SG
-:%^A2UÄ2Y SGNOMSUF ;
- SGNOM/PXSP3 ;
-:%^WGStem SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_A2 ;
-+Sg:%^WGStem OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ;
-+Sg: OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ;
 LEXICON NMN_MEČČY-PL
 :%^WGStem PLNOMSUF-USUALLY-WEAK ;
 :%^RmVow%>i PL-GEN/COM/APRSUF_N ; 
@@ -2230,20 +1420,6 @@ LEXICON NMN_VASKIČČU-PL
 !        NMN_SYGYZY-SG ;
 !        NMN_SYGYZY-PL ;
 
-LEXICON NMN_SYGYZY-SG
- SGNOMSUF ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_U ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_SYGYZY-PL
- PLNOMSUF-USUALLY-WEAK ;
-:%>l%{oö%}i PL-GEN/COM/APRSUF_N ; 
-:%>l%{oö%}i PLPARSUF_Zero ;
-:%>l%{oö%}i PLINSSUF ;
-+Pl:%>l%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-
 LEXICON NMN_VALGEI/LIBEI !!≈ * **@CODE@** valgei:valge
 	NMN_VALGEI/LIBEI-SG	;
 	NMN_VALGEI/LIBEI-PL	;
@@ -2259,26 +1435,6 @@ LEXICON NMN_VALGEI/LIBEI-PL
 :%>el%{oö%}i PLPARSUF_Zero ;
 :%>el%{oö%}i PLINSSUF ;
 +Pl:%>el%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_RAHMANNOI !!≈ @CODE@ rahmannoi:rahmannoi
-	NMN_RAHMANNOI-SG	;
-	NMN_RAHMANNOI-PL	;
-
-LEXICON NMN_RAHMANNOI-SG
-:i SGNOMSUF ;
-:e SGPARSUF_A2 ;
-:e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-+Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_RAHMANNOI-PL
-:e PLNOMSUF-USUALLY-WEAK	;
-:%>i PL-GEN/COM/APRSUF_EN ; 
-:%>i PLPARSUF_i ;
-:%>i PLINSSUF ;
-+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-:il%{oö%}i PL-GEN/COM/APRSUF_N ;
-:il%{oö%}i PLPARSUF_Zero ;
-:il%{oö%}i PLINSSUF ;
-+Pl:il%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_HARDIE !!≈ @CODE@ hardie:hardie
 	NMN_HARDIE-SG	;
@@ -2371,32 +1527,8 @@ LEXICON NMN_KANDAI-PL
 +Use/NG+Pl:%>%{ijPRC%}%>%{oö%}%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ; ! kandajois
 
 LEXICON NMN_PEZII !!≈ @CODE@ pestä:pezi%>j
- NMN_PEZII-SG ;
- NMN_PEZII-PL ;
-
-LEXICON NMN_PEZII-SG
- SGNOMSUF ;
-:%>%{aä%} SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-:%>%{ui%} SGPARSUF_A2 ;
-+Sg:%>%{aä%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_PEZII-PL
-!! As NMN_PAGIZII-PL: plural stem -jöi- (Pyöli pp. 129-130, -ii nouns such as eččii); -ji- forms (eččijien, eččijii) analysed only.
-:%>%{aä%} PLNOMSUF-USUALLY-WEAK ;
-:%>%{oö%}%>i PL-GEN/COM/APRSUF_N ;
-:%>%{oö%}%>i PLPARSUF_Zero ; ! pezijöi
-:%>%{oö%}%>i PLINSSUF ;
-+Pl:%>%{oö%}%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-+Use/NG:%>i PL-GEN/COM/APRSUF_EN ; ! pezijien
-+Use/NG:%>i PLPARSUF_i ; ! pezijii
-+Use/NG:%>i PLINSSUF ;
-+Use/NG+Pl:%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ; ! pezijis
-
-!:%>i PL-GEN/COM/APRSUF_N ; 
-!:%>ii PLPARSUF_Zero ;
-!:%>ii PLINSSUF ;
-!+Pl:%>ii OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+ NMN_ABRAMOV-SG ;
+ NMN_PAGIZII-PL ;
 
 LEXICON NMN_KESTÄY !!≈ @CODE@ kestäy:kestä
  NMN_KESTÄY-SG ;
@@ -2487,7 +1619,7 @@ LEXICON NMN_RUADO/KYNDÖ-PL
 
 LEXICON NMN_KUU/PII !!≈ @CODE@ kuu:kuu
 	NMN_KUU/PII-SG	;
-	NMN_KUU/PII-PL	;
+	NMN_KOIVU/HERY-PL	;
 
 LEXICON NMN_KUU/PII-SG
  SGNOMSUF ;
@@ -2495,76 +1627,10 @@ LEXICON NMN_KUU/PII-SG
  SGPARSUF_dU ;
 +Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
-LEXICON NMN_KUU/PII-PL
- PLNOMSUF-USUALLY-WEAK ;
-:%>l%{oö%}i PL-GEN/COM/APRSUF_N ;
-:%>l%{oö%}i PLPARSUF_Zero ;
-:%>l%{oö%}i PLINSSUF ;
-+Pl:%>l%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_PIÄ !!≈ @CODE@ piä:piä
-	NMN_PIÄ-SG	;
-	NMN_PIÄ-PL	;
-
-LEXICON NMN_PIÄ-SG
- SGNOMSUF ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_dU ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_PIÄ-PL
- PLNOMSUF-USUALLY-WEAK ;
-:%>l%{oö%}i PL-GEN/COM/APRSUF_N ;
-:%>l%{oö%}i PLPARSUF_Zero ;
-:%>l%{oö%}i PLINSSUF ;
-+Pl:%>l%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-
-LEXICON NMN_VYÖ !!≈ @CODE@ vyö:vyö
-	NMN_VYÖ-SG	;
-	NMN_VYÖ-PL	;
-
-LEXICON NMN_VYÖ-SG
- SGNOMSUF ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_dU ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_VYÖ-PL
- PLNOMSUF-USUALLY-WEAK ;
-:%>l%{oö%}i PL-GEN/COM/APRSUF_N ;
-:%>l%{oö%}i PLPARSUF_Zero ;
-:%>l%{oö%}i PLINSSUF ;
-+Pl:%>l%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-
-LEXICON NMN_MUA !!≈ @CODE@ mua:mua
-	NMN_MUA-SG	;
-	NMN_MUA-PL	;
-
-LEXICON NMN_MUA-SG
- SGNOMSUF ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_dU ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_MUA-PL
- PLNOMSUF-USUALLY-WEAK ;
-:%>l%{oö%}i PL-GEN/COM/APRSUF_N ;
-:%>l%{oö%}i PLPARSUF_Zero ;
-:%>l%{oö%}i PLINSSUF ;
-+Pl:%>l%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
 LEXICON NMN_KALA !!≈ @CODE@ kala:kala
 !! Gradation NA
-	NMN_KALA-SG  ; 
+	NMN_ARTELI/LEIRI-SG  ; 
 	NMN_KALA-PL  ;
-LEXICON NMN_KALA-SG
- SGNOMSUF ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_A2 ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
 LEXICON NMN_KALA-PL
  PLNOMSUF-USUALLY-WEAK ;
 :%^A2O%>j PL-GEN/COM/APRSUF_EN ;
@@ -2591,25 +1657,6 @@ LEXICON NMN_PADA-PL
 :%^A2O%>i PLINSSUF ;
 +Pl:%^A2O%>i%^WGStem OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ;
 +Pl:%^A2O%>i OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ;
-
-LEXICON NMN_TULLUH/PESSYH !!≈ @CODE@ pessyh
-        NMN_TULLUH/PESSYH-SG ;
-        NMN_TULLUH/PESSYH-PL ;
-
-!! ### Nominative singular in "h"
-LEXICON NMN_TULLUH/PESSYH-SG
-:h SGNOMSUF ;
-+Err/Orth:t SGNOMSUF ;
-:%{oö%} SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-:t SGPARSUF_dU ;
-+Sg:%{oö%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_TULLUH/PESSYH-PL
-:%{oö%} PLNOMSUF-USUALLY-WEAK ;
-:zi PL-GEN/COM/APRSUF_EN ; !!≈ * @CODE@ the +Pl+Com comes here
-:zi PLPARSUF_i ;
-:zi PLINSSUF ;
-+Pl:zi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_TULLUH !!≈ @CODE@ tulluh:tullu
         NMN_TULLUH-SG ;
@@ -2647,14 +1694,9 @@ LEXICON NMN_KARJAL-PL !!≈ @CODE@ karjal:karjal
 +Pl:%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_MADAL !!≈ @CODE@ madal:madal
-	NMN_MADAL-SG ;
+	NMN_KARJAL-SG ;
 	NMN_MADAL-PL ;
 
-LEXICON NMN_MADAL-SG !!≈ @CODE@ madal:madal
- SGNOMSUF ;
-:a SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-:a SGPARSUF_A2 ;
-+Sg:a OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 LEXICON NMN_MADAL-PL !!≈ @CODE@ madal:madal
 :a PLNOMSUF-USUALLY-WEAK ;
 :%>i PL-GEN/COM/APRSUF_N ;
@@ -2685,38 +1727,6 @@ LEXICON NMN_TUATANDIM-SG
  SGNOMSUF ;
 :%{ui%} SGPARSUF_A2 ;
 
-LEXICON NMN_TUATANDIM-PL
-:a  PLNOMSUF-USUALLY-WEAK ;
-:i PL-GEN/COM/APRSUF_EN ;
-:i PLPARSUF_i ;
-
-!LEXICON NMN_TYTÄRDIM
-!        NMN_TYTÄRDIM-SG   ;
-!        NMN_TYTÄRDIM-PL   ;
-
-!LEXICON NMN_TYTÄRDIM-SG
-! SGNOMSUF ;
-!:i SGPARSUF_A2 ;
-
-!LEXICON NMN_TYTÄRDIM-PL
-!:ä  PLNOMSUF-USUALLY-WEAK ;
-!:i PL-GEN/COM/APRSUF_EN ;
-!:i PLPARSUF_i ;
-
-!LEXICON NMN_TUATINDAM
-!        NMN_TUATINDAM-SG   ;
-!        NMN_TUATINDAM-PL   ;
-
-LEXICON NMN_TUATINDAM-SG
- SGNOMSUF ;
-:%{ui%} SGPARSUF_A2 ;
-
-LEXICON NMN_TUATINDAM-PL
-:a  PLNOMSUF-USUALLY-WEAK ;
-:i PL-GEN/COM/APRSUF_EN ;
-:i PLPARSUF_i ;
-
-!! ###  Nominative singular in "n"
 LEXICON NMN_SALBOIN 
 	NMN_SALBOIN-SG	;
 	NMN_SALBOIN-PL	;
@@ -2759,63 +1769,6 @@ LEXICON NMN_ENIN-PL
 !	NMN_PIENAR-SG	;
 !	NMN_PIENAR-PL	;
 
-LEXICON NMN_PIENAR-SG
-:%^WGStem SGNOMSUF ;
-:%^WGStem SGPARSUF_dU ;
-:e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-+Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_PIENAR-PL
-:e PLNOMSUF-USUALLY-WEAK	;
-:%>i PL-GEN/COM/APRSUF_EN ; 
-:%>i PLPARSUF_i ;
-:%>i PLINSSUF ;
-+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-:il%{oö%}i PL-GEN/COM/APRSUF_N ;
-:il%{oö%}i PLPARSUF_Zero ;
-:il%{oö%}i PLINSSUF ;
-+Pl:il%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_TYTÄR
-!	NMN_TYTÄR-SG	;
-!	NMN_TYTÄR-PL	;
-
-!LEXICON NMN_TYTÄR-SG
-!:%^WGStem SGNOMSUF ;
-!:%^WGStem SGPARSUF_dU ;
-!:e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-!+Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-!LEXICON NMN_TYTÄR-PL
-!:e PLNOMSUF-USUALLY-WEAK	;
-!:%>i PL-GEN/COM/APRSUF_EN ; 
-!:%>i PLPARSUF_i ;
-!:%>i PLINSSUF ;
-!+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-!:il%{oö%}i PL-GEN/COM/APRSUF_N ;
-!:il%{oö%}i PLPARSUF_Zero ;
-!:il%{oö%}i PLINSSUF ;
-!+Pl:il%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_UDAR
-!	NMN_UDAR-SG	;
-!	NMN_UDAR-PL	;
-
-LEXICON NMN_UDAR-SG
-:%^WGStem SGNOMSUF ;
-:%^WGStem SGPARSUF_dU ;
-:e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-+Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_UDAR-PL
-:e PLNOMSUF-USUALLY-WEAK	;
-:%>i PL-GEN/COM/APRSUF_EN ; 
-:%>i PLPARSUF_i ;
-:%>i PLINSSUF ;
-+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-:il%{oö%}i PL-GEN/COM/APRSUF_N ;
-:il%{oö%}i PLPARSUF_Zero ;
-:il%{oö%}i PLINSSUF ;
-+Pl:il%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!! ###  Nominative singular in "s"
 LEXICON NMN_PUHTAHUS/VÄHYS !!≈ @CODE@ puhtahus:puhtahu
 	NMN_PUHTAHUS/VÄHYS-SG ;
 	NMN_PUHTAHUS/VÄHYS-PL ;
@@ -2884,26 +1837,6 @@ LEXICON NMN_ARMAS/EVAES-PL
 :hi PLINSSUF ;
 +Pl:hi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
-LEXICON NMN_VARVAS !!≈ @CODE@ varvas:varba
- NMN_VARVAS-SG        ;
- NMN_VARVAS-PL        ;
-
-LEXICON NMN_VARVAS-SG
-:%^WGStem%>s SGNOMSUF ;
-:%^WGStem%>s SGPARSUF_dU ;
-:h%>%{aä%} SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-+Sg:h%>%{aä%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_VARVAS-PL
-:h%>%{aä%} PLNOMSUF-USUALLY-WEAK ;
-:hi PL-GEN/COM/APRSUF_EN ;
-:hi PLPARSUF_i ;
-:hi PLINSSUF ;
-+Pl:hi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_BEMMEL !!≈ @CODE@ bemmel:bembel
-! NMN_BEMMEL-SG        ;
-! NMN_BEMMEL-PL        ;
-
 LEXICON NMN_BEMMEL-SG
 :%^WGStem SGNOMSUF ;
 :%^WGStem SGPARSUF_dU ;
@@ -2918,20 +1851,8 @@ LEXICON NMN_BEMMEL-PL
 
 LEXICON NMN_VIDEL !!≈ @CODE@ videl:videl
 !! Gradation No
- NMN_VIDEL-SG        ;
- NMN_VIDEL-PL        ;
-
-LEXICON NMN_VIDEL-SG
-:%^WGStem SGNOMSUF ;
-:%^WGStem SGPARSUF_dU ;
-:e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-+Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_VIDEL-PL
-:e PLNOMSUF-USUALLY-WEAK ;
-:i PL-GEN/COM/APRSUF_EN ;
-:i PLPARSUF_i ;
-:i PLINSSUF ;
-+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+ NMN_BEMMEL-SG        ;
+ NMN_BEMMEL-PL        ;
 
 LEXICON NMN_TUORES !!≈ @CODE@ tuores:tuore
 !!≈ * Yaml: **A-tuores**
@@ -2960,14 +1881,6 @@ LEXICON NMN_SUALIŠ-SG
 :i SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :s SGPARSUF_dU ;
 +Sg:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_SUALIŠ-PL
-:i PLNOMSUF-USUALLY-WEAK ;
-!:%>i PL-GEN/COM/APRSUF_EN ; 
-!:%>i PLPARSUF_i ;
-!:%>i PLINSSUF ;
-!+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
 
 LEXICON NMN_RAIŠ !!≈ @CODE@ raiš:ra
 	NMN_RAIŠ-SG	;
@@ -3055,7 +1968,7 @@ LEXICON NMN_TUHAT-PL
 
 LEXICON NMN_TULLUT !!≈ * @CODE@ tullut:tullu
 +Use/NG: NMN_TULLUT-SG ;
-+Use/NG: NMN_TULLUT-PL ;
++Use/NG: NMN_PUHTAHUS/VÄHYS-PL ;
 
 LEXICON NMN_TULLUT-SG
 :t SGNOMSUF ;
@@ -3063,74 +1976,24 @@ LEXICON NMN_TULLUT-SG
 :t SGPARSUF_dU ;
 +Sg:%{oö%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
-LEXICON NMN_TULLUT-PL
-:%{oö%} PLNOMSUF-USUALLY-WEAK ;
-:z%>i PL-GEN/COM/APRSUF_EN ;
-:z%>i PLPARSUF_i ;
-:z%>i PLINSSUF ;
-+Pl:zi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-
 LEXICON NMN_TOVESTEH/PEREH !!≈ @CODE@ pereh:pereh
-	NMN_TOVESTEH/PEREH-SG	;
-	NMN_TOVESTEH/PEREH-PL	;
-LEXICON NMN_TOVESTEH/PEREH-SG
- SGNOMSUF ;
-:e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_dU ;
-+Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_TOVESTEH/PEREH-PL
-:e PLNOMSUF-USUALLY-WEAK ;
-:i PL-GEN/COM/APRSUF_EN ;
-:i PLPARSUF_i ;
-:i PLINSSUF ;
-+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_HUIKEH/LIIKEH !!≈ @CODE@ liikeh:liikkeh
-!	NMN_HUIKEH/LIIKEH-SG	;
-!	NMN_HUIKEH/LIIKEH-PL	;
+	NMN_PENGER-SG	;
+	NMN_BEMMEL-PL	;
 LEXICON NMN_HUIKEH/LIIKEH-SG
 :%^WGStem SGNOMSUF ;
 :e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :%^WGStem SGPARSUF_dU ;
 +Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_HUIKEH/LIIKEH-PL
-:e PLNOMSUF-USUALLY-WEAK ;
-:i PL-GEN/COM/APRSUF_EN ;
-:i PLPARSUF_i ;
-:i PLINSSUF ;
-+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_LATE/SIVE !!≈ @CODE@ sive:side
-!	NMN_LATE/SIVE-SG	;
-!	NMN_LATE/SIVE-PL	;
 LEXICON NMN_LATE/SIVE-SG
 :%^WGStem SGNOMSUF ;
 :e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :%^WGStem SGPARSUF_ttU ;
 +Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_LATE/SIVE-PL
-:e  PLNOMSUF-USUALLY-WEAK ;
-:i PL-GEN/COM/APRSUF_EN ;
-:i PLPARSUF_i ;
-:i PLINSSUF ;
-+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_PENGER !!≈ @CODE@ penger:penger
-!	NMN_PENGER-SG	;
-!	NMN_PENGER-PL	;
 LEXICON NMN_PENGER-SG
  SGNOMSUF ;
 :e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
  SGPARSUF_dU ;
 +Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_PENGER-PL
-:e  PLNOMSUF-USUALLY-WEAK ;
-:i PL-GEN/COM/APRSUF_EN ;
-:i PLPARSUF_i ;
-:i PLINSSUF ;
-+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
 LEXICON NMN_ARTELI/LEIRI !!≈ @CODE@ arteli:arteli
 	NMN_ARTELI/LEIRI-SG ;
 	NMN_ARTELI/LEIRI-PL ;
@@ -3151,15 +2014,8 @@ LEXICON NMN_ARTELI/LEIRI-PL
 
 
 LEXICON NMN_PAPPI/HÄKKI !!≈ @CODE@ pappi:pappi
-	NMN_PAPPI/HÄKKI-SG ;
+	NMN_PADA-SG ;
 	NMN_PAPPI/HÄKKI-PL ;
-LEXICON NMN_PAPPI/HÄKKI-SG
- SGNOMSUF ;
-:%^WGStem SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_A2 ;
-+Sg:%^WGStem  OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ;
-+Sg: OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ;
-
 LEXICON NMN_PAPPI/HÄKKI-PL
 :%^WGStem PLNOMSUF-USUALLY-WEAK ;
 : PL-GEN/COM/APRSUF_EN ;
@@ -3191,13 +2047,8 @@ LEXICON NMN_UKSI-PL
 +Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_REBOI/JÄNÖI !!≈ @CODE@ reboi:reboi
-        NMN_REBOI/JÄNÖI-SG ;
+        NMN_KUU/PII-SG ;
         NMN_REBOI/JÄNÖI-PL ;
-LEXICON NMN_REBOI/JÄNÖI-SG
- SGNOMSUF ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_dU ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 LEXICON NMN_REBOI/JÄNÖI-PL
 :	PLNOMSUF-USUALLY-WEAK ;
 :%^ILoss%>l%{oö%}i PL-GEN/COM/APRSUF_N ;
@@ -3222,14 +2073,8 @@ LEXICON NMN_PÖČÖI-PL
 +Pl:%>l%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_OZA/SÄYNÄ !!≈ @CODE@ oza:oza
-	NMN_OZA/SÄYNÄ-SG  ;
+	NMN_ARTELI/LEIRI-SG  ;
 	NMN_OZA/SÄYNÄ-PL  ;
-
-LEXICON NMN_OZA/SÄYNÄ-SG
- SGNOMSUF ;
- SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
- SGPARSUF_A2 ;
-+Sg: OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_OZA/SÄYNÄ-PL
 : PLNOMSUF-USUALLY-WEAK ;
@@ -3281,13 +2126,6 @@ LEXICON NMN_SAMMAL-SG
 :e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 : SGPARSUF_dU ;
 +Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_SAMMAL-PL	
-:e PLNOMSUF-USUALLY-WEAK ;
-:i PL-GEN/COM/APRSUF_EN ;
-:i PLPARSUF_i ;
-:i PLINSSUF ;
-+Pl:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
 LEXICON NMN_TVER !!≈ @CODE@ tver:tver
 !! Gradation NA
 !! Front	 Vowel
@@ -3316,49 +2154,11 @@ LEXICON NMN_TVER-PL
 ! NMN_ŠOUFER-SG ;
 ! NMN_ŠOUFER-PL ;
 
-LEXICON NMN_ŠOUFER-SG	
- SGNOMSUF ;
-:i SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-: SGPARSUF_dU ;
-+Sg:i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_ŠOUFER-PL	
-:i PLNOMSUF-USUALLY-WEAK ;
-:i%>l%{oö%}i PL-GEN/COM/APRSUF_EN ;
-:i%>l%{oö%}i PLPARSUF_i ;
-:i%>l%{oö%}i PLINSSUF ;
-+Pl:i%>l%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_VANUIN !!≈ @CODE@ vanuin:vanui
-!!! Gradation NA
-!!! Back	     Vowel
-!!! Stem	     consonant n/m
-!!! Singular stem vowel 0/0/e
-!!! Plural stem vowel i
-! NMN_VANUIN-SG ;
-! NMN_VANUIN-PL ;
-
 LEXICON NMN_VANUIN-SG	
 :n SGNOMSUF ;
 :me SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :n SGPARSUF_A2 ;
 +Sg:me OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_VANUIN-PL	
-:me PLNOMSUF-USUALLY-WEAK ;
-:mi PL-GEN/COM/APRSUF_EN ;
-:mi PLPARSUF_i ;
-:mi PLINSSUF ;
-+Pl:mi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_SAMMUTIN/KEITIN !!≈ @CODE@ sammutin:sammutti
-!!! Gradation Yes
-!!! (Nominative and partitive singular forms are weak grade)
-!!! Back	     Vowel
-!!! Stem	     consonant n/m
-!!! Singular stem vowel 0/0/e
-!!! Plural stem vowel i
-! NMN_SAMMUTIN/KEITIN-SG ;
-! NMN_SAMMUTIN/KEITIN-PL ;
-
 LEXICON NMN_SAMMUTIN/KEITIN-SG	
 :%^WGStemn SGNOMSUF ;
 :me SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
@@ -3373,20 +2173,8 @@ LEXICON NMN_SAMMUTIN/KEITIN-PL
 
 
 LEXICON NMN_VAŽEN !!≈ @CODE@ važen:važe
- NMN_VAŽEN-SG ;
- NMN_VAŽEN-PL ;
-
-LEXICON NMN_VAŽEN-SG	
-:n SGNOMSUF ;
-:me SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-:n SGPARSUF_A2 ;
-+Sg:me OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_VAŽEN-PL	
-:me PLNOMSUF-USUALLY-WEAK ;
-:mi PL-GEN/COM/APRSUF_EN ;
-:mi PLPARSUF_i ;
-:mi PLINSSUF ;
-+Pl:mi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+ NMN_VANUIN-SG ;
+ NMN_SAMMUTIN/KEITIN-PL ;
 
 LEXICON NMN_LÄMMIN !!≈ @CODE@ lämmin:lämbi
  NMN_LÄMMIN-SG ;
@@ -3406,20 +2194,13 @@ LEXICON NMN_LÄMMIN-PL
 
 LEXICON NMN_TAIGIN !!≈ @CODE@ taigin:taigin
  NMN_TAIGIN-SG ;
- NMN_TAIGIN-PL ;
+ NMN_KARJAL-PL ;
 
 LEXICON NMN_TAIGIN-SG	
 : SGNOMSUF ;
 :a SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :%{ui%} SGPARSUF_A2 ;
 +Sg:a OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_TAIGIN-PL	
-:a PLNOMSUF-USUALLY-WEAK ;
-:%{oö%}i PL-GEN/COM/APRSUF_N ;
-:%{oö%}i PLPARSUF_Zero ;
-:%{oö%}i PLINSSUF ;
-+Pl:%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
 LEXICON NMN_KARJALAINE/LIYGILÄINE
 	NMN_KARJALAINE/LIYGILÄINE-SG ;
 	NMN_KARJALAINE/LIYGILÄINE-PL ;
@@ -3455,37 +2236,13 @@ LEXICON NMN_KARJALAINE/LIYGILÄINE-PL
 
 LEXICON NMN_NAINE/KIELINE
 	NMN_NAINE/KIELINE-SG ;
-	NMN_NAINE/KIELINE-PL ;
+	NMN_KARJALAINE/LIYGILÄINE-PL ;
 
 LEXICON NMN_NAINE/KIELINE-SG
 :ne SGNOMSUF ;
 :ze SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :s SGPARSUF_dU ;
 +Sg:ze  OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-LEXICON NMN_NAINE/KIELINE-PL
-:ze PLNOMSUF-USUALLY-WEAK ;
-:zi PL-GEN/COM/APRSUF_EN ;
-:zi PLPARSUF_i ;
-:zi PLINSSUF ;
-+Pl:zi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_KIELINE
-!	NMN_KIELINE-SG ;
-!	NMN_KIELINE-PL ;
-
-!LEXICON NMN_KIELINE-SG
-!:ne SGNOMSUF ;
-!:ze SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-!:s SGPARSUF_dU ;
-!+Sg:ze OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-
-!LEXICON NMN_KIELINE-PL
-!:ze PLNOMSUF-USUALLY-WEAK ;
-!:zi PL-GEN/COM/APRSUF_EN ;
-!:zi PLPARSUF_i ;
-!:zi PLINSSUF ;
-!+Pl:zi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_TOINE
 	NMN_TOINE-SG ;

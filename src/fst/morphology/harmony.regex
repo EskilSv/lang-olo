@@ -1,0 +1,9 @@
+! Vowel harmony from the stem: the inflection classes write the neutral marker %{H%}; before the twolc rules it
+! becomes {back} when the last harmonic vowel before it in the same compound part (after the last compound boundary)
+! is a, o or u, and {front} otherwise (ä, ö, y, or only e and i: neutral words are front). A stem that sets harmony
+! itself (kahte%{back%} in stems/exceptions.lexc) keeps it: the class's marker is deleted.
+[ "{H}" -> 0 || ["{back}"|"{front}"] [\"#"]* _ ]
+.o.
+[ "{H}" -> "{back}" || [a|o|u] [\[a|o|u|ä|ö|y|"#"]]* _ ]
+.o.
+[ "{H}" -> "{front}" ] ;

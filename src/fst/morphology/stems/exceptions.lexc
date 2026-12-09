@@ -11,20 +11,20 @@ ruadua+V+Ind+Prs+ConNeg+ScPl3:ruatah K ;
 ruadua+V+Ind+Prt+ScPl3:ruattih K ;
 ruadua+V+Ind+Prt+ConNeg+ScPl3:ruattu K ;
 ruadua+V+Pss+PrfPrc:ruattu K ;
-ruadua+V+Pss+PrfPrc:ruattu A_KOIVU ;
+ruadua+V+Pss+PrfPrc:ruattu A_HERY ;
 tiediä+V+Ind+Prs+ScPl3:tietäh K ;
 tiediä+V+Ind+Prs+ConNeg+ScPl3:tietäh K ;
 tiediä+V+Ind+Prt+ScPl3:tiettih K ;
 tiediä+V+Ind+Prt+ConNeg+ScPl3:tietty K ;
 tiediä+V+Pss+PrfPrc:tietty K ;
-tiediä+V+Pss+PrfPrc:tietty A_KOIVU ;
+tiediä+V+Pss+PrfPrc:tietty A_HERY ;
 
 työndiä+V+Ind+Prs+ScPl3:työtäh K ;
 työndiä+V+Ind+Prs+ConNeg+ScPl3:työtäh K ;
 työndiä+V+Ind+Prt+ScPl3:työttih K ;
 työndiä+V+Ind+Prt+ConNeg+ScPl3:työtty K ;
 työndiä+V+Pss+PrfPrc:työtty K ;
-työndiä+V+Pss+PrfPrc:työtty A_KOIVU ;
+työndiä+V+Pss+PrfPrc:työtty A_HERY ;
 
 
 !! ADJECTIVES 
@@ -170,7 +170,7 @@ kunne+Adv:kunne PRON-INTERR_ "minne, mihin, kunne" ;
 
 
 
-mahto+N:mahto N_RUNO "" ;
+mahto+N:mahto N_HÖRÖ "" ;
 !! identitiettu
 !! iänenando
 !! iänenandolippu
@@ -200,7 +200,7 @@ mahto+N:mahto N_RUNO "" ;
 
 roita+V:rodi V_AVATA "" ;
 
-tartuokseh+V:tartu VR_VALUO  "tarttua, saada t. tavata kiinni" ;
+tartuokseh+V:tartu VR_PUNUO  "tarttua, saada t. tavata kiinni" ;
 vazitakseh+V:vazita VR_  "olla varovainen, varoa, karttaa" ;
 ällistyttiä+V:ällistyttä V_HEITTIÄ  "ällistyttää" ;
 čakkaillakseh+V:čakkail VR_  "nuhdella, torua, moittia, soimata, haukkua" ;
@@ -210,10 +210,10 @@ vazitakseh+V:vazita VR_  "olla varovainen, varoa, karttaa" ;
 šuoriekseh+V:šuore VR_  "lähteä matkaan, lähteä jnnek, aikoa jnnek, valmistautua lähtemään, varustautua lähtemään" ;
 šuorita+V:šuori V_  "valmistautua, varustautua, suoriutua; tehdä lähtöä; lähteä; pukeutua, sonnustautua" ;
 žiiloittua+V:žiiloitta V_KANDUA  "(yougi:) polttaa nokkosella; (yougi:) piestä nokkosella" ;
-žualuijakseh+V:žualui VR_SUVAIJA  "valittaa jllek" ;
+žualuijakseh+V:žualui VR_EMÄNDÖIJÄ  "valittaa jllek" ;
 
 !! PROPER NOUNS FROM LIVVI KARELIAN
-Iisussu+N:Iisussa PROP_AKKU "" ;
+Iisussu+N:Iisussa N_AKKU "" ;
 Iivan+N:Iivan PROP_KARJAL "" ;
 Puavil+N:Puavil PROP_KARJAL "" ;
 

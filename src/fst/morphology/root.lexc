@@ -17,6 +17,7 @@
 !! ## Multichar symbols
 
 Multichar_Symbols
+%{H%} !!≈ * **@CODE@** harmony marker, set to %{back%} or %{front%} from the stem by harmony.regex
 
 +Ex/A	!!≈ * **@CODE@** - This tag is not added in lexc. The POS tag before derivation is converted into this tag when compiling FST for disambiguation.
 +Ex/N	!!≈ * **@CODE@** - This tag is not added in lexc. The POS tag before derivation is converted into this tag when compiling FST for disambiguation.
