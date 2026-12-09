@@ -726,6 +726,7 @@ g:j <=> i _ [ a: ] (HarmDummy:) ( %> i ) %^WGStem:0 ;
 "g:v"
 !! **Rule: @RULENAME@**
 g:v <=> [ o | u ] _ (HarmDummy:) [e|u] (HarmDummy:) %^WGStem:0 ;
+        # Cns* [ o | u ] _ a: (HarmDummy:) ([%^A2O:|%^RmVow:] %> i) %^WGStem:0 ; ! suga suvan
 !!jogi+N+Sg+Gen: __river/joki__
 !!€ jog%{back%}e%^WGStem%>n
 !!€ jov0e0%>n
@@ -763,6 +764,7 @@ g:r <=> r _ (HarmDummy:) [[ a: ] (HarmDummy:) ( %> i )| i | e |ä|ö:] (HarmDumm
 !! **@RULENAME@**  
 !! ```
 d:v <=> [ ö y: | o u: ] _ [ ä: | a ] (HarmDummy:) %^WGStem:0 ; !!= @CODE@
+        # Cns* o _ a: (HarmDummy:) ([%^A2O:|%^RmVow:] %> i) %^WGStem:0 ; ! koda kovan, soda sovan, plural kovis
           u a           _   o       (%{back%}:) %^WGStem:0 ; !!= @CODE@
           a             _   u       (%{back%}:) %^WGStem:0 ; !!= @CODE@
         [ u o: | u: ]   _  [ (%{back%}:) e | a: ]  (%{back%}:) ((%^RmVow:) %> i )    %^WGStem:0 ; !!= @CODE@ 
@@ -782,6 +784,7 @@ d:v <=> [ ö y: | o u: ] _ [ ä: | a ] (HarmDummy:) %^WGStem:0 ; !!= @CODE@
 !! **@RULENAME@**  
 d:j <=> [ u a ] _ [ i ] (%{back%}:) %^WGStem: (%^E1:) %> ;
         [ i e: | a i ] _ [ o | a] (HarmDummy:) %^WGStem: (%^E1:) %> ;
+        [ i e: | a i ] _ a: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural: aidu aijois
       Vow i _ (HarmDummy:) e %^WGStem: %> [ l | n | s ] ; ! viizi viijel 2026-05-19 long vowel?
 !        i _ (HarmDummy:) e %^WGStem: %> [ l | n | s ] ; ! viizi viijel
 !!€ maido%^WGStem%>n
@@ -847,6 +850,7 @@ k:g <=> [ n | l |r ] (HarmDummy:) %> _ (%{ui%}:) %{aä%}: ;
 !! **@RULENAME@**  
 d:r <=>
      Vow: r _ (HarmDummy:) Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ; ! virzi: virren
+     Vow: r _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural
    Vow r (HarmDummy:) %> _ [ GRC | e %^WGStem: ] ; 
 !!purra+Ind+Prs+ScPl3: purrah
 
@@ -855,12 +859,14 @@ d:r <=>
 !! **@RULENAME@**  
 d:l <=>
   Vow: l _ Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ;
+  Vow: l _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural
   Vow l (HarmDummy:) (%^WGStem:) %> _ [ GRC | e %^WGStem: ] ;
 
 "nd:nn weakening"
 !! **@RULENAME@** 
 d:n <=>
      Vow: n _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: [(%^A2O:) %> i| (%^E1:) %> | # ] ; ! kynzi: kynnen
+     Vow: n _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural: randu rannoil
      #: Cns* Vow (Vow) n _ e l (HarmDummy:) %^WGStem: ; ! kuundel- : kuunnella, kandel- : kannella (root -nd-, not derived -ndel-: juoksendella)
 !     Vow: n _ Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ;
   Vow (HarmDummy:) ( %^WGStem:0 %> ) n %> _ [ GRC | e %^WGStem: ] ;
@@ -971,6 +977,7 @@ t:l <=> l (HarmDummy:) %> _ (%{aä%}:|a|ä) %^WGStem: ;
 "b:v"
 !! **@RULENAME@**  
 b:v <=> [ #: ] Cns* Vow ( r | l | Vow ) _ (HarmDummy:) Vow (HarmDummy:) %^WGStem:0 ;
+        [ #: ] Cns* Vow ( r | l | Vow ) _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem:0 ; ! weak plural: kilbu kilvois
         [ #: ] Cns* Vow ( r | l | Vow ) _  [ Vow: (HarmDummy:) %^Pen: %^WGStem:0 %> ] ;
 ! [ #: ] Cns* Vow ( r | l | Vow ) _  [ GRC | %^TS:0 i (HarmDummy:) %^WGStem:0 %> ] ;
 !r u b:v e {back}:0 ^WGStem:0 > t a
@@ -1000,7 +1007,8 @@ p:0 <=> Vow _ s  (HarmDummy:) %^KS2S:0  ;
 !! ## Consonant loss
 "d:0"
 !! **@RULENAME@**   pidiä:piän
- d:0 <=>  # Cns* [ i | a: | o | ä ] _ (HarmDummy:) [ ä: | a: | e: | i ] (HarmDummy:) %^WGStem:0  ; ! käzi: käis
+ d:0 <=>  # Cns* [ i | a: | ä ] _ (HarmDummy:) [ ä: | a: | e: | i ] (HarmDummy:) %^WGStem:0  ; ! käzi: käis
+         # Cns* o _ (HarmDummy:) [ e: | i ] (HarmDummy:) %^WGStem:0  ; ! kodi: koin (but koda: kovan, d:v)
          # Cns* e: _ HarmDummy: e (HarmDummy:) %^WGStem:0  ; ! vezi: vien; the harmony marker between d and e keeps verbs (vediä, edetä) out
 !!€# pidä%^WGStem%>n
 !!€0 pi0ä0%>n

@@ -49,6 +49,14 @@ LEXICON N_PADA-PL
 :%{H%} NMN_PADA-PL ;
 
 
+LEXICON N_LUBA !!≈ @CODE@ luba:luba
+!! Gradation Yes; u/o in the first syllable, so the plural drops the a (lubii, luvis) instead of a > o (taba: tavois).
+!! Singular as N_PADA (luvan, luvas, lubua), plural as N_OZA with the weak grade where VepKar has it.
+	N_PADA-SG  ;
+	N_LUBA-PL  ;
+LEXICON N_LUBA-PL
+:%{H%} NMN_LUBA-PL ;
+
 LEXICON N_KALA !!≈ @CODE@ kala:kala
 !! Gradation NA
 !! Harmony: Back
@@ -1637,6 +1645,15 @@ LEXICON NMN_KALA-PL
 :%^A2O%>i PLPARSUF_Zero ;
 :%^A2O%>i PLINSSUF ;
 +Pl:%^A2O%>i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+
+LEXICON NMN_LUBA-PL
+:%^WGStem PLNOMSUF-USUALLY-WEAK ; ! luvat
+:%^RmVow%>i PL-GEN/COM/APRSUF_EN ; ! lubien, sobien, bobien (text 4, 37, 11)
++Use/NG:%^RmVow%>i%^WGStem PL-GEN/COM/APRSUF_EN ; ! luvien (VepKar; not in text)
+:%^RmVow%>i PLPARSUF_i ; ! lubii
+:%^RmVow%>i%^WGStem PLINSSUF ; ! luvin
++Pl:%^RmVow%>i%^WGStem OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ; ! luvis, luvil
++Pl:%^RmVow%>i OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ; ! lubih
 
 LEXICON NMN_PADA !!≈ @CODE@ pada:pada
 !! Yaml: **pada**
