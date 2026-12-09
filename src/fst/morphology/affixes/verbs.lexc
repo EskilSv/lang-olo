@@ -769,21 +769,21 @@ LEXICON V_PAISTA_01 !!≈ * **@CODE@** paista:pagis
 +Act:%^Pen%^WGStem INDPRTCONNEGPL3_tu ; ! paistu
 
 +Act:%^VOICE CONDPRS_IS_BACK ;
-+Act:%^Pen%^%^WGStem CONDPRSPL3_tas ; ! paistas
++Act:%^Pen%^WGStem CONDPRSPL3_tas ; ! paistas
 +Act: CONDPRT_nus ; ! paistanus
-+Act:%^Pen%^%^WGStem CONDPRTPL3_tannus ; ! paistannus
++Act:%^Pen%^WGStem CONDPRTPL3_tannus ; ! paistannus
 +Act: POT_N_BACK ;
-+Act:%^Pen%^%^WGStem POTPL3_tanneh ; ! paistanneh
++Act:%^Pen%^WGStem POTPL3_tanneh ; ! paistanneh
 +Act: IMPRT_Ga ;
-+Act:%^Pen%^%^WGStem IMPRTPL3_tahes ; ! paistahes
++Act:%^Pen%^WGStem IMPRTPL3_tahes ; ! paistahes
 
 :%^VOICEi ACT-PRSPRC_OSTAI ;
-:%^Pen%^%^WGStem ACT-PRFPRC_nuH ; ! paissuh
-:%^Pen%^%^WGStem PSS-PRSPRC_tavu ; ! paistavu
-:%^Pen%^%^WGStem PSS-PRFPRC_tu ;  ! paistu
+:%^Pen%^WGStem ACT-PRFPRC_nuH ; ! paissuh
+:%^Pen%^WGStem PSS-PRSPRC_tavu ; ! paistavu
+:%^Pen%^WGStem PSS-PRFPRC_tu ;  ! paistu
 :%^VOICEe M-INF_BACK ; ! pagizemas/pagizemah/pagizemal/pagizemattah...
 +Inf:%>d%{aä%}%^WGStem K ;
-+Ger+Temp:%^Pen%^%^WGStem%>te K ;
++Ger+Temp:%^Pen%^WGStem%>te K ;
 
 !LEXICON V_SUVATA !!≈ * **@CODE@** suvata:suva
 !:%{H%} V-VV_04_BACK ;
