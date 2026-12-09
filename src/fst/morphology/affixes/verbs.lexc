@@ -418,7 +418,7 @@ LEXICON V_VIIJÄ !!≈ * **@CODE@** viijä:ve
 
 LEXICON V_PÄITÄ !!≈ * **@CODE@** päitä:päde
 ! gradation: yes
-:e%{H%} V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
+:%>e%{H%} V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ; ! katkieu, halgieu (text 7, 3; without the boundary: katkeeu)
 :%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%}%^WGStem V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
@@ -484,14 +484,14 @@ LEXICON V_EMÄNDÖIJÄ !!≈ * **@CODE@** emändöijä:emändöi
 
 LEXICON V_ALLATA !!≈ * **@CODE@** allata:alga
 ! gradation: yes
-:%^A2UÄ2Y%>a%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
+:%^A2UÄ2I%>a%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
 !:%^A2U%>a%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%}%^WGStem V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
 LEXICON V_AVATA !!≈ * **@CODE@** avata:ava
 ! gradation: no
-:%{H%}%^A2U%>a V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
+:%^A2UÄ2I%>a%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ; ! avuan, avuau (text 42; ^A2U had no a:u rule: avaan)
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
@@ -508,7 +508,7 @@ LEXICON V_AVATA !!≈ * **@CODE@** avata:ava
 
 LEXICON V_BÖVVÄTÄ !!≈ * **@CODE@** bövvätä:böygä
 ! gradation: yes
-:%^Ä2I%>ä%{H%} V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
+:%^A2UÄ2I%>ä%{H%} V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ; ! keriän, keriäy (text 73; ^Ä2I had no ä:i rule: kerään)
 :%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%}%^WGStem V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
@@ -600,7 +600,7 @@ LEXICON V_VÄHETÄ_01 !!≈ * **@CODE@** vähetä:vähe (vähenöy)
 
 LEXICON V_KABLITA !!≈ * **@CODE@** kablita:kabli
 ! gradation: no
-:e%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
+:%>e%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ; ! katkieu, halgieu (text 7, 3; without the boundary: katkeeu)
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
@@ -641,7 +641,7 @@ LEXICON V_KIKOTA !!≈ * **@CODE@** kikota:kikko
 
 LEXICON V_HÖPSÖTÄ !!≈ * **@CODE@** höpsötä:höpsö
 ! gradation: no
-:ö%{H%} V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
+:%>ö%{H%} V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ; ! pölyöy, höyryö
 :%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
@@ -653,7 +653,7 @@ LEXICON V_HÖPSÖTÄ !!≈ * **@CODE@** höpsötä:höpsö
 
 LEXICON V_ARVOTA !!≈ * **@CODE@** arvota:arvo
 ! gradation: no
-:o%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
+:%>o%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ; ! eruou, arvuon (text eruou 83; without the boundary: eroou)
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
@@ -667,7 +667,7 @@ LEXICON V_ARVOTA !!≈ * **@CODE@** arvota:arvo
 
 LEXICON V_BAUHUTA !!≈ * **@CODE@** bauhuta:bauhu
 ! gradation: no
-:u%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
+:%>o%{H%} V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ; ! bauhuou, tuhuou (the -ota type; u%{H%} gave bauhuuu)
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
@@ -874,7 +874,7 @@ LEXICON VR_PIDIÄ_01 !!≈ * **@CODE@** pidiäkseh:pidä
 :%^RmVow     VR_01-BACK-LONGSTEM-USUALLY-STRONG-VOWEL-LOSS ;  
 :     VR_01-FRONT-SHORTSTEM-USUALLY-STRONG_ ;
 :%^WGStem     VR_01-FRONT-SHORTSTEM-USUALLY-WEAK_ ;
-+Inf+Rfl:%^Ä2I%>%{aä%}kseh K ;
++Inf+Rfl:%^A2UÄ2I%>%{aä%}kseh K ;
 
 LEXICON VR_KANDUA !!≈ * **@CODE@** kanduakseh:kanda
 :%{H%} VR_KANDUA_01 ;
@@ -885,7 +885,7 @@ LEXICON VR_KANDUA_01 !!≈ * **@CODE@** kanduakseh:kanda
 :%^A2O     VR_01-BACK-LONGSTEM-USUALLY-STRONG-VOWEL-LOSS ;  
 :     VR_01-BACK-SHORTSTEM-USUALLY-STRONG_ ;
 :%^WGStem     VR_01-BACK-SHORTSTEM-USUALLY-WEAK_ ;
-+Inf+Rfl:%^A2U%>%{aä%}kseh K ;
++Inf+Rfl:%^A2UÄ2I%>%{aä%}kseh K ;
 
 LEXICON VR_OTTUA/HEITTIÄ_01 !!≈ * **@CODE@** ottuakseh:otta
 :     VR_01-Harm-Neutr-LONGSTEM-USUALLY-STRONG_ ;
