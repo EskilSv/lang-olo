@@ -3771,7 +3771,7 @@ kiduiččemine+N:kiduiččemi N_KIELINE  "kärsiminen" ;
 kidžerdymine+N:kidžerdymi N_KIELINE  "kihartuminen" ;
 kidžerdämine+N:kidžerdämi N_KIELINE  "kihartaminen" ;
 kidžerpiä+N:kidžer#piä A_MUA  "kiharapää" ;
-kidžer+N:kidžer N_JÄGÄL  "kihara" ;
+@P.Num.Pl@kidžerät+N:@P.Num.Pl@kidžer N_JÄGÄL  "kiharat" ;
 kidžu+N:kidžu N_HERY  "kuivattu pikkukala" ;
 kiehkoi+N:kiehkoi N_JÄNÖI  "kiekko" ;
 kiehumine+N:kiehumi N_KIELINE  "kiehuminen" ;
