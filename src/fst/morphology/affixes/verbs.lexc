@@ -338,14 +338,6 @@ LEXICON V_POTKIE-SG3 !!≈ * **@CODE@** potkie:potki
 :%{H%}  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
 +Inf:%{H%}%>e K ;
 
-LEXICON V_LUADIE !!≈ * **@CODE@** luadie:luadi
-!! As V_EČČIE, plus the weak grade (d:j) where the text has it: luajittu 973 (luadittu 3), present connegative and
-!! imperative sg2 luaji 84. Other -ie verbs with a gradable consonant keep the strong participle (ruohtittu,
-!! suudittu 13 each), so this is lexical. vuadie too (vuajittu 4, vuadittu 0).
-:%{H%} V_POTKIE/EČČIE_01 ;
-:%{H%}%^WGStem PSS-PRFPRC_EttU ;
-+Act:%{H%}%^WGStem INDPRSCONNEG ;
-
 LEXICON V_EČČIE !!≈ * **@CODE@** eččie:ečči
 !! Front vowel
 :%{H%} V_POTKIE/EČČIE_01 ;
@@ -3093,14 +3085,15 @@ LEXICON  PSS-PRFPRC_tty
 +Pss+PrfPrc:%^WGStem%>tty A_IDY ;
 
 LEXICON  PSS-PRFPRC_EttU
-+Pss+PrfPrc:%^E1%>tt%{uy%} K ;
-+Pss+PrfPrc:%^E1%>tt%{uy%} A_IDY ;
+!! Weak grade, as in the text: otettu 301, annettu 330, pietty 262, opittu 37, luajittu 973 (strong forms 0-2).
++Pss+PrfPrc:%^WGStem%^E1%>tt%{uy%} K ;
++Pss+PrfPrc:%^WGStem%^E1%>tt%{uy%} A_IDY ;
 LEXICON  PSS-PRFPRC_Ettu
-+Pss+PrfPrc:%^E1%>ttu K ;
-+Pss+PrfPrc:%^E1%>ttu A_IDY ;
++Pss+PrfPrc:%^WGStem%^E1%>ttu K ;
++Pss+PrfPrc:%^WGStem%^E1%>ttu A_IDY ;
 LEXICON  PSS-PRFPRC_Etty
-+Pss+PrfPrc:%^E1%>tty K ;
-+Pss+PrfPrc:%^E1%>tty A_IDY ;
++Pss+PrfPrc:%^WGStem%^E1%>tty K ;
++Pss+PrfPrc:%^WGStem%^E1%>tty A_IDY ;
 
 !!
 LEXICON RCPRFPRC_nUHes

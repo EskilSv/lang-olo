@@ -850,7 +850,8 @@ k:g <=> [ n | l |r ] (HarmDummy:) %> _ (%{ui%}:) %{aä%}: ;
 "rd:rr weakening"
 !! **@RULENAME@**  
 d:r <=>
-     Vow: r _ (HarmDummy:) Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ; ! virzi: virren
+     Vow: r _ (HarmDummy:) Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ %> | # ] ; ! virzi: virren
+     #: Cns* Vow (Vow) r _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: %^E1: %> ; ! kaiverdettu (kaiverrettu 0)
      Vow: r _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural
    Vow r (HarmDummy:) %> _ [ GRC | e %^WGStem: ] ; 
 !!purra+Ind+Prs+ScPl3: purrah
@@ -859,14 +860,16 @@ d:r <=>
 "ld:ll weakening"
 !! **@RULENAME@**  
 d:l <=>
-  Vow: l _ Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ;
+  Vow: l _ Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ %> | # ] ;
+  #: Cns* Vow (Vow) l _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: %^E1: %> ; ! uskaldettu 32 (uskallettu 0)
   Vow: l _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural
   Vow l (HarmDummy:) (%^WGStem:) %> _ [ GRC | e %^WGStem: ] ;
 
 "nd:nn weakening"
 !! **@RULENAME@** 
 d:n <=>
-     Vow: n _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: [(%^A2O:) %> i| (%^E1:) %> | # ] ; ! kynzi: kynnen
+     Vow: n _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: [(%^A2O:) %> i| %> | # ] ; ! kynzi: kynnen
+     #: Cns* Vow (Vow) n _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: %^E1: %> ; ! passive -e- forms only in the first syllable: annettu, but rakendettu 53, čomendettu 49 (rakennettu 0)
      Vow: n _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural: randu rannoil
      #: Cns* Vow (Vow) n _ e l (HarmDummy:) %^WGStem: ; ! kuundel- : kuunnella, kandel- : kannella (root -nd-, not derived -ndel-: juoksendella)
 !     Vow: n _ Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ;
