@@ -17,6 +17,8 @@ Y !!≈ **@CODE@**
 %{aä%}:a !!≈ **@CODE@**
 %{aä%}:ä !!≈ **@CODE@**
 %{ä%}:ä !!≈ * **@CODE@** is for ä that doesn't diphthongise, e.g. PropN -pää
+%{kg%}:k !!≈ **@CODE@** imperative -k-/-g- of consonant stems (IMPRT_GA): paiskua, noskua
+%{kg%}:g !!≈ **@CODE@** after l, n, r: tulgua, pangua, olgua
 
 ! Note these two aoeInf and äöeInf are not is use, which I think is just as fine, as I see no rationale for it. TT.
  %{aoeInf%}:a	!!= @CODE@ Back vowel infinitive marker
@@ -188,7 +190,7 @@ VowNotHiLab = a o ä ö e i
 Vow = a o u ä ö y ü e i 
       A O U Ä Ö Y Ü E I ;
 
-Cns = b c č d f g h j k l m n p r s ş š t v z ƶ ž 
+Cns = b c č d f g h j k l m n p r s ş š t v z ƶ ž %{kg%} 
       B C Č D F G H J K L M N P R S Ş Š T V Z Ƶ Ž ;
 
 Letters = Vow Cns ;
@@ -870,6 +872,9 @@ z:s <=> _ (HarmDummy:) %^KS2S:0 ;
 !! ```
 s:z <=> _ (HarmDummy:) %^VOICE:0 ; !!= * @CODE@ pestä: pezen
 !! ```
+
+"{kg}:g"
+%{kg%}:g <=> [ n | l | r ] (HarmDummy:) (%^WGStem:) %> _ ; ! IMPRT_GA (2026-12-09): k after s (paiskua 12, noskua 10, peskiä 2), g after l, n, r
 
 "k:g"
 !! **@RULENAME@** pestä: peskäh

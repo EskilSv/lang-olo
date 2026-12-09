@@ -565,6 +565,7 @@ Multichar_Symbols
  %{aäoeöuiy%} !!≈ * **@CODE@**  with partitive type
  %{aäoeö%} !!≈ * **@CODE@**  newer This is for diphthongs such as the infinitive marker after i and u stems
  %{aäuyiØ%} !!≈ * **@CODE@** in participle endings anticipating PÄIVY or KOIRU type
+ %{kg%} !!≈ * **@CODE@** imperative k/g of consonant stems: g after l, n, r (tulgua), else k (paiskua)
  %{aä%}  !!≈ * @CODE@
  %{oö%}  !!≈ * @CODE@
  %{oöØ%} !!≈ * **@CODE@**  Used in present participle

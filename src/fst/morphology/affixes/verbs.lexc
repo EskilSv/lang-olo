@@ -1121,16 +1121,16 @@ LEXICON V-VV_03_Harm-Neutr_VOWEL-STEM
 
 LEXICON  V-VV_03_Harm-Neutr_CONSONANT-STEM
 +Act:%^WGStem INDPRTPL3_dih     ;
-+Act: INDPRTCONNEG_nUh ;
++Act:%^WGStem INDPRTCONNEG_nUh ;
 +Act:%^WGStem INDPRTCONNEGPL3_DU ;
 
 +Act:%^VOICE CONDPRS_IS ;
 +Act:%^WGStem CONDPRSPL3_DAs ;
-+Act: CONDPRT_nUs ;
++Act:%^WGStem CONDPRT_nUs ;
 +Act:%^WGStem CONDPRTPL3_DAnnUs ;
-+Act: POT_N ;
++Act:%^WGStem POT_N ;
 +Act:%^WGStem POTPL3_DAnneh ;
-+Act: IMPRT_GA ;
++Act:%^WGStem IMPRT_GA ;
 +Act:%^WGStem IMPRTPL3_DAhes ;
 
 :%^WGStem ACT-PRFPRC_nUH ;
@@ -2554,14 +2554,15 @@ LEXICON VR_POTPL3_Etänehes
 
 !! ## IMPERATIVE
 LEXICON IMPRT_GA
-+Imprt+Sg3:%>g%{aä%}h K ;
-+Imprt+Pl1:%>g%{aäuyiØ%}%{aä%}mm%{oö%} K ;
-+Imprt+Pl2:%>g%{aäuyiØ%}%{aä%} K ;
-+Imprt+Pl2:%>g%{aäuyiØ%}%{aä%}tt%{oö%} K ;
-+Imprt+ConNeg+Sg3:%>g%{aä%}h K ;
-+Imprt+ConNeg+Pl1:%>g%{aäuyiØ%}%{aä%}mm%{oö%} K ;
-+Imprt+ConNeg+Pl2:%>g%{aäuyiØ%}%{aä%} K ;
-+Imprt+ConNeg+Pl2:%>g%{aäuyiØ%}%{aä%}tt%{oö%} K ;
+! {kg}: g after l, n, r, else k (twolc) (olgua, tulgua, pangua; paiskua 12, juoskua 4, peskiä 2 in text)
++Imprt+Sg3:%>%{kg%}%{aä%}h K ;
++Imprt+Pl1:%>%{kg%}%{aäuyiØ%}%{aä%}mm%{oö%} K ;
++Imprt+Pl2:%>%{kg%}%{aäuyiØ%}%{aä%} K ;
++Imprt+Pl2:%>%{kg%}%{aäuyiØ%}%{aä%}tt%{oö%} K ;
++Imprt+ConNeg+Sg3:%>%{kg%}%{aä%}h K ;
++Imprt+ConNeg+Pl1:%>%{kg%}%{aäuyiØ%}%{aä%}mm%{oö%} K ;
++Imprt+ConNeg+Pl2:%>%{kg%}%{aäuyiØ%}%{aä%} K ;
++Imprt+ConNeg+Pl2:%>%{kg%}%{aäuyiØ%}%{aä%}tt%{oö%} K ;
 LEXICON IMPRT_Ga
 +Imprt+Sg3:%>gah K ;
 +Imprt+Pl1:%>guammo K ;
