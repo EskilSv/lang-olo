@@ -445,7 +445,7 @@ LEXICON N_KARJAL !!≈ @CODE@ karjal:karjal
 	:%^NoGrad N_KARJAL-SG ;
 	:%^NoGrad N_KARJAL-PL ;
 LEXICON N_KARJAL-SG !!≈ @CODE@ karjal:karjal
-:	NMN_KARJAL-SG ;
+:%{H%}	NMN_KARJAL-SG ;
 LEXICON N_KARJAL-PL !!≈ @CODE@ karjal:karjal
 :%^NoGrad	NMN_KARJAL-PL ;
 
@@ -650,10 +650,10 @@ LEXICON N_PENGER !!≈ @CODE@ penger:penger
 	:%^NoGrad N_PENGER-SG	;
 	:%^NoGrad N_PENGER-PL	;
 LEXICON N_PENGER-SG
-:	NMN_PENGER-SG	;
+:%{H%}	NMN_PENGER-SG	; ! {H}: without it the partitive -d{uy} had no harmony and was dropped (pengerdy)
 
 LEXICON N_PENGER-PL
-:	NMN_BEMMEL-PL	;
+:%{H%}	NMN_BEMMEL-PL	;
 
 LEXICON N_ARTELI !!≈ @CODE@ arteli:arteli
 !! Gradation No
@@ -672,6 +672,7 @@ LEXICON N_PUHTAHUS !!≈ @CODE@ puhtahus:puhtahu
 !:%{H%}%>s ATTESTED-NOUN-STEM ;
 	:%^NoGrad N_PUHTAHUS-SG ;
         :%^NoGrad N_PUHTAHUS-PL ;
++Use/NG:ks N_ALUS ; ! -ukse- forms as in alus (puhtahuksen): text 162 tokens vs 2,460 for -uo-, VepKar 15 of 135 genitives
 LEXICON N_PUHTAHUS-SG
 :%^NoGrad%{H%} NMN_PUHTAHUS/VÄHYS-SG ;
 LEXICON N_PUHTAHUS-PL
@@ -1653,9 +1654,9 @@ LEXICON NMN_KARJAL !!≈ @CODE@ karjal:karjal
 
 LEXICON NMN_KARJAL-SG !!≈ @CODE@ karjal:karjal
  SGNOMSUF ;
-:a SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-:a SGPARSUF_A2 ;
-+Sg:a OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+:%{aä%} SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ; ! {aä}, harmony from the stem: madalan, jägälän (VepKar), äimelän
+:%{ui%} SGPARSUF_A2 ; ! as NMN_TAIGIN-SG: madalua, jägäliä
++Sg:%{aä%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 LEXICON NMN_KARJAL-PL !!≈ @CODE@ karjal:karjal
 :a PLNOMSUF-USUALLY-WEAK ;
 :%{oö%}i PL-GEN/COM/APRSUF_N ;
