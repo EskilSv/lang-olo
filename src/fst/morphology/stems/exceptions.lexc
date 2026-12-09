@@ -206,7 +206,7 @@ vazitakseh+V:vazita VR_  "olla varovainen, varoa, karttaa" ;
 čakkaillakseh+V:čakkail VR_  "nuhdella, torua, moittia, soimata, haukkua" ;
 čongurdua+V:čongurda V_LIIKUTTUA  "tonkia, kaivertaa, kovertaa" ;
 čuraittua+V:čuraitta V_LIIKUTTUA  "lasketella, liukua, ajaa" ;
-šiivilöijä+V:šiivilei V_SUVAIJA  "siivilöidä" ;
+šiivilöijä+V:šiivilei V_AHAVOIJA  "siivilöidä" ;
 šuoriekseh+V:šuore VR_  "lähteä matkaan, lähteä jnnek, aikoa jnnek, valmistautua lähtemään, varustautua lähtemään" ;
 šuorita+V:šuori V_  "valmistautua, varustautua, suoriutua; tehdä lähtöä; lähteä; pukeutua, sonnustautua" ;
 žiiloittua+V:žiiloitta V_LIIKUTTUA  "(yougi:) polttaa nokkosella; (yougi:) piestä nokkosella" ;

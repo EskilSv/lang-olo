@@ -442,10 +442,18 @@ LEXICON V_ROIJA_01 !!≈ * **@CODE@** roija:roi
 !! jA polysyllabic stem
 
 LEXICON V_SUVAIJA !!≈ * **@CODE@** suvaija:suvai
+! two syllables: passive potential t + nn (suvaitanneh)
 :%{H%} V-VV_05_SUVAIJA ;
+:%{H%}%>t VB_PASS_NN ;
+
+LEXICON V_AHAVOIJA !!≈ * **@CODE@** ahavoija:ahavoi
+! three or more syllables: tt + n (ahavoittaneh; VepKar, 2026-12-09)
+:%{H%} V-VV_05_SUVAIJA ;
+:%{H%}%>tt VB_PASS_N ;
 
 LEXICON V_EMÄNDÖIJÄ !!≈ * **@CODE@** emändöijä:emändöi
 :%{H%} V-VV_05_EMÄNDÖIJÄ ;
+:%{H%}%>tt VB_PASS_N ; ! emändöittäneh (VepKar)
 
 !LEXICON V_EMÄNDÖIJÄ-SG3 !!≈ * __@CODE@__ emändöijä:emändöi
 !: V-VV_05_EMÄNDÖIJÄ ;
@@ -1535,9 +1543,7 @@ LEXICON V-VV_05_SUVAIJA !! * @CODE@ suvaija:suvai
 +Act:čč%^WGStem CONDPRS_IS_BACK ;
 +Act: CONDPRSPL3_ttas ;
 +Act: CONDPRT_nnus ;
-+Act: CONDPRTPL3_tannus ;
 +Act: POT_nnE_BACK ;
-+Act: POTPL3_tanneh ;
 +Act: IMPRT_kka ;
 +Act: IMPRTPL3_ttahes ;
 
@@ -1548,6 +1554,8 @@ LEXICON V-VV_05_SUVAIJA !! * @CODE@ suvaija:suvai
 
 :čče M-INF_BACK	      ;
 +Inf:%>j%{aä%} K ;
+ GER_jen ; ! ahavoijen (VepKar)
+ GER-TEMP_jes ;
 
 
 LEXICON V-VV_05_EMÄNDÖIJÄ !! * @CODE@ emändöijä:emändöi
@@ -1569,9 +1577,7 @@ LEXICON V-VV_05_EMÄNDÖIJÄ !! * @CODE@ emändöijä:emändöi
 +Act:čč CONDPRS_IS_FRONT ;
 +Act: CONDPRSPL3_ttäs ;
 +Act: CONDPRT_nnys ;
-+Act: CONDPRTPL3_tännys ;
 +Act: POT_nnE_FRONT ;
-+Act: POTPL3_tänneh ;
 +Act: IMPRT_kkä ;
 +Act: IMPRTPL3_ttähes ;
 
@@ -1582,6 +1588,8 @@ LEXICON V-VV_05_EMÄNDÖIJÄ !! * @CODE@ emändöijä:emändöi
 
 :čče M-INF_FRONT	      ;
 +Inf:%>j%{aä%} K ;
++Ger+Manner:ččijen K ; ! emändöiččijen (VepKar)
++Ger+Temp:ččijes K ;
 
 
 LEXICON V-VV_05_MAINITA !! * @CODE@ mainita:maini
