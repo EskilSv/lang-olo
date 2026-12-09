@@ -192,7 +192,7 @@ INF_A ;
 
 LEXICON V_PUNUO !!≈ * **@CODE@** punuo:puno
 !! Back vowel
-:%{H%} V_PUNUO/XX_01 ;
+:%{H%} V1_O_SHORT ;
 LEXICON V_PUNUO/XX_01 !!≈ * **@CODE@** punuo:puno
 !! Gradation split this 2024-08-19
 +Der+Der/Rc+V: VR_PUNUO/XX_01 ;
@@ -211,7 +211,7 @@ INF_A ;
 
 LEXICON V_PEZEVYÖ !!≈ * **@CODE@** sualistuo:sualistu
 !! Front vowel
-:%{H%} V_SUALISTUO/PEZEVYÖ_01 ;
+:%{H%} V1_O_LONG ;
 LEXICON V_SUALISTUO/PEZEVYÖ_01 !!≈ * **@CODE@** valuo:valu
 !! Gradation Yes
 !FIXME 2024-08-16 +Der+Der/Rc+V: VR_VALUO/PEZEVYÖ ;
@@ -1116,6 +1116,37 @@ LEXICON  V-VV_03_Harm-Neutr_CONSONANT-STEM
 +Inf:%^WGStem%>%{dtlnr%}%{aä%} K ;
 +Ger+Temp:%^WGStem%>%{dtlnr%}es K ;
 +Ger+Manner:%^WGStem%>%{dtlnr%}en K ; ! ollen 38, paisten 20, pannen 7 in text
+
+LEXICON V1_O_SHORT
+! One-stem verbs, o/ö/u/y stem of two syllables (punuo, sanuo, nägyö; 2026-12-09 from VepKar and text): no vowel
+! change; n-forms with n and the strong grade (sanonus), passive without e, t + nn (sanotah, sanottih, sanotanneh)
+ V1_O_CORE ;
+: VB_N ;
+:%^WGStem%>t VB_PASS_NN ;
+
+LEXICON V1_O_LONG
+! the same, three or more syllables (abevuo, yhtistyö, sualistuo): nn and weak grade in the n-forms (abevunnus,
+! yhtistynnyh 29 in text), passive tt + n (abevuttaneh)
+ V1_O_CORE ;
+:%^WGStemn VB_N ;
++Use/NG: VB_N ; ! single n: kehittynyh 6, yhtistynyzien 5 in text
+:%^WGStem%>tt VB_PASS_N ;
+
+LEXICON V1_O_CORE
+:%^WGStem VB_VOWEL ;
++Act: INDPRSSG3 ;
+: M-INF ;
++Act:%^WGQ INDPRTSG3 ; ! long consonant weak (puutui 413), others strong (kerdoi 140, kiändyi 139); VepKar
+:%^WGStem VB_PAST ;
++Act: CONDPRS_S ;
+ ACT-PRSPRC_KANDAI ;
+:%^WGStem%>t VB_PASS_PRS ;
+:%^WGStem%>tt VB_PASS ;
+:%^WGStemk VB_IMPRT ;
++Use/NG:k VB_IMPRT ;
+ INF_A ;
+ GER_jen ;
+ GER-TEMP_jes ;
 
 LEXICON V1_A_SHORT
 ! One-stem verbs, a/ä stem of two syllables, past with the stem vowel lost: ottua otti, heittiä heitti (Kotus-style

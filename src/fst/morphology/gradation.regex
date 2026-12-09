@@ -11,6 +11,12 @@
 .o.
 [ "^AltS" -> "^GS" , "^AltW" -> "^GW" , "^AltN" -> "^NoGrad" ]
 .o.
+# ^WGQ: weak only where the strong grade is a long consonant (past 3sg of -uo/-yö verbs: puuttuo puutui, haukkuo haukui,
+# but kerduo kerdoi, nägyö nägyi; VepKar 2026-12-09)
+[ "^WGQ" -> "^WGStem" || [k k|p p|t t|č č|s s] [a|e|i|o|u|y|ä|ö|"{aä}"|"{oö}"|"{uy}"]+ ["{back}"|"{front}"]* _ ]
+.o.
+[ "^WGQ" -> 0 ]
+.o.
 [ ["^G"|"^GW"|"^GS"|"^WGStem"] -> 0 || "^NoGrad" [\"#"]* _ ]
 .o.
 # weak before a closed syllable: the ending starts with a consonant followed by a consonant or the word end
