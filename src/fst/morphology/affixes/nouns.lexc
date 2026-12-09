@@ -10,9 +10,6 @@
 !LEXICON OTHER-TIME ! adhoc
 !# ;
 
-LEXICON N_BOBA ! adhoc
-N_KALA ;
-
 LEXICON N_
 +Sg+Nom+TYÄ: # ;
 
@@ -58,15 +55,11 @@ LEXICON N_LUBA-PL
 :%{H%} NMN_LUBA-PL ;
 
 LEXICON N_KALA !!≈ @CODE@ kala:kala
-!! Gradation NA
-!! Harmony: Back
-!! stem final a changes to u in Sg Par
-!! stem final a changes to o before i in Pl stem
-!: ATTESTED-NOUN-STEM ; 
-	:%^NoGrad N_KALA-SG  ;
-	:%^NoGrad N_KALA-PL  ;
+:%^NoGrad N_PADA ; ! as N_PADA without consonant gradation
+
 LEXICON N_KALA-SG
-:%^NoGrad%{H%} NMN_KALA ;
+:%^NoGrad N_PADA ; ! as N_PADA without consonant gradation
+
 LEXICON N_KALA-PL
 :%^NoGrad%{H%} NMN_KALA-PL ;
 LEXICON N-HUM_KALA
@@ -85,19 +78,13 @@ LEXICON N_OZA-PL
 :%^NoGrad%{H%} NMN_OZA/SÄYNÄ-PL ;
 
 LEXICON N_HERY !!≈ @CODE@ hery:hery
-!! Gradation NA
-!! Harmony: Front
-!! There are no	changes	in stem-final **y**
-!! Plural stem in **löi**
-!: ATTESTED-NOUN-STEM ; 
-        :%^NoGrad N_HERY-SG ;
-        :%^NoGrad N_HERY-PL ;
+:%^NoGrad N_IDY ; ! as N_IDY without consonant gradation
 
 LEXICON N_HERY-SG
-:%^NoGrad%{H%} NMN_KOIVU/HERY-SG        ;
+:%^NoGrad N_IDY-SG ; ! as N_IDY-SG without consonant gradation
 
 LEXICON N_HERY-PL
-:%^NoGrad%{H%} NMN_KOIVU/HERY-PL        ;
+:%^NoGrad N_IDY-PL ; ! as N_IDY-PL without consonant gradation
 
 LEXICON N_IDY !!≈ @CODE@ idy:idy
 !! Gradation Yes
@@ -115,16 +102,12 @@ LEXICON N_IDY-PL
 :%{H%} NMN_LUGU/IDY-PL        ;
 
 LEXICON N_HÖRÖ !!≈ @CODE@ hörö:hörö
-!! Gradation NA
-!! Harmony: Front
-!: ATTESTED-NOUN-STEM ;
-	 :%^NoGrad N_HÖRÖ-SG ;
-	 :%^NoGrad N_HÖRÖ-PL ;
+:%^NoGrad N_KYNDÖ ; ! as N_KYNDÖ without consonant gradation
 
 LEXICON N_HÖRÖ-SG
 :%^NoGrad%{H%} NMN_RUNO/HÖRÖ-SG   ;
 LEXICON N_HÖRÖ-PL
-:%^NoGrad%{H%} NMN_RUNO/HÖRÖ-PL   ;
+:%^NoGrad N_KYNDÖ-PL ; ! as N_KYNDÖ-PL without consonant gradation
 
 LEXICON N_KYNDÖ !!≈ @CODE@ kyndö:kyndö
 !! Gradation Yes
@@ -202,16 +185,13 @@ LEXICON N_AKKU-PL
 :%{H%} NMN_AKKU-PL ;
 
 LEXICON N_KNIIGU !!≈ @CODE@ kniigu:kniiga
-!! Gradation No
-!! Harmony: Back
-!:%{H%}%^A2U ATTESTED-NOUN-STEM ;
- :%^NoGrad N_KNIIGU-SG ;
- :%^NoGrad N_KNIIGU-PL ;
+:%^NoGrad N_AKKU ; ! as N_AKKU without consonant gradation
 
 LEXICON N_KNIIGU-SG
-:%^NoGrad%{H%} NMN_KNIIGU-SG ;
+:%^NoGrad N_AKKU-SG ; ! as N_AKKU-SG without consonant gradation
+
 LEXICON N_KNIIGU-PL
-:%^NoGrad%{H%} NMN_KNIIGU-PL ;
+:%^NoGrad N_AKKU-PL ; ! as N_AKKU-PL without consonant gradation
 
 LEXICON N_MÄRGY !!≈ @CODE@ märgy:märgä
 !! Gradation Yes
@@ -230,20 +210,13 @@ LEXICON N_MÄRGY-PL
 
 
 LEXICON N_HANGI !!≈ @CODE@ hangi:hang
-!! Gradation NA
-!! Harmony: Back
-!:i ATTESTED-NOUN-STEM ;
-	:%^NoGrad N_HANGI-SG  ;
-	:%^NoGrad N_HANGI-PL  ;
+:%^NoGrad N_JOGI ; ! as N_JOGI without consonant gradation
 
 LEXICON N_HANGI-SG
 :%^NoGrad%{H%} NMN_HANGI/NIMI-SG ;
 
 LEXICON N_HANGI-PL
-:%^NoGrad%{H%} NMN_HANGI/NIMI-PL ;
-
-LEXICON N_YLE
-	N_YLE-SG ;
+:%^NoGrad N_JOGI-PL ; ! as N_JOGI-PL without consonant gradation
 
 LEXICON N_YLE-SG
 :%^NoGrad%{H%} NMN_YLE-SG ;
@@ -260,11 +233,7 @@ LEXICON N_MEČČY-PL
 
 
 LEXICON N_IŽÄNDY !!≈ @CODE@ ižändy:ižändä
-!! Gradation No
-!! Harmony: Front
-!:%^A2U ATTESTED-NOUN-STEM ;
-	:%^NoGrad N_IŽÄNDY-SG ;
-	:%^NoGrad N_IŽÄNDY-PL ;
+:%^NoGrad N_MÄRGY ; ! as N_MÄRGY without consonant gradation
 
 LEXICON N_IŽÄNDY-SG
 :%^NoGrad%{H%} NMN_IŽÄNDY-SG	;
@@ -292,7 +261,7 @@ LEXICON N_HARDIE-SG
 :%{H%} NMN_HARDIE-SG        ;
 
 LEXICON N_HARDIE-PL
-:%^NoGrad%{H%} NMN_HARDIE-PL        ;
+:%^NoGrad N_IDY-PL ; ! as N_IDY-PL without consonant gradation
 
 LEXICON N_KONDII !!≈ @CODE@ kondii:kondi
 !! Gradation NA
@@ -542,14 +511,7 @@ LEXICON N_HUOLETOI-PL
 
 
 LEXICON N_SAMMAL !!≈ @CODE@ sammal:sammal
-!! Gradation No
-!! Harmony: Back
-!: ATTESTED-NOUN-STEM ;
- :%^NoGrad N_SAMMAL-SG ;
- :%^NoGrad N_BEMMEL-PL ;
-
-LEXICON N_SAMMAL-SG
-:%{H%} NMN_SAMMAL-SG ;
+:%^NoGrad N_HUIKEH ; ! as N_HUIKEH without consonant gradation
 
 LEXICON N_ŠOUFER !!≈ @CODE@ šoufer:šoufer
 !! Vowel Harmony: Back
@@ -667,11 +629,8 @@ LEXICON N_RAIŠ-PL
 :	NMN_RAIŠ-PL	;
 
 LEXICON N_PEREH !!≈ @CODE@ pereh:pereh
-!! Gradation No
-!! Harmony: Front
-!: ATTESTED-NOUN-STEM ;
-	:%^NoGrad N_PEREH-SG	;
-	:%^NoGrad N_BEMMEL-PL	;
+:%^NoGrad N_HUIKEH ; ! as N_HUIKEH without consonant gradation
+
 LEXICON N_PEREH-SG
 :%^NoGrad%{H%}	NMN_PENGER-SG	;
 
@@ -922,15 +881,7 @@ LEXICON N_SIEMEN !!≈ @CODE@ siemen:siemen
 LEXICON N_SIEMEN-SG
         N_BEMMEL-SG  ;
 LEXICON N_SIEMEN-PL
-        :%^NoGrad N_HANGI-PL  ;
-
-
-!LEXICON N_PAIMEN !!≈ @CODE@ paimen:paimen
-!!! Gradation NA
-!!! Harmony: Back
-!: ATTESTED-NOUN-STEM ;
-!        N_PAIMEN-SG  ;
-!        N_PAIMEN-PL  ;
+:%^NoGrad N_JOGI-PL ; ! as N_JOGI-PL without consonant gradation
 
 LEXICON N_SALBOIN !!≈ @CODE@ salboin:salboi
 !! Gradation No
@@ -2138,11 +2089,6 @@ LEXICON NMN_OZA/SÄYNÄ-PL
 ! NMN_SAMMAL-SG ;
 ! NMN_SAMMAL-PL ;
 
-LEXICON NMN_SAMMAL-SG	
- SGNOMSUF ;
-:e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-: SGPARSUF_dU ;
-+Sg:e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 LEXICON NMN_TVER !!≈ @CODE@ tver:tver
 !! Gradation NA
 !! Front	 Vowel

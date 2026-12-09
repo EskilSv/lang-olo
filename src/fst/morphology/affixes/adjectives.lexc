@@ -71,9 +71,7 @@ LEXICON A_IDY !!≈ @CODE@ idy:idy
 +Superl:%{H%}vi NMN_ENIN        ;
 
 LEXICON A_RUNO
-+Pos:%^NoGrad%{H%}	NMN_RUNO/HÖRÖ ;
-+Comp:%^NoGrad%{H%}%>mb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%^NoGrad%{H%}vi NMN_ENIN        ;
+:%^NoGrad A_RUADO ; ! as A_RUADO without consonant gradation
 
 LEXICON A_RUADO
 +Pos:%{H%}	NMN_RUADO/KYNDÖ ;
@@ -113,14 +111,7 @@ LEXICON A_OLUT !!≈ @CODE@ olut:olu
 
 !! ### TWO-SYLLABLE VOWEL-FINAL STEM WITH UNIQUE +Nom+Sg VOWEL
 LEXICON A_MUARJU !!≈ @CODE@ muarju:muarja
-+Pos:%^NoGrad%{H%}	NMN_KNIIGU ;
-+Comp:%^NoGrad%{H%}%^E1%>mb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%^NoGrad%{H%}%^RmVow%>i NMN_ENIN        ;
-
-!LEXICON A_PIÄSTÄNDY !!≈ @CODE@ piäständy:piäständä
-!:%{H%}	NMN_MUARJU/PIÄSTÄNDY ;
-!+Comp:%{H%}%^E1%>mb NMN_PAREMBI/ENÄMBI        ;
-!+Superl:%{H%}%^RmVow%>i NMN_ENIN        ;
+:%^NoGrad A_AKKU ; ! as A_AKKU without consonant gradation
 
 LEXICON A_AKKU !!≈ @CODE@ akku:akka
 +Pos:%{H%}	NMN_AKKU ;
@@ -265,9 +256,7 @@ LEXICON A_VEZI !!≈ @CODE@ vezi:ved
 +Pos:%{H%}     NMN_VUOZI/VEZI ;
 
 LEXICON A_NIMI !!≈ @CODE@ nimi:nim
-+Pos:%^NoGrad%{H%}        NMN_HANGI/NIMI  ;
-+Comp:%^NoGrad%{H%}emb NMN_PAREMBI/ENÄMBI        ;
-+Superl:%^NoGrad%{H%}i NMN_ENIN        ;
+:%^NoGrad A_JÄLGI ; ! as A_JÄLGI without consonant gradation
 
 LEXICON A_JÄLGI  !!≈ @CODE@ jälgi:jälg
 !! front vowel
