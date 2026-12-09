@@ -3,7 +3,7 @@
 !! pappi+N:pappi N_PAPPI "/(eng) priest/(fin) pappi" ;
 
 LEXICON N_NEWWORDS
-test N_ ;
+!test N_ ;
 !! ERRONEOUS FORMS
 !! sluudielaine+N:sluudiela : stuudielaine
 !! oldihanukselaine+N:oldihanuksela : oldih_anukselazet

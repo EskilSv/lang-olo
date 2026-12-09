@@ -130,8 +130,6 @@ LEXICON N_TUATTO-SG
 LEXICON N_TUATTO-PL
 :%{H%} NMN_TUATTO-PL ;
 
-LEXICON N_AKKU_errorth !!≈ @CODE@ akku:akka
-+Err/Orth: N_AKKU ;
 LEXICON N_AKKU !!≈ @CODE@ akku:akka
 !! Gradation Yes
 !! Harmony: Back
@@ -192,14 +190,19 @@ LEXICON N_IŽÄNDY-SG
 LEXICON N_IŽÄNDY-PL
 :%^NoGrad%{H%} NMN_IŽÄNDY-PL	;
 
-LEXICON N_LATE !!≈ @CODE@ late:latte
+LEXICON N_LATE !!≈ @CODE@ late:latt
 !! Gradation Yes
 !! Harmony: Back
-!!: ATTESTED-NOUN-STEM ; Work needed
+!! The stem is given without its e: the nominative and the partitive are the weak stem + e
+!! (late, latettu), every other form is the strong stem + ie, inflected like lattie in N_KUU
+!! (lattien, lattiet, lattieloi; VepKar and text: lattien 18, lattieloi 7, aihien, pärien, pärielöi).
 	N_LATE-SG	;
-	N_BEMMEL-PL	;
+	:ie%^NoGrad N_HERY-PL	;
 LEXICON N_LATE-SG
-:%{H%}	NMN_LATE/SIVE-SG	;
+:e%{H%}%^WGStem SGNOMSUF ;
+:e%{H%}%^WGStem SGPARSUF_ttU ;
+:ie%^NoGrad%{H%} SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
+@D.Num.Pl@+Sg:@D.Num.Pl@ie%^NoGrad%{H%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON N_JÄNÖI !!≈ @CODE@ jänöi:jänöi
 !! Gradation No
