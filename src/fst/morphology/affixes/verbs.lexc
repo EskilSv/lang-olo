@@ -2163,7 +2163,7 @@ LEXICON CONDPRS_IS
 +Cond+Prs+Sg1:%>izin K ;
 +Cond+Prs+Sg2:%>izit K ;
 +Cond+Prs+Sg3:%>is K ;
-+Cond+Prs+Sg3:%>iz K ;
++Use/NG+Cond+Prs+Sg3:%>iz K ; ! rare in text: oliz 7, pidäz 5 (olis 1348)
 +Cond+Prs+Pl1:%>izimm%{oö%} K ;
 +Cond+Prs+Pl2:%>izitt%{oö%} K ;
 +Cond+Prs+ConNeg:%>is K ;
@@ -2171,7 +2171,7 @@ LEXICON CONDPRS_IS_BACK
 +Cond+Prs+Sg1:%>izin K ;
 +Cond+Prs+Sg2:%>izit K ;
 +Cond+Prs+Sg3:%>is K ;
-+Cond+Prs+Sg3:%>iz K ;
++Use/NG+Cond+Prs+Sg3:%>iz K ; ! rare in text: oliz 7, pidäz 5 (olis 1348)
 +Cond+Prs+Pl1:%>izimmo K ;
 +Cond+Prs+Pl2:%>izitto K ;
 +Cond+Prs+ConNeg:%>is K ;
@@ -2179,7 +2179,7 @@ LEXICON CONDPRS_IS_FRONT
 +Cond+Prs+Sg1:%>izin K ;
 +Cond+Prs+Sg2:%>izit K ;
 +Cond+Prs+Sg3:%>is K ;
-+Cond+Prs+Sg3:%>iz K ;
++Use/NG+Cond+Prs+Sg3:%>iz K ; ! rare in text: oliz 7, pidäz 5 (olis 1348)
 +Cond+Prs+Pl1:%>izimmö K ;
 +Cond+Prs+Pl2:%>izittö K ;
 +Cond+Prs+ConNeg:%>is K ;
@@ -2188,7 +2188,7 @@ LEXICON CONDPRS_S
 +Cond+Prs+Sg1:%>zin K ;
 +Cond+Prs+Sg2:%>zit K ;
 +Cond+Prs+Sg3:%>s K ;
-+Cond+Prs+Sg3:%>z K ;
++Use/NG+Cond+Prs+Sg3:%>z K ; ! rare in text: oliz 7, pidäz 5 (olis 1348)
 +Cond+Prs+Pl1:%>zimm%{oö%} K ;
 +Cond+Prs+Pl2:%>zitt%{oö%} K ;
 +Cond+Prs+ConNeg:%>s K ;
@@ -2196,7 +2196,7 @@ LEXICON CONDPRS_S_BACK
 +Cond+Prs+Sg1:%>zin K ;
 +Cond+Prs+Sg2:%>zit K ;
 +Cond+Prs+Sg3:%>s K ;
-+Cond+Prs+Sg3:%>z K ;
++Use/NG+Cond+Prs+Sg3:%>z K ; ! rare in text: oliz 7, pidäz 5 (olis 1348)
 +Cond+Prs+Pl1:%>zimmo K ;
 +Cond+Prs+Pl2:%>zitto K ;
 +Cond+Prs+ConNeg:%>s K ;
@@ -2204,7 +2204,7 @@ LEXICON CONDPRS_S_FRONT
 +Cond+Prs+Sg1:%>zin K ;
 +Cond+Prs+Sg2:%>zit K ;
 +Cond+Prs+Sg3:%>s K ;
-+Cond+Prs+Sg3:%>z K ;
++Use/NG+Cond+Prs+Sg3:%>z K ; ! rare in text: oliz 7, pidäz 5 (olis 1348)
 +Cond+Prs+Pl1:%>zimmö K ;
 +Cond+Prs+Pl2:%>zittö K ;
 +Cond+Prs+ConNeg:%>s K ;
