@@ -324,3 +324,14 @@ ab-dot-noun -> ab-dot-adj
 ab-dot-noun-itrab -> ab-dot-adj-itrab
 ab-dot-noun-trab -> ab-dot-adj-trab
 acronull -> SYMBOL_NO_suff
+! Verb classes merged by hand (2026-12-09): identical paradigms for every member, checked with an open-stem build. -SG3/-3 was a note (used mostly in the 3rd person), not a restriction; the gradation-no classes are the gradation-yes ones without ^WGStem, which computed gradation makes redundant
+V_LIIKUTTUA-3 -> V_LIIKUTTUA
+V_PEZEVYÖ-3 -> V_PEZEVYÖ
+V_ELLENDIÄ-SG3 -> V_ALENDUA
+V_ALLATA-SG3 -> V_ALLATA
+V_VÄHETÄ-SG3 -> V_VÄHETÄ
+VR_OTTUA-SG3 -> VR_EISTIÄ
+V_HYRRÄTÄ -> V_BÖVVÄTÄ
+V_HÄVITÄ -> V_PÄITÄ
+V_POTKIE-SG3 -> V_PUNUO
+VR_KANDUA-SG3 -> (removed: its one entry, löyhähtiäkseh, also filed in VR_OTTUA-SG3, gave back-harmony forms like löyhähtämmos)

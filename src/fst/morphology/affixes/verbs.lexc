@@ -214,14 +214,6 @@ LEXICON V_ALENDUA/ELLENDIÄ_01 !!≈ * **@CODE@** ellendiä:ellendä alendua:ale
 : ACT-PRFPRC_nnUH ;!alendannuh/ellendännyh is correct
 INF_A ;
 
-LEXICON V_ELLENDIÄ-SG3 !!≈ * **@CODE@** čihmerdiä:čihmerdä
-!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
- V_ALENDUA ;
-
-LEXICON V_LIIKUTTUA-3 !!≈ * **@CODE@** hierattua:hieratta
-!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
- V_LIIKUTTUA ;
-
 LEXICON V_LIIKUTTUA !!≈ * **@CODE@** liikuttua:liikutta
 !! Harmony: Back
 :%{H%} V_LIIKUTTUA/MENETTIÄ_01 ;
@@ -314,10 +306,6 @@ LEXICON V_SUALISTUO/PEZEVYÖ_01 !!≈ * **@CODE@** valuo:valu
 ACT-PRFPRC_nnuH ; ! pezevynnyh, not pezevynyh
 INF_A ;
 
-LEXICON V_PEZEVYÖ-3 !!≈ * **@CODE@** hämärdyö:hämärdy
-!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
- V_PEZEVYÖ ;
-
 ! V1i
 !! ie
 
@@ -331,13 +319,6 @@ LEXICON V_POTKIE/EČČIE_01 !!≈ * **@CODE@** potkie:potki
 :%^RmVow  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
 !! Ind+Prt+Sg3
 INF_A ;
-
-LEXICON V_POTKIE-SG3 !!≈ * **@CODE@** potkie:potki
-:%{H%}%^WGStem  V-VV_01_USUALLY-WEAK ;
-:%{H%}%^WGStem V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
-:%{H%}  V-VV_01_BACK_USUALLY-STRONG ;
-:%{H%}  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
-+Inf:%{H%}%>e K ;
 
 LEXICON V_EČČIE !!≈ * **@CODE@** eččie:ečči
 !! Front vowel
@@ -572,10 +553,6 @@ LEXICON V_ALLATA !!≈ * **@CODE@** allata:alga
 :%{H%} V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 :%{H%}%^WGStem V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
-LEXICON V_ALLATA-SG3 !!≈ * **@CODE@** tuučata:tuučča
-!! The base class; -SG3/-3 marks verbs used mostly in the 3rd person (as V_SUVAIJA-SG3, V_KUULTA-SG3).
- V_ALLATA ;
-
 LEXICON V_AVATA !!≈ * **@CODE@** avata:ava
 ! gradation: no
 :%{H%}%^A2U%>a V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
@@ -604,12 +581,6 @@ LEXICON V_BÖVVÄTÄ !!≈ * **@CODE@** bövvätä:böygä
 !:%^Ä2I%>ä V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
 !: V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 !:%^WGStem V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
-
-LEXICON V_HYRRÄTÄ !!≈ * **@CODE@** hyrrätä:hyrrä
-! gradation: no
-:%^Ä2I%>ä%{H%} V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
 !LEXICON V_HYRRÄTÄ-SG3 !!≈ * __@CODE@__ hyrrätä:hyrrä
 ! gradation: no
@@ -689,9 +660,6 @@ LEXICON V_VÄHETÄ_01 !!≈ * **@CODE@** vähetä:vähe (vähenöy)
 !+Act:%>du%^WGStem CONDPRT ;
 !+Act:%>da CONDPRTPL3_DAnUs ;
 
-LEXICON V_VÄHETÄ-SG3 !!≈ * **@CODE@** vähetä:vähe (vähenöy)
-:%{H%} V-VV_06_FRONT ;
-
 !! -itA
 
 LEXICON V_KABLITA !!≈ * **@CODE@** kablita:kabli
@@ -705,12 +673,6 @@ LEXICON V_KABLITA !!≈ * **@CODE@** kablita:kabli
 !:e V-VV_04_BACK-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
 !: V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
 !: V-VV_04_BACK-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
-
-LEXICON V_HÄVITÄ !!≈ * **@CODE@** hävitä:hävi
-! gradation: no
-:e%{H%} V-VV_04_FRONT-WITH-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-STRONG-GRADE ;
-:%{H%} V-VV_04_FRONT-WITHOUT-LENGTHENED-VOWEL-WEAK-GRADE ;
 
 !LEXICON V_HÄVITÄ-SG3 !!≈ * __@CODE@__ hävitä:hävi
 ! gradation: no
@@ -989,18 +951,6 @@ LEXICON VR_KANDUA_01 !!≈ * **@CODE@** kanduakseh:kanda
 :%^WGStem     VR_01-BACK-SHORTSTEM-USUALLY-WEAK_ ;
 +Inf+Rfl:%^A2U%>%{aä%}kseh K ;
 
-LEXICON VR_KANDUA-SG3 !!≈ * **@CODE@** kanduakseh:kanda
-:%{H%} VR_KANDUA-SG3_01 ;
-LEXICON VR_KANDUA-SG3_01 !!≈ * **@CODE@** kanduakseh:kanda
-:     VR_01-BACK-LONGSTEM-USUALLY-STRONG_ ;  ! +Cond+Prs
-:%^WGStem     VR_01-BACK-LONGSTEM-USUALLY-WEAK ;  ! Ind+Prs+Sg1
-:%^WGStem%^A2O     VR_01-BACK-LONGSTEM-USUALLY-WEAK-VOWEL-LOSS ;  ! Ind+Prt+Sg1
-:%^A2O     VR_01-BACK-LONGSTEM-USUALLY-STRONG-VOWEL-LOSS ;  
-:     VR_01-BACK-SHORTSTEM-USUALLY-STRONG_ ;  ! Pot
-:%^WGStem     VR_01-BACK-SHORTSTEM-USUALLY-WEAK_ ;  ! Ind+Prs+Pl3
-
-LEXICON VR_OTTUA-SG3 ! needs fixing 2016-08-17
-VR_EISTIÄ ;
 LEXICON VR_OTTUA/HEITTIÄ_01 !!≈ * **@CODE@** ottuakseh:otta
 :     VR_01-Harm-Neutr-LONGSTEM-USUALLY-STRONG_ ;
 :%^WGStem     VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK ;  
