@@ -9,6 +9,7 @@ A B C Č D E F G H I J K L M N O P R S Š Ş T U V W Y Z Ž Ƶ Ü Ä Ö !!≈ **
 y !!≈ **@CODE@**
 Y !!≈ **@CODE@**
 ʼ ! MODIFIER LETTER APOSTROPHE 02BC
+ʼ:0 !!≈ **@CODE@** palatalisation mark dropped before the plural i: gostʼu gostii
 
 ! Vowel harmony with "(t)a/ä"
 !
@@ -609,7 +610,7 @@ a:0 <=>
 !!€# koira%^RmVow%>i%>en
 !!€0 koir00%>i%>en
 !!€$ koira0%>j%>en
- Cns: _ (%{back%}:) (%^WGStem:) %^RmVow:  ;
+ Cns: (ʼ:) _ (%{back%}:) (%^WGStem:) %^RmVow:  ;
 !!€# vahna%^RmVow%>in
 !!€0 vahn00%>in
 !!€ otta%{back%}%^WGStem%^RmVow%>in
@@ -656,8 +657,14 @@ a:o <=> Cns: _ (%{back%}:) (%^WGStem:) %^A2O: ;
 
 "ä:0 pidiä:pidi"
 !! **Rule: @RULENAME@**
-ä:0 <=> Cns: _ (%{front%}:) (%^WGStem:) %^RmVow:  ;
+ä:0 <=> Cns: (ʼ:) _ (%{front%}:) (%^WGStem:) %^RmVow:  ;
         ä _ (%{front%}:) (%^WGStem:) %^RmVow:  ;
+
+"ʼ:0 before the plural i"
+!! **Rule: @RULENAME@** the vowel drops and i palatalises the consonant itself (text: gostii 89, gostʼii 0; rodnii, rodnis)
+ʼ:0 <=> Cns: _ (Cns: ʼ:) Vow: (HarmDummy:) (%^WGStem:) %^RmVow: ; ! both marks of a geminate: zelʼlʼy zellii
+!!€# gostʼa%{back%}%^RmVow%>i%>h
+!!€0 gost000%>i%>h
 
 "i:0 reboi:reboloi"
 !! **Rule: @RULENAME@**
