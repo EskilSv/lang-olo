@@ -449,7 +449,8 @@ LEXICON V_KÄVELLÄ !!≈ * **@CODE@** kävellä:kävel
 !+Act: #;
 
 LEXICON VR_PUNUO !!≈ * **@CODE@** punuokseh:puno
-:%{H%} VR_PUNUO/XX_01 ;
+! reflexive layer over the active class (2026-12-11)
+@P.Rfl.ON@:@P.Rfl.ON@ V_PUNUO ;
 LEXICON VR_PUNUO/XX_01 !!≈ * **@CODE@** punuokseh:puno
 :     VR_01-Harm-Neutr-LONGSTEM-USUALLY-STRONG_ ;
 :     VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK_ ;  
@@ -467,7 +468,8 @@ LEXICON VR_POTKIE/EČČIE_01 !!≈ * **@CODE@** imiekseh:ime
 INF-RC_Akseh ;
 
 LEXICON VR_EČČIE !!≈ * **@CODE@** kiäriekseh:kiäri
-:%{H%} VR_POTKIE/EČČIE_01 ;
+! reflexive layer over the active class (2026-12-11)
+@P.Rfl.ON@:@P.Rfl.ON@ V_EČČIE ;
 
 
 LEXICON VR_PIDIÄ !!≈ * **@CODE@** pidiäkseh:pidä
@@ -481,7 +483,8 @@ LEXICON VR_PIDIÄ_01 !!≈ * **@CODE@** pidiäkseh:pidä
 +Inf+Rfl:%^A2UÄ2I%>%{aä%}kseh K ;
 
 LEXICON VR_KANDUA !!≈ * **@CODE@** kanduakseh:kanda
-:%{H%} VR_KANDUA_01 ;
+! reflexive layer over the active class (2026-12-11)
+@P.Rfl.ON@:@P.Rfl.ON@ V_KANDUA ;
 LEXICON VR_KANDUA_01 !!≈ * **@CODE@** kanduakseh:kanda
 :     VR_01-BACK-LONGSTEM-USUALLY-STRONG_ ;
 :%^WGStem     VR_01-BACK-LONGSTEM-USUALLY-WEAK ;  
@@ -501,7 +504,8 @@ LEXICON VR_OTTUA/HEITTIÄ_01 !!≈ * **@CODE@** ottuakseh:otta
 INF-RC_Akseh ;
 
 LEXICON VR_LIIKUTTUA !!≈ * **@CODE@** kirjuttuakseh:kirjutta
-:%{H%} VR_LIIKUTTUA/XX_01 ;
+! reflexive layer over the active class (2026-12-11)
+@P.Rfl.ON@:@P.Rfl.ON@ V_LIIKUTTUA ;
 LEXICON VR_LIIKUTTUA/XX_01 !!≈ * **@CODE@** kirjuttuakseh:kirjutta
 !! As VR_OTTUA, but like the active V_LIIKUTTUA/MENETTIÄ_01 the n-forms take weak grade and -nn- (kirjutannemmos,
 !! kirjutannuzihes, kirjutannuhes; VepKar).
@@ -513,10 +517,9 @@ LEXICON VR_LIIKUTTUA/XX_01 !!≈ * **@CODE@** kirjuttuakseh:kirjutta
 :%^WGStem     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-WEAK_ ;
 INF-RC_Akseh ;
 
-!LEXICON VR_EISTIÄ-SG3 ! needs fixing 2016-08-17
-!VR_EISTIÄ ;
 LEXICON VR_EISTIÄ !!≈ * **@CODE@** eistiäkseh:eistä
-:%{H%} VR_OTTUA/HEITTIÄ_01 ;
+! reflexive layer over the active class (2026-12-11)
+@P.Rfl.ON@:@P.Rfl.ON@ V_HEITTIÄ ;
 
 
 !! Reflexive verbs
@@ -527,18 +530,20 @@ LEXICON VR_NÄHTÄ !!≈ * **@CODE@** nähtä:nä
 
 
 LEXICON VR_PESTÄ !!≈ * **@CODE@** pestäkseh:pes
-:%{H%}	VR_03 ;
+! reflexive layer over the active class (2026-12-11)
+@P.Rfl.ON@:@P.Rfl.ON@ V_PESTÄ ;
 
 LEXICON VR_EBAEILLAE !!≈ * **@CODE@** kuvitellakseh:kuvittel
-:%{H%}	VR_03_KUVITELLAKSEH ;
+! reflexive layer over the active class (2026-12-11)
+@P.Rfl.ON@:@P.Rfl.ON@ V_EZITELLAE ;
 
 LEXICON VR_AVATA !!≈ * **@CODE@** avatakseh:ava (typätäkseh:typpä)
-:%{H%} VR_ ;
+! reflexive layer over the active class (2026-12-11)
+@P.Rfl.ON@:@P.Rfl.ON@ V_ALLATA ;
 
 LEXICON VR_EMÄNDÖIJÄ !!≈ * **@CODE@** emändöijäkseh:emändöi
-!Verbs of the Finnish type 5
-:%{H%}čče VR-LONGSTEM_ ;
-:%{H%} VR-SHORTSTEM_ ;
+! reflexive layer over the active class (2026-12-11)
+@P.Rfl.ON@:@P.Rfl.ON@ V_AHAVOIJA ;
 
 !LEXICON VR_MERKITÄ !!≈ * __@CODE@__ merkitäkseh:merki
 !!Verbs of the Finnish type 5
@@ -719,66 +724,68 @@ LEXICON V-VV_03_Harm-Neutr !!≈ * **@CODE@** tulla:tul
 LEXICON V-VV_03_Harm-Neutr_VOWEL-STEM
 ! vowel stem (pez-e-, tul-e-) and past stem; the rest is in the shared blocks VB_* below
 :%^VOICEe VB_VOWEL ;
-:%^VOICEe M-INF ;
-+Act:%^VOICE%{oö%} INDPRSSG3 ;
+@D.Rfl.ON@:@D.Rfl.ON@%^VOICEe M-INF ;
+@D.Rfl.ON@+Act:@D.Rfl.ON@%^VOICE%{oö%} INDPRSSG3 ;
 :%^VOICE VB_PAST ;
-+Act:%^VOICE INDPRTSG3 ;
-+Act:%^VOICE CONDPRS_IS ;
-:%^VOICEi ACT-PRSPRC_PEZII ;
-+Inf:%^WGStem%>%{lnrs%}%{aä%}%^WGStem K ; ! Trond
-+Use/NG+Inf:%^WGStem%>tä K ;
+:%^VOICE S_PRTSG3 ;
+:%^VOICE S_COND_IS ;
+@D.Rfl.ON@:@D.Rfl.ON@%^VOICEi ACT-PRSPRC_PEZII ;
+@D.Rfl.ON@+Inf:@D.Rfl.ON@%^WGStem%>%{lnrs%}%{aä%}%^WGStem K ; ! Trond
+@R.Rfl.ON@+Inf+Rfl:@R.Rfl.ON@%^WGStem%>%{lnrs%}%{aä%}%^WGStemkseh K ;
+@D.Rfl.ON@+Use/NG+Inf:@D.Rfl.ON@%^WGStem%>tä K ;
 
 LEXICON  V-VV_03_Harm-Neutr_CONSONANT-STEM
 ! consonant stem, weak grade (the syllable closes): pes-, tul-, pais-; linking consonant {dtlnr} / d
 :%^WGStem VB_N ;
 :%^WGStem%>%{dtlnr%} VB_PASS_PRS ;
 :%^WGStem%>d VB_PASS ;
-:%^WGStem%>d VB_PASS_NN ;
+@D.Rfl.ON@:@D.Rfl.ON@%^WGStem%>d VBA_PASS_NN ;
+@R.Rfl.ON@:@R.Rfl.ON@%^WGStem%>d VBR_PASS_N ; ! pestänehes, pandanuzihes (VepKar; old VR_03)
 :%^WGStem VB_IMPRT ;
-+Inf:%^WGStem%>%{dtlnr%}%{aä%} K ;
-+Ger+Temp:%^WGStem%>%{dtlnr%}es K ;
-+Ger+Manner:%^WGStem%>%{dtlnr%}en K ; ! ollen 38, paisten 20, pannen 7 in text
+@D.Rfl.ON@+Inf:@D.Rfl.ON@%^WGStem%>%{dtlnr%}%{aä%} K ;
+@R.Rfl.ON@+Inf+Rfl:@R.Rfl.ON@%^WGStem%>%{dtlnr%}%{aä%}kseh K ;
+@D.Rfl.ON@+Ger+Temp:@D.Rfl.ON@%^WGStem%>%{dtlnr%}es K ;
+@D.Rfl.ON@+Ger+Manner:@D.Rfl.ON@%^WGStem%>%{dtlnr%}en K ; ! ollen 38, paisten 20, pannen 7 in text
 
 LEXICON V2_LONGV
 ! lengthened vowel stem of the two-stem -tA verbs (liččua-, eruo-, rubie-; the entry adds the vowel): present,
 ! conditional, present participle, 3rd infinitive (harmony-neutral; replaces V-VV_04_BACK/FRONT-WITH-LENGTHENED-...)
 : VB_VOWEL ;
-+Act: INDPRSSG3 ;
-+Act: CONDPRS_S ;
-: ACT-PRSPRC_KANDAI ;
-: M-INF ;
+@D.Rfl.ON@+Act:@D.Rfl.ON@ INDPRSSG3 ;
+: S_COND_S ;
+@D.Rfl.ON@:@D.Rfl.ON@ ACT-PRSPRC_KANDAI ;
+@D.Rfl.ON@:@D.Rfl.ON@ M-INF ;
 
 LEXICON V2_PASTV
 ! past of the two-stem -tA verbs from the bare vowel stem: liččai, eroi, rubei
 : VB_PAST ;
-+Act: INDPRTSG3 ;
+: S_PRTSG3 ;
 
 LEXICON V2_ČČE_VOWEL
 ! vowel stem -čče- (weak -če-) of the -itA and -ijA verbs (mainita, merkitä; suvaija, emändöijä): mainičen,
 ! mainiččou, mainičin, mainičči, mainiččis, en mainičče (VepKar; harmony-neutral 2026-12-09)
-+Act:če INDPRSSG1 ;
-+Act:če INDPRSSG2 ;
-+Act:če INDPRSPL1 ;
-+Act:če INDPRSPL2 ;
-+Act:čč%{oö%} INDPRSSG3 ;
+:če VB_PERS ;
+@D.Rfl.ON@+Act:@D.Rfl.ON@čč%{oö%} INDPRSSG3 ;
 :č VB_PAST ;
-+Act:čč INDPRTSG3 ;
-+Act:čč CONDPRS_IS ;
-:čči ACT-PRSPRC_PEZII ;
-:čče M-INF ;
+:čč S_PRTSG3 ;
+:čč S_COND_IS ;
+@D.Rfl.ON@:@D.Rfl.ON@čči ACT-PRSPRC_PEZII ;
+@D.Rfl.ON@:@D.Rfl.ON@čče M-INF ;
 
 LEXICON V2_IJA
 ! -ijA verbs (suvaija, ahavoija, emändöijä): vowel stem -čče-, the rest from the bare stem: suvaijah, suvaittih,
 ! suvainnou, suvaikkua, suvaija, suvaijen (2026-12-09; the entry adds the rhythm's potential)
  V2_ČČE_VOWEL ;
-+Act:če INDPRSCONNEG ; ! weak: suvaiče 7, planiiruiče 4 in text
+@D.Rfl.ON@+Act:@D.Rfl.ON@če INDPRSCONNEG ; ! weak: suvaiče 7, planiiruiče 4 in text
+@R.Rfl.ON@:@R.Rfl.ON@če VBR_CONNEG ;
 :%>j VB_PASS_PRS ;
 :%>tt VB_PASS ;
 :%>n VB_N ;
 :%>k VB_IMPRT ;
-+Inf:%>j%{aä%} K ;
- GER_jen ; ! suvaijen 7, suvaiččijen 1
- GER-TEMP_jes ;
+@D.Rfl.ON@+Inf:@D.Rfl.ON@%>j%{aä%} K ;
+@R.Rfl.ON@+Inf+Rfl:@R.Rfl.ON@%>j%{aä%}kseh K ;
+@D.Rfl.ON@:@D.Rfl.ON@ GER_jen ; ! suvaijen 7, suvaiččijen 1
+@D.Rfl.ON@:@D.Rfl.ON@ GER-TEMP_jes ;
 
 LEXICON V2_T_CONS
 ! consonant stem of the two-stem -tA verbs + t; the class entry gives the weak grade (2026-12-09 from VepKar):
@@ -788,19 +795,20 @@ LEXICON V2_T_CONS
 :%>t VB_PASS_NN ;
 :%>n VB_N ; ! boundary: b:v needs it (ruvennuh 7)
 :%>k VB_IMPRT ;
-+Inf:%>t%{aä%} K ;
-+Ger+Manner:%>ten K ; ! ličaten 5 (VepKar); front too: kerätes 12, keriäjes 0 in text (VepKar čökkiäjen)
-+Ger+Temp:%>tes K ;
+@D.Rfl.ON@+Inf:@D.Rfl.ON@%>t%{aä%} K ;
+@R.Rfl.ON@+Inf+Rfl:@R.Rfl.ON@%>t%{aä%}kseh K ;
+@D.Rfl.ON@+Ger+Manner:@D.Rfl.ON@%>ten K ; ! ličaten 5 (VepKar); front too: kerätes 12, keriäjes 0 in text (VepKar čökkiäjen)
+@D.Rfl.ON@+Ger+Temp:@D.Rfl.ON@%>tes K ;
 
 LEXICON V2_NE_VOWEL
 ! vowel stem -ne- of aleta/vähetä (hoikkenen, hoikkenou, hoikkenin, hoikkeni, hoikkenis; VepKar)
 :ne VB_VOWEL ;
-+Act:n%{oö%} INDPRSSG3 ;
+@D.Rfl.ON@+Act:@D.Rfl.ON@n%{oö%} INDPRSSG3 ;
 :n VB_PAST ;
-+Act:n INDPRTSG3 ;
-+Act:n CONDPRS_IS ;
-:ne M-INF ;
-: ACT-PRSPRC_KANDAI ;
+:n S_PRTSG3 ;
+:n S_COND_IS ;
+@D.Rfl.ON@:@D.Rfl.ON@ne M-INF ;
+@D.Rfl.ON@:@D.Rfl.ON@ ACT-PRSPRC_KANDAI ;
 
 LEXICON V2_L_CONS
 ! consonant stem of the -ella verbs, weak (kirjutel-): kirjutellah, kirjuteltih (lt: 531 in text, ld 40; VepKar),
@@ -810,10 +818,10 @@ LEXICON V2_L_CONS
 :%^WGStem%>t VB_PASS ;
 +Use/NG:%^WGStem%>t VB_PASS_PRS ; ! ajeltah 3, saneltah 2
 +Use/NG:%^WGStem%>d VB_PASS ; ! saneldih, ommeldih (ld 40 in text, lt 531)
-:%^VOICEi ACT-PRSPRC_PEZII ; ! luistelijoin 5
-+Act:%^WGStem IMPRT_KA ;
-+Ger+Temp:%^WGStem%>%{dtlnr%}es K ;
-+Ger+Manner:%^WGStem%>%{dtlnr%}en K ;
+@D.Rfl.ON@:@D.Rfl.ON@%^VOICEi ACT-PRSPRC_PEZII ; ! luistelijoin 5
+:%^WGStem S_IMPRT_KA ;
+@D.Rfl.ON@+Ger+Temp:@D.Rfl.ON@%^WGStem%>%{dtlnr%}es K ;
+@D.Rfl.ON@+Ger+Manner:@D.Rfl.ON@%^WGStem%>%{dtlnr%}en K ;
 
 LEXICON V1_I_SHORT
 ! One-stem verbs, i stem of two syllables (eččie ečin eččiy ečči, ečitäh ečittih ečitänneh; 2026-12-09 from VepKar)
@@ -830,31 +838,31 @@ LEXICON V1_I_LONG
 
 LEXICON V1_I_CORE
 :%^WGStem VB_VOWEL ;
-+Act: INDPRSSG3 ;
-: M-INF ;
-+Act:%^RmVow INDPRTSG3 ; ! ečči, luadi 458 (VepKar)
-+Use/NG+Act: INDPRTSG3 ; ! luadii suuren svuad'ban (text; most -ii in text are agent nouns: tutkii)
+: S_PRSSG3 ;
+@D.Rfl.ON@:@D.Rfl.ON@ M-INF ;
+:%^RmVow S_PRTSG3 ; ! ečči, luadi 458 (VepKar)
++Use/NG: S_PRTSG3 ; ! luadii suuren svuad'ban (text; most -ii in text are agent nouns: tutkii)
 :%^WGStem%^RmVow VB_PAST ;
-+Act: CONDPRS_S ;
- ACT-PRSPRC_KANDAI ;
+: S_COND_S ;
+@D.Rfl.ON@:@D.Rfl.ON@ ACT-PRSPRC_KANDAI ;
 :%^WGStem%>t VB_PASS_PRS ;
 :%^WGStem%>tt VB_PASS ;
 :%^WGStemk VB_IMPRT ;
 +Use/NG:k VB_IMPRT ;
- INF_A ;
- GER_jen ;
- GER-TEMP_jes ;
+S_INF_A ;
+@D.Rfl.ON@:@D.Rfl.ON@ GER_jen ;
+@D.Rfl.ON@:@D.Rfl.ON@ GER-TEMP_jes ;
 
 LEXICON V1_E
 ! One-stem verbs, e stem (lugie luven lugou luvin lugi lugis, passive with ie and strong: lugietah lugiettih
 ! lugietanneh; 2026-12-09 from VepKar)
 :%^WGStem VB_VOWEL ;
-+Act: INDPRSSG3 ;
-: M-INF ;
-+Act:%^RmVow INDPRTSG3 ;
+: S_PRSSG3 ;
+@D.Rfl.ON@:@D.Rfl.ON@ M-INF ;
+:%^RmVow S_PRTSG3 ;
 :%^WGStem%^RmVow VB_PAST ;
-+Act:%^RmVow CONDPRS_IS ;
- ACT-PRSPRC_KANDAI ;
+:%^RmVow S_COND_IS ;
+@D.Rfl.ON@:@D.Rfl.ON@ ACT-PRSPRC_KANDAI ;
 : VB_N ;
 :%>e%>t VB_PASS_PRS ;
 :%>e%>tt VB_PASS ;
@@ -863,9 +871,9 @@ LEXICON V1_E
 +Use/NG:%^WGStem%>tt VB_PASS ; ! tunnettu 25, luvettih 7
 :%^WGStemk VB_IMPRT ;
 +Use/NG:k VB_IMPRT ;
- INF_A ;
- GER_jen ;
- GER-TEMP_jes ;
+S_INF_A ;
+@D.Rfl.ON@:@D.Rfl.ON@ GER_jen ;
+@D.Rfl.ON@:@D.Rfl.ON@ GER-TEMP_jes ;
 
 LEXICON V1_O_SHORT
 ! One-stem verbs, o/ö/u/y stem of two syllables (punuo, sanuo, nägyö; 2026-12-09 from VepKar and text): no vowel
@@ -884,51 +892,51 @@ LEXICON V1_O_LONG
 
 LEXICON V1_O_CORE
 :%^WGStem VB_VOWEL ;
-+Act: INDPRSSG3 ;
-: M-INF ;
-+Act:%^WGQ INDPRTSG3 ; ! long consonant weak (puutui 413), others strong (kerdoi 140, kiändyi 139); VepKar
+: S_PRSSG3 ;
+@D.Rfl.ON@:@D.Rfl.ON@ M-INF ;
+:%^WGQ S_PRTSG3 ; ! long consonant weak (puutui 413), others strong (kerdoi 140, kiändyi 139); VepKar
 :%^WGStem VB_PAST ;
-+Act: CONDPRS_S ;
- ACT-PRSPRC_KANDAI ;
+: S_COND_S ;
+@D.Rfl.ON@:@D.Rfl.ON@ ACT-PRSPRC_KANDAI ;
 :%^WGStem%>t VB_PASS_PRS ;
 :%^WGStem%>tt VB_PASS ;
 :%^WGStemk VB_IMPRT ;
 +Use/NG:k VB_IMPRT ;
- INF_A ;
- GER_jen ;
- GER-TEMP_jes ;
+S_INF_A ;
+@D.Rfl.ON@:@D.Rfl.ON@ GER_jen ;
+@D.Rfl.ON@:@D.Rfl.ON@ GER-TEMP_jes ;
 
 LEXICON V1_A_SHORT
 ! One-stem verbs, a/ä stem of two syllables, past with the stem vowel lost: ottua otti, heittiä heitti (Kotus-style
 ! group; 2026-12-09 from VepKar and text on the shared blocks)
  V1_A_SHORT_CORE ;
-+Act:%^RmVow INDPRTSG3 ;
+:%^RmVow S_PRTSG3 ;
 :%^WGStem%^RmVow VB_PAST ;
 
 LEXICON V1_A_SHORT_O
 ! the same with past a > o: kandua kandoi, kannoin
  V1_A_SHORT_CORE ;
-+Act:%^A2O INDPRTSG3 ;
+:%^A2O S_PRTSG3 ;
 :%^WGStem%^A2O VB_PAST ;
 
 LEXICON V1_A_SHORT_CORE
 ! two syllables: n-forms with n and the strong grade (ottanus, kandanuh), passive potential t + nn (kannetanneh);
 ! weak: present 1st/2nd persons, passive (otan, otetah, otettih); strong: present 3sg, conditional, 3rd infinitive
 :%^WGStem VB_VOWEL ;
-+Act: INDPRSSG3 ;
-: M-INF ;
-+Use/NG+Act: INDPRTSG3 ; ! past -ai: andai 19, ottai 6 in text (andoi 759, otti 817)
-+Act: CONDPRS_S ;
- ACT-PRSPRC_KANDAI ;
+: S_PRSSG3 ;
+@D.Rfl.ON@:@D.Rfl.ON@ M-INF ;
++Use/NG: S_PRTSG3 ; ! past -ai: andai 19, ottai 6 in text (andoi 759, otti 817)
+: S_COND_S ;
+@D.Rfl.ON@:@D.Rfl.ON@ ACT-PRSPRC_KANDAI ;
 : VB_N ;
 :%^WGStem%^E1%>t VB_PASS_PRS ;
 :%^WGStem%^E1%>tt VB_PASS ;
 :%^WGStem%^E1%>t VB_PASS_NN ;
 :%^WGStemk VB_IMPRT ;
 +Use/NG:k VB_IMPRT ; ! strong imperative (VepKar ottakkua; text otakkua 37, ottakkua 19)
- INF_A ;
- GER_jen ;
- GER-TEMP_jes ;
+S_INF_A ;
+@D.Rfl.ON@:@D.Rfl.ON@ GER_jen ;
+@D.Rfl.ON@:@D.Rfl.ON@ GER-TEMP_jes ;
 
 LEXICON V1_A_LONG
 ! One-stem verbs, a/ä stem of three or more syllables (Kotus-style group; rewritten 2026-12-09 from VepKar's tables
@@ -937,13 +945,13 @@ LEXICON V1_A_LONG
 ! ozuttua: ozutan, ozuttau, ozutetah; ozutin, ozutti (ozuttai in text); ozuttas; ozutannou, ozutannus, ozutannuh;
 ! ozutettih, ozutettu, ozutettaneh; ozutakkah (text; VepKar ozuttakkah, +Use/NG); ozuttamah, ozuttajen.
 :%^WGStem VB_VOWEL ;
-+Act: INDPRSSG3 ;
-: M-INF ;
-+Act:%^RmVow INDPRTSG3 ;
-+Act: INDPRTSG3 ; ! past -ai: lapsestai, ahnastai (common in text, not in VepKar's standard tables)
+: S_PRSSG3 ;
+@D.Rfl.ON@:@D.Rfl.ON@ M-INF ;
+:%^RmVow S_PRTSG3 ;
+: S_PRTSG3 ; ! past -ai: lapsestai, ahnastai (common in text, not in VepKar's standard tables)
 :%^WGStem%^RmVow VB_PAST ;
-+Act: CONDPRS_S ;
- ACT-PRSPRC_KANDAI ;
+: S_COND_S ;
+@D.Rfl.ON@:@D.Rfl.ON@ ACT-PRSPRC_KANDAI ;
 :%^WGStemn VB_N ;
 +Use/NG: VB_N ; ! strong n-forms: vaikuttanuh 6, kirjuttanuh 5 in text (VepKar weak: vaikutannuh)
 :%^WGStem%^E1%>t VB_PASS_PRS ;
@@ -951,9 +959,9 @@ LEXICON V1_A_LONG
 :%^WGStem%^E1%>tt VB_PASS_N ;
 :%^WGStemk VB_IMPRT ;
 +Use/NG:k VB_IMPRT ; ! strong imperative (VepKar; text ozuttakkua 3 vs ozutakkua 47)
- INF_A ;
- GER_jen ;
- GER-TEMP_jes ;
+S_INF_A ;
+@D.Rfl.ON@:@D.Rfl.ON@ GER_jen ;
+@D.Rfl.ON@:@D.Rfl.ON@ GER-TEMP_jes ;
 
 ! ===================================================================================================================
 ! Shared verb ending blocks (2026-12-09). A class supplies a stem and continues to a block; the endings are written
@@ -962,15 +970,28 @@ LEXICON V1_A_LONG
 ! ===================================================================================================================
 
 LEXICON VB_VOWEL
+! active or reflexive (the VR_ wrappers set @P.Rfl.ON@): persons and connegative
+ VB_PERS ;
+@D.Rfl.ON@+Act:@D.Rfl.ON@ INDPRSCONNEG ;
+@R.Rfl.ON@:@R.Rfl.ON@ VBR_CONNEG ;
+
+LEXICON VB_PERS
+@D.Rfl.ON@ VBA_PERS ;
+@R.Rfl.ON@ VBR_PERS ;
+
+LEXICON VBA_PERS
 ! vowel stem: present 1st/2nd persons, connegative (= imperative 2sg): tule-n, tule-t, tule-mmo, tule-tto, tule;
 ! kanna-n (one-stem verbs give the weak stem)
 +Act: INDPRSSG1 ;
 +Act: INDPRSSG2 ;
 +Act: INDPRSPL1 ;
 +Act: INDPRSPL2 ;
-+Act: INDPRSCONNEG ;
 
 LEXICON VB_PAST
+@D.Rfl.ON@ VBA_PAST ;
+@R.Rfl.ON@ VBR_PAST ;
+
+LEXICON VBA_PAST
 ! past stem, 1st and 2nd persons (the -i- is in the endings): tuli-n, tuli-t, tuli-mmo, tuli-tto (3sg is the class's)
 +Act: INDPRTSG1 ;
 +Act: INDPRTSG2 ;
@@ -978,6 +999,10 @@ LEXICON VB_PAST
 +Act: INDPRTPL2 ;
 
 LEXICON VB_N
+@D.Rfl.ON@ VBA_N ;
+@R.Rfl.ON@ VBR_N ;
+
+LEXICON VBA_N
 ! n-forms: potential, conditional past, active past participle, past connegative. {lnrs} assimilates to the stem's
 ! last consonant: tul-len, pes-sys; after a vowel it is n: kanda-nus; a class with nn adds the first n: ozutan-nus
 +Act: POT_N ;
@@ -986,11 +1011,19 @@ LEXICON VB_N
 : ACT-PRFPRC_nUH ;
 
 LEXICON VB_PASS_PRS
+@D.Rfl.ON@ VBA_PASS_PRS ;
+@R.Rfl.ON@ VBR_PASS_PRS ;
+
+LEXICON VBA_PASS_PRS
 ! passive present / present 3pl, after the class's linking consonant: tul-l-ah, pes-t-äh, kanne-t-ah
 +Act+Ind+Prs+Pl3:%{aä%}h K ;
 +Act+Ind+Prs+ConNeg+Pl3:%{aä%} K ;
 
 LEXICON VB_PASS
+@D.Rfl.ON@ VBA_PASS ;
+@R.Rfl.ON@ VBR_PASS ;
+
+LEXICON VBA_PASS
 ! other passive forms, after the class's linking consonant: tul-d-ih, tul-d-u, tul-d-as, tul-d-ahes, tul-d-avu;
 ! kanne-tt-ih, kanne-tt-u (tuldu 141 in text, tullu 2)
 +Act+Ind+Prt+Pl3:ih K ;
@@ -1005,6 +1038,10 @@ LEXICON VB_PASS
 +Pss+PrfPrc:%{uy%} A_IDY ;
 
 LEXICON VB_PASS_NN
+@D.Rfl.ON@ VBA_PASS_NN ;
+@R.Rfl.ON@ VBR_PASS_NN ;
+
+LEXICON VBA_PASS_NN
 ! passive potential and conditional past with nn: kanne-t-anneh, kanne-t-annus (two-syllable one-stem verbs); two-stem
 ! verbs too, where twolc drops one n after l, n, r: tul-d-aneh, but pes-t-änneh
 +Act+Pot+Pl3:%{aä%}nneh K ;
@@ -1013,6 +1050,10 @@ LEXICON VB_PASS_NN
 +Act+Cond+Prt+ConNeg+Pl3:%{aä%}nn%{uy%}s K ;
 
 LEXICON VB_PASS_N
+@D.Rfl.ON@ VBA_PASS_N ;
+@R.Rfl.ON@ VBR_PASS_N ;
+
+LEXICON VBA_PASS_N
 ! the same with n, after the rhythm's long consonant: ozute-tt-aneh, ozute-tt-anus (longer one-stem verbs)
 +Act+Pot+Pl3:%{aä%}neh K ;
 +Act+Pot+ConNeg+Pl3:%{aä%}ne K ;
@@ -1020,8 +1061,107 @@ LEXICON VB_PASS_N
 +Act+Cond+Prt+ConNeg+Pl3:%{aä%}n%{uy%}s K ;
 
 LEXICON VB_IMPRT
+@D.Rfl.ON@ VBA_IMPRT ;
+@R.Rfl.ON@ VBR_IMPRT ;
+
+LEXICON VBA_IMPRT
 ! imperative 3sg, 1pl, 2pl: tul-gah, pais-kua; one-stem verbs add k: kanda-k-kah
 +Act: IMPRT_GA ;
+
+
+! ---- Reflexive halves of the shared blocks (2026-12-11). A reflexive verb is its active class reached through a VR_
+! wrapper that sets @P.Rfl.ON@; active endings carry @D.Rfl.ON@, these @R.Rfl.ON@. Endings from VepKar's tables
+! (pestäkseh: pezemmös, pezeh(es), pezei; pezimmös, pezih(es); pezizimmös; pessemmös, pessyhes; pestähes, pestihes,
+! pestäzihes, pestänehes, pestänyzihes; peskähes) on the same stems as the active forms.
+
+LEXICON VBR_PERS
++Rfl+Ind+Prs+Sg1:%>mm%{oö%}s K ;
++Rfl+Ind+Prs+Sg2:%>tt%{oö%}s K ;
++Rfl+Ind+Prs+Sg3:%>h K ;
++Rfl+Ind+Prs+Sg3:%>hes K ;
++Rfl+Ind+Prs+Pl1:%>mm%{oö%}kseh K ;
++Rfl+Ind+Prs+Pl2:%>tt%{oö%}kseh K ;
+
+LEXICON VBR_CONNEG
++Rfl+Ind+Prs+ConNeg+Sg:i K ; ! no boundary: the past rule would give a > o (kačahtai 3 in text, jagai)
++Rfl+Ind+Prs+ConNeg+Pl1:i K ; ! no boundary: the past rule would give a > o (kačahtai 3 in text, jagai)
++Rfl+Ind+Prs+ConNeg+Pl2:i K ; ! no boundary: the past rule would give a > o (kačahtai 3 in text, jagai)
++Rfl+Imprt+Sg2:i K ; ! no boundary: the past rule would give a > o (kačahtai 3 in text, jagai)
++Rfl+Imprt+ConNeg+Sg2:i K ; ! no boundary: the past rule would give a > o (kačahtai 3 in text, jagai)
+
+LEXICON VBR_PAST
++Rfl+Ind+Prt+Sg1:%>i%>mm%{oö%}s K ;
++Rfl+Ind+Prt+Sg2:%>i%>tt%{oö%}s K ;
++Rfl+Ind+Prt+Pl1:%>i%>mm%{oö%}kseh K ;
++Rfl+Ind+Prt+Pl2:%>i%>tt%{oö%}kseh K ;
+
+LEXICON VBR_N
+ VR_POT_N ;
+ VR_CONDPRT_nUs ;
+ RCPRFPRC_nUHes ;
++Rfl+Ind+Prt+ConNeg+Sg:%>%{lnrs%}%{uy%}hes K ;
++Rfl+Ind+Prt+ConNeg+Pl1:%>%{lnrs%}%{uy%}hes K ;
++Rfl+Ind+Prt+ConNeg+Pl2:%>%{lnrs%}%{uy%}hes K ;
+
+LEXICON VBR_PASS_PRS
++Rfl+Ind+Prs+Pl3:%{aä%}hes K ;
++Rfl+Ind+Prs+ConNeg+Pl3:%{aä%}hes K ;
+
+LEXICON VBR_PASS
++Rfl+Ind+Prt+Pl3:ihes K ;
++Rfl+Ind+Prt+ConNeg+Pl3:%{uy%}hes K ;
++Rfl+Cond+Prs+Pl3:%{aä%}zihes K ;
++Rfl+Cond+Prs+ConNeg+Pl3:%{aä%}zihes K ;
++Rfl+Imprt+Pl3:%{aä%}hes K ;
++Rfl+Imprt+ConNeg+Pl3:%{aä%}hes K ;
+
+LEXICON VBR_PASS_NN
+! nn as in the active: otetannehes, otetannuzihes (VepKar); the pestä family has n (pestänehes), see V-VV_03
++Rfl+Pot+Pl3:%{aä%}nnehes K ;
++Rfl+Pot+ConNeg+Pl3:%{aä%}nnehes K ;
++Rfl+Cond+Prt+Pl3:%{aä%}nn%{uy%}zihes K ;
++Rfl+Cond+Prt+ConNeg+Pl3:%{aä%}nn%{uy%}zihes K ;
+
+LEXICON VBR_PASS_N
++Rfl+Pot+Pl3:%{aä%}nehes K ;
++Rfl+Pot+ConNeg+Pl3:%{aä%}nehes K ;
++Rfl+Cond+Prt+Pl3:%{aä%}n%{uy%}zihes K ;
++Rfl+Cond+Prt+ConNeg+Pl3:%{aä%}n%{uy%}zihes K ;
+
+LEXICON VBR_IMPRT
++Rfl+Imprt+Sg3:%>%{kg%}%{aä%}hes K ;
++Rfl+Imprt+Pl1:%>%{kg%}%{aäuyiØ%}%{aä%}mm%{oö%}kseh K ;
++Rfl+Imprt+Pl2:%>%{kg%}%{aäuyiØ%}%{aä%}tt%{oö%}kseh K ;
++Rfl+Imprt+ConNeg+Sg3:%>%{kg%}%{aä%}hes K ;
++Rfl+Imprt+ConNeg+Pl1:%>%{kg%}%{aäuyiØ%}%{aä%}mm%{oö%}kseh K ;
++Rfl+Imprt+ConNeg+Pl2:%>%{kg%}%{aäuyiØ%}%{aä%}tt%{oö%}kseh K ;
+
+! slots a class writes itself: active ending or its reflexive counterpart on the same stem
+LEXICON S_PRTSG3
+@D.Rfl.ON@+Act:@D.Rfl.ON@ INDPRTSG3 ;
+@R.Rfl.ON@:@R.Rfl.ON@ VR_INDPRTSG3 ;
+
+LEXICON S_PRSSG3
+! pres 3sg: active strong (ozuttau); reflexive strong only analysed (ozuttahes 2, kiändähes 1 in text; the generated
+! one is weak, from VB_VOWEL: ozutahes 126)
+@D.Rfl.ON@+Act:@D.Rfl.ON@ INDPRSSG3 ;
+@R.Rfl.ON@:@R.Rfl.ON@ VR_INDPRSSG3_STRONG ;
+
+LEXICON S_COND_S
+@D.Rfl.ON@+Act:@D.Rfl.ON@ CONDPRS_S ;
+@R.Rfl.ON@:@R.Rfl.ON@ VR_CONDPRS_Z ;
+
+LEXICON S_COND_IS
+@D.Rfl.ON@+Act:@D.Rfl.ON@ CONDPRS_IS ;
+@R.Rfl.ON@:@R.Rfl.ON@ VR_CONDPRS_IZ ;
+
+LEXICON S_INF_A
+@D.Rfl.ON@ INF_A ;
+@R.Rfl.ON@ INF-RC_Akseh ;
+
+LEXICON S_IMPRT_KA
+@D.Rfl.ON@+Act:@D.Rfl.ON@ IMPRT_KA ;
+@R.Rfl.ON@:@R.Rfl.ON@ VR_IMPRT_KA ;
 
 LEXICON V-VV_KUULLA !!≈ * **@CODE@** kuulla:kuul
 +Act:%^VOICEe INDPRSSG1 ;

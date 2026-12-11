@@ -670,6 +670,9 @@ E1   !!≈ * @CODE@
  @P.ImprtS.on@      !!≈ |  **@CODE@** | verb class with a strong-grade imperative (V_PIDIÄ: pidäkkiä, vedäkkiä)
  @D.ImprtS.on@      !!≈ |  **@CODE@** | the weak-grade imperative lines
  @R.ImprtS.on@      !!≈ |  **@CODE@** | the strong-grade imperative lines
+ @P.Rfl.ON@         !!≈ |  **@CODE@** | reflexive verb: set by the VR_ wrappers over the active classes
+ @D.Rfl.ON@         !!≈ |  **@CODE@** | active-only endings of the shared verb blocks
+ @R.Rfl.ON@         !!≈ |  **@CODE@** | reflexive endings of the shared verb blocks
 !! 
 !! For languages that allow compounding, the following flag diacritics are needed
 !! to control position-based compounding restrictions for nominals. Their use is
