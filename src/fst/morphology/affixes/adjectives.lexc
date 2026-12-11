@@ -12,18 +12,11 @@ LEXICON A_ !!≈ * @CODE@
 
 !! ## Somewhat open issues
 
-LEXICON A_TULLUT !!≈ * @CODE@ IS THIS LIVVI? tullut:tullu
-! JUNK 2026-12-11: one entry; participle declension (plan step 5)
-	+Pos:%{H%} D_TULLUT ;
 
 LEXICON A_BAHUV !!≈ @CODE@ 
 +Bahuv: # ;
 
-LEXICON A_IS-N-PL-GEN !!≈ @CODE@ genitive plural attributes
-+N+Pl+Gen: # ;
 
-LEXICON A_IS-N-SG-GEN !!≈ @CODE@ genitive plural attributes
-+N+Sg+Gen: # ;
 
 LEXICON A-DEM_NÄMÄ !!≈ @CODE@ nämä:nämä
 !+Dem+Pl+Abl:l K ;
@@ -67,8 +60,6 @@ LEXICON A_IDY !!≈ @CODE@ idy:idy
 	+Pos:%{H%} D_IDY ;
 	:%{H%} CMP_IDY ;
 
-LEXICON A_RUNO
-: A_RUADO ; ! as A_RUADO without consonant gradation
 
 LEXICON A_RUADO
 	+Pos:%{H%} D_KYNDÖ ;
@@ -126,8 +117,6 @@ LEXICON A_RAHMANNOI !!≈ @CODE@ rahmannoi:rahmannoi
 	+Pos:%{H%}%{H%} D_JÄNÖI ;
 
 
-LEXICON A_HARDIE
- A_KUU ; ! identical to A_KUU (2026-12-11)
 
 LEXICON A_OSTAI
 	+Pos:%{H%}%>%{ijPRC%} D_OSTAI ;
@@ -179,8 +168,6 @@ LEXICON A_NAINE/KIELINE_01 !!≈ @CODE@ kieline:kieli naine:nai
 LEXICON A_TOINE !!≈ @CODE@ toine:to
 	+Pos:%{H%} D_TOINE ;
 	:%{H%} CMP_TOINE ;
-LEXICON A_TOINE-PL !!≈ @CODE@ toine:to
-	+Pos:%{H%} D_TOINE-PL ;
 
 !! ### THREE-SYLLABLE STEMS WITH TWO-SYLLABLE NOMINATIVE SINGULAR
 !LEXICON A_KARJAL !!≈ @CODE@ karjal:karjal
@@ -198,8 +185,6 @@ LEXICON A_PIIRAI !!≈ @CODE@ piirai:piira
 !LEXICON A_VERÄI !!≈ @CODE@ veräi:verä 
 !:%{H%}	D_VERÄI   ;
 
-LEXICON A_RAIŠ !!≈ @CODE@ raiš:ra
-	+Pos:%{H%} D_RAIŠ ;
 
 !LEXICON A_TOVESTEH !!≈ @CODE@ pereh:pereh
 !:%{H%}	D_TOVESTEH	;
@@ -252,8 +237,6 @@ LEXICON A_JÄLGI  !!≈ @CODE@ jälgi:jälg
 !LEXICON A_VANUIN !!≈ @CODE@ vanuin:vanui
 !:%{H%} NMN_VANUIN	 ;
 
-LEXICON A_VAŽEN !!≈ @CODE@ važen:važe
-	+Pos:%{H%} D_VAŽEN ;
 
 
 LEXICON A_LÄMMIN !!≈ @CODE@ lämmin:lämm
@@ -262,8 +245,6 @@ LEXICON A_LÄMMIN !!≈ @CODE@ lämmin:lämm
 LEXICON A_TAIGIN !!≈ @CODE@ taigin:taigin
 	+Pos:%{H%} D_TAIGIN ;
 
-LEXICON A_SALBOIN !!≈ @CODE@ salboin:salboi
-	+Pos:%{H%} D_KEITIN ;
 
 LEXICON A_ENIN !!≈ @CODE@ enin:eni
 	+Pos:%{H%} D_ENIN ;
