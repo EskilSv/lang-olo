@@ -1,7 +1,7 @@
 
 LEXICON adverbs
 
-hičoi+Ad-A:hičoi ADA_  "aivan" ;
+hičoi+Ad-A:hičoi ADV-ADA_  "aivan" ;
 Iivananpiän+Adv:Iivanan#piän ADV-TEMP_  "Juhannuksena" ;
 Pedrunpiän+Adv:Pedrun#piän ADV-TEMP_  "Apostolien Pietarin ja Paavalin muistojuhlana" ;
 Toivottavasti+Adv:Toivottavasti ADV_  "toivottavasti" ;
@@ -984,7 +984,7 @@ puaksuh+Adv:puaksuh ADV_  "usein" ;
 puaksumbi+Adv:puaksumbi ADV_  "tiheämmin" ;
 puaksužeh+Adv:puaksužeh ADV_  "" ;
 puaksužeh+Adv:puaksužeh ADV_  "usein" ;
-puaksužeh+Adv:puaksužeh QNT-ITER  "usein" ;
+puaksužeh+Adv:puaksužeh ADV-ITER_  "usein" ;
 puarakkai+Adv:puarakkai ADV_  "parittain" ;
 puaražin+Adv:puaražin ADV_  "parittain" ;
 puhtahakse+Adv:puhtahakse ADV_  "puhtaaksi" ;

@@ -7,7 +7,7 @@
 !LEXICON Q_X !!≈ * @CODE@ 
 !+TYÄ: # ;
 
-LEXICON A_ !!≈ * @CODE@ 
+LEXICON A-INDECL_ !!≈ * @CODE@ 
 +TYÄ: # ;
 
 !! ## Somewhat open issues

@@ -2,7 +2,7 @@
 !  --------------------
 !! Livvi Karelian adverbs compare.
 
-LEXICON ADA_
+LEXICON ADV-ADA_
 +AdA: # ;
 LEXICON ADV_
 : K ; 
@@ -49,7 +49,7 @@ LEXICON ADV-INTERR-SPAT-IS-INE
 LEXICON ADV-INTERR-SPAT-IS-ELA
 +Interr+Spat+Ela: K ;
 
-LEXICON QNT-ITER
+LEXICON ADV-ITER_
 +Qnt+Iter: K ;
 
 

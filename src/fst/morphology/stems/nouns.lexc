@@ -1953,7 +1953,7 @@ kagru+N:kagra N_AKKU  "kaura" ;
 kagrupudro+N:kagru#pudro N_KYNDÖ  "kaurapuuro" ;
 kagrusuurim+N:kagru#suurim N_TAIGIN  "kauraryyni" ;
 kahakieli+N:kaha#kiel N_SUARI  "juorukello" ;
-kahakko+N:kahakko A_  "karhea" ;
+kahakko+N:kahakko A-INDECL_  "karhea" ;
 kahačču+N:kahač%{č0%}u N_IDY  "tuulivitsat heinäkeon l. -suovan tai -pieleksen päällä" ;
 kahmalo+N:kahmalo N_KYNDÖ  "kahmalo" ;
 kahmalolline+N:kahmalolli N_KIELINE  "kourallinen" ;

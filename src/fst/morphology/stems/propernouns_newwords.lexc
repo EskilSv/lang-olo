@@ -45,12 +45,12 @@ Jerusalim+N+Prop+Sem/Plc:Jerusalim PROP_TAIGIN ;
 Juulii+N+Prop:Juuli PROP_LIBEI ;
 Muumipeigoi+N+Prop+Sem/Ant-Mal:Muumi#peigoi PROP_JÄNÖI ;
 Mörgö+N+Prop:Mör%{gr%}ö PROP_KYNDÖ ;
-Myy+N+Prop+Sem/Ant-Fem:Myy A_MUA ;
+Myy+N+Prop+Sem/Ant-Fem:Myy PROP_KUU ;
 
 Nipsu+N+Prop:Nipsu PROP_IDY "" ;
 Jordanjogi+N+Prop:Jordan#jo%{gv%} PROP_JOGI ;
 Jefratjogi+N+Prop:Jefratjo%{gv%} PROP_JOGI ;
-Muikkuine+N+Prop:Muikku PRON_KARJALAINE "" ;
+Muikkuine+N+Prop:Muikku PROP_LIYGILÄINE "" ;
 Ninnineidoi+N+Prop:Ninnineidoi PROP_JÄNÖI "" ;
 Ninnettäi+N+Prop:Ninnettäi PROP_ARTELI "" ;
 Muumitata+N+Prop:Muumitata PROP_PADA "" ;
@@ -93,18 +93,18 @@ Belʼgii+N+Prop+Sem/Plc:Belʼgi PROP_LIBEI "" ;
 Beloruussii+N+Prop+Sem/Plc:Beloruussi PROP_LIBEI "" ;
 Bolguarii+N+Prop+Sem/Plc:Bolguari PROP_LIBEI "" ;
 Braziilii+N+Prop+Sem/Plc:Braziili PROP_LIBEI "" ;
-Griekanmua+N+Prop+Sem/Plc:Griekanmua A_MUA "" ;
+Griekanmua+N+Prop+Sem/Plc:Griekanmua PROP_KUU "" ;
 Jegiptu+N+Prop+Sem/Plc:Jegipta PROP_AKKU "" ;
 Jevrouppu+N+Prop+Sem/Plc:Jevroup%{p0%}a PROP_AKKU "" ;
 Norviegii+N+Prop+Sem/Plc:Norviegi PROP_LIBEI "" ;
 Rumiinii+N+Prop+Sem/Plc:Rumiini PROP_LIBEI "" ;
 Serbii+N+Prop+Sem/Plc:Serbi PROP_LIBEI "" ;
-Turkanmua+N+Prop+Sem/Plc:Turkanmua A_MUA "" ;
+Turkanmua+N+Prop+Sem/Plc:Turkanmua PROP_KUU "" ;
 Sroičanpäivy+N+Prop:Sroičanpäivä PROP_MÄRGY "" ;
 Äijypäivy+N+Prop:Äijypäivä PROP_MÄRGY "" ;
 
 Hurualistoliitto+N+Prop+Sem/Org:Hurualistoliit%{t0%}o PROP_KYNDÖ ;
 @P.Num.Pl@Vihandat+N+Prop+Sem/Org:@P.Num.Pl@Vihanda PROP_AKKU ;
-@P.Num.Pl@Perussuomelazet+N+Prop+Sem/Org:@P.Num.Pl@Perussuomela N_KARJALAINE ;
+@P.Num.Pl@Perussuomelazet+N+Prop+Sem/Org:@P.Num.Pl@Perussuomela PROP_KARJALAINE ;
 @P.Num.Pl@Kristillisdemokruatat+N+Prop+Sem/Org:@P.Num.Pl@Kristillisdemokruatta PROP_AKKU ;
 Liike+N+Prop+Sem/Org:Liik%{k0%}eh PROP_HUIKEH ; ! PROP_LIIKEH
