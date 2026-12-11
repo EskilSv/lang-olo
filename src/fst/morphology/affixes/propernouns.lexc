@@ -206,18 +206,18 @@ LEXICON PROP_VIDEL !!≈ **@CODE@** videl:videl
 LEXICON PROP_RUS-IN_SUR
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
 :a PROP_KALA_SURFEM     ;
-	+Sem/Sur+Sem/Mal: D_TAIGIN-BASE ;
+	+Sem/Sur+Sem/Mal:%{H%} D_TAIGIN-BASE ;
 
 LEXICON PROP_RUS-VIČ_PATR !! * @CODE@ Pavlovič:Pavlov
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
 :na PROP_KALA_PATRFEM	;
-	+Patr+Sem/Mal:ič D_TAIGIN-BASE ;
+	+Patr+Sem/Mal:%{H%}ič D_TAIGIN-BASE ;
  PROP_RUS-V_SUR ; 
 
 LEXICON PROP_RUS-V_SUR
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
 :a PROP_KALA_SURFEM	;
-	+Sem/Sur+Sem/Mal: D_ABRAMOV ;
+	+Sem/Sur+Sem/Mal:%{H%} D_ABRAMOV ;
 
 LEXICON PROP-PLC_ALUS !!≈ @CODE@ Alus:Aluks
 	+Sem/Plc:%{H%} D_ILVES ;

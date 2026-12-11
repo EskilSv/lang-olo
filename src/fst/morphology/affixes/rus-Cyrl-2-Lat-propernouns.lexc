@@ -50,7 +50,7 @@ LEXICON PropNameMaleDer-Ovich
 !!!!!!!!!!!!!!!!!!!!!!!!!!!
 !! Abdʼejev:Abdʼejev
 LEXICON Deriv-RUS-V_SURMAL
-	+Sem/Sur-Mal: D_ABRAMOV ;
+	+Sem/Sur-Mal:%{H%} D_ABRAMOV ;
 :a PROP_KUDO_SURFEM ;
 
 !! Bagrij:Bagr
@@ -80,14 +80,14 @@ LEXICON PROP_KAL_SURMAL
 
 LEXICON PROP_KUDO_SURFEM
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Sur-Fem: D_KALA ;
+	+Sem/Sur-Fem:%{H%} D_KALA ;
 
 LEXICON PROP_OSTAI_FEM
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Fem:%>%{ijPRC%} D_OSTAI ;
+	+Sem/Fem:%{H%}%>%{ijPRC%} D_OSTAI ;
 LEXICON PROP_OSTAI_MAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Mal:%>%{ijPRC%} D_OSTAI ;
+	+Sem/Mal:%{H%}%>%{ijPRC%} D_OSTAI ;
 
 LEXICON CYRL-CONS_SUR
  PROP_KAL_SUR ;
@@ -106,18 +106,18 @@ LEXICON CYRL-SIBILANT_SUR
 
 LEXICON PROP_OŠ_SUR
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Sur: D_ABRAMOV ;
+	+Sem/Sur:%{H%} D_ABRAMOV ;
 
 LEXICON CYRL-A_SUR
  PROP_KUDO_SUR ;
 
 LEXICON PROP_KUDO_SUR
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Sur: D_KALA ;
+	+Sem/Sur:%{H%} D_KALA ;
 
 LEXICON PROP_PAGIZII_MAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Mal: D_PAGIZII ;
+	+Sem/Mal:%{H%} D_PAGIZII ;
 
 !LEXICON PROP_PAGIZII_SURMAL
 !+Sem/Sur-Mal: D_PAGIZII ;
@@ -264,14 +264,14 @@ LEXICON PROP_PAGIZII_MAL
 
 LEXICON PROP_ABRAMOV_MAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Mal: D_ABRAMOV ;
+	+Sem/Mal:%{H%} D_ABRAMOV ;
 LEXICON PROP_ABRAMOV_FEM
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Fem: D_ABRAMOV ;
+	+Sem/Fem:%{H%} D_ABRAMOV ;
 
 LEXICON PROP_KUDO_MAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Mal: D_KALA ;
+	+Sem/Mal:%{H%} D_KALA ;
 
 !LEXICON PROP_KAL_FEM
 !+Sem/Fem: D_ABRAMOV ;
@@ -281,16 +281,16 @@ LEXICON PROP_KUDO_MAL
 
 LEXICON PROP_KUDO_FEM
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Fem: D_KALA ;
+	+Sem/Fem:%{H%} D_KALA ;
 
 
 LEXICON PROP_OŠ_PATRMAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Patr-Mal: D_ABRAMOV ;
+	+Sem/Patr-Mal:%{H%} D_ABRAMOV ;
 
 LEXICON PROP_KUDO_PATRFEM
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Patr-Fem: D_KALA ;
+	+Sem/Patr-Fem:%{H%} D_KALA ;
 
 !! DECLENSION LIMITATIONS
 
