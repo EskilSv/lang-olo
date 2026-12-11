@@ -16,13 +16,7 @@ seiččie:#seičče%{H%} NUM_SEIČČIE ;
 kaheksa:#kaheks%{H%} NUM_KAHEKSA ;
 yheksä:#yheks%{H%} NUM_YHEKSÄ ;
 
-LEXICON NUM_OZA
-+Num+Card:%{H%} NMN_OZA/SÄYNÄ ;
-@U.NUM-CARD.WAS@:@U.NUM-CARD.WAS@%{H%} ORD_01_BACK ;
 
-LEXICON NUM_MUARJU  !!≈ **@CODE@** muarju:muarja
-+Num+Card:%{H%} NMN_KNIIGU ;
-@U.NUM-CARD.WAS@:@U.NUM-CARD.WAS@%{H%} ORD_01_BACK ;
 
 !LEXICON NUM_SÄYNÄ
 !+Card:%{H%} NMN_OZA/SÄYNÄ ;
@@ -304,15 +298,11 @@ LEXICON NUM_KOLME !!≈ @CODE@
 !LEXICON QNT_
 !+TYÄ+Qnt: # ;
 
-LEXICON ORD_
-+TYÄ+Ord: # ;
 
 LEXICON ORD_TOINE !!≈ @CODE@ toine:to
 @U.NUM-TYPE.ORD@+Ord:@U.NUM-TYPE.ORD@%{H%}0 NMN_TOINE ;
 
 
-LEXICON ORD_KARJALAINE !!≈ @CODE@ enzimäine:ensimä
-+Ord:%{H%} NMN_KARJALAINE/LIYGILÄINE ;
 
 LEXICON ORD_LIYGILÄINE !!≈ @CODE@ enzimäine:ensimä
 @U.NUM-TYPE.ORD@+Ord:@U.NUM-TYPE.ORD@%{H%}0 NMN_KARJALAINE/LIYGILÄINE ;

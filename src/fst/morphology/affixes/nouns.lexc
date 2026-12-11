@@ -58,8 +58,6 @@ LEXICON N_LUBA !!≈ @CODE@ luba:luba
 LEXICON N_LUBA-PL
 :%{H%} NMN_LUBA-PL ;
 
-LEXICON N_KALA-PL
-:%^NoGrad%{H%} NMN_KALA-PL ;
 LEXICON N-HUM_KALA
 +Sem/Hum: NMN_KALA ;
 
@@ -81,8 +79,6 @@ LEXICON N_IDY-SG
 LEXICON N_IDY-PL
 :%{H%} NMN_LUGU/IDY-PL        ;
 
-LEXICON N_HÖRÖ-SG
-:%^NoGrad%{H%} NMN_RUNO/HÖRÖ-SG   ;
 
 LEXICON N_KYNDÖ !!≈ @CODE@ kyndö:kyndö
 !! Gradation Yes
@@ -159,8 +155,6 @@ LEXICON N_MÄRGY-PL
 
 
 
-LEXICON N_HANGI-SG
-:%^NoGrad%{H%} NMN_HANGI/NIMI-SG ;
 
 LEXICON N_YLE-SG
 :%^NoGrad%{H%} NMN_YLE-SG ;
@@ -176,11 +170,7 @@ LEXICON N_MEČČY-PL
 :%{H%} NMN_MEČČY-PL ;
 
 
-LEXICON N_IŽÄNDY-SG
-:%^NoGrad%{H%} NMN_IŽÄNDY-SG	;
 
-LEXICON N_IŽÄNDY-PL
-:%^NoGrad%{H%} NMN_IŽÄNDY-PL	;
 
 LEXICON N_LATE !!≈ @CODE@ late:latt
 !! Gradation Yes
@@ -231,18 +221,8 @@ LEXICON N_LIBEI-SG
 LEXICON N_LIBEI-PL
 :%{H%} NMN_VALGEI/LIBEI-PL        ;
 
-LEXICON N_OSTAI !!≈ @CODE@ ostai:osta
-!! Gradation NA
-!! Harmony: Back
-!:i ATTESTED-NOUN-STEM ;
-        :%^NoGrad N_OSTAI-SG ;
-        :%^NoGrad N_OSTAI-PL ;
 
-LEXICON N_OSTAI-SG
-:%>%{ijPRC%} NMN_OSTAI-SG        ;
 
-LEXICON N_OSTAI-PL
-:%>%{ijPRC%} NMN_OSTAI-PL        ;
 
 LEXICON N_PEZII !!≈ @CODE@ pezii:pezi
 !! Gradation NA
@@ -271,9 +251,6 @@ LEXICON N_KESTÄY-PL
 LEXICON N_SUARI !!≈ @CODE@ suari:suar
 !! Harmony: Back
 :%^NoGrad%{H%} N_SUARI/KIELI_01 ;
-LEXICON N_SUARI-PL !!≈ @CODE@ suari:suar
-!! Harmony: Back
-:%^NoGrad%{H%} N_SUARI/KIELI-PL ;
 
 LEXICON N_SUARI/KIELI_01 !!≈ @CODE@ kieli:kiel
 !! Gradation No
@@ -454,8 +431,6 @@ LEXICON N_RUIS !!≈ @CODE@ ruis:ru
 	:%^NoGrad%{H%} NMN_RUIS-SG	;
 	:%^NoGrad%{H%} NMN_RUIS-PL	;
 
-LEXICON N_PEREH-SG
-:%^NoGrad%{H%}	NMN_PENGER-SG	;
 
 LEXICON N_HUIKEH !!≈ @CODE@ huikeh:huikkeh
 !! Gradation Yes
@@ -1306,11 +1281,6 @@ LEXICON NMN_LUBA-PL-OBL !!= the plural that drops the a, without the nominative
 @D.Num.Sg@+Pl:@D.Num.Sg@%^RmVow%>i%^WGStem OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE ; ! luvis, luvil
 @D.Num.Sg@+Pl:@D.Num.Sg@%^RmVow%>i OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ; ! lubih
 
-LEXICON NMN_PADA !!≈ @CODE@ pada:pada
-!! Yaml: **pada**
-!! Gradation Yes
-	NMN_PADA-SG  ; 
-	NMN_PADA-PL  ;
 LEXICON NMN_PADA-SG
  SGNOMSUF ;
 :%^WGStem SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
@@ -1675,11 +1645,6 @@ LEXICON NMN_HUIKEH/LIIKEH-SG
 :%^WGStem SGNOMSUF ;
 :e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :%^WGStem SGPARSUF_dU ;
-@D.Num.Pl@+Sg:@D.Num.Pl@e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_LATE/SIVE-SG
-:%^WGStem SGNOMSUF ;
-:e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-:%^WGStem SGPARSUF_ttU ;
 @D.Num.Pl@+Sg:@D.Num.Pl@e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 LEXICON NMN_ARTELI/LEIRI !!≈ @CODE@ arteli:arteli
 	NMN_ARTELI/LEIRI-SG ;
@@ -2051,8 +2016,6 @@ LEXICON PLPARSUF_Zero
 LEXICON PLPARSUF_i
 @D.Num.Sg@+Pl+Par:@D.Num.Sg@%^G%>i K ;
 
-LEXICON PLPARSUF_dU
-@D.Num.Sg@+Pl+Par:@D.Num.Sg@%^G%>d%{uy%} K ;
 
 !LEXICON ILLSUF_he
 !+Ill:%>he K ;
