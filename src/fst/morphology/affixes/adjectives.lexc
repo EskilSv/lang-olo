@@ -44,7 +44,7 @@ LEXICON A_KUU !!≈ @CODE@ kuu:kuu
 +Pos:%^NoGrad N_KUU ; ! was NMN_KUU/PII (2026-12-11: the noun declension)
 
 LEXICON A_MUA !!≈ @CODE@ mua:maa
- A_KUU ; ! was NMN_KUU/PII without +Pos (2026-12-11)
+:%^NoGrad N_KUU ; ! no +Pos: 254 proper names are filed here (Walkeapää), one adjective (refile list)
 
 LEXICON A_HYVÄ !!≈ @CODE@ hyvä:hyvä
 !! the comparatives and superlatives are supletive
@@ -147,7 +147,7 @@ LEXICON A_RAHMANNOI !!≈ @CODE@ rahmannoi:rahmannoi
 
 
 LEXICON A_HARDIE
-+Pos:%^NoGrad N_KUU ; ! was NMN_HARDIE (2026-12-11: the noun declension)
+ A_KUU ; ! identical to A_KUU (2026-12-11) ! was NMN_HARDIE (2026-12-11: the noun declension)
 
 LEXICON A_OSTAI
 +Pos:%^NoGrad%{H%}%>%{ijPRC%} NMN_OSTAI ;
