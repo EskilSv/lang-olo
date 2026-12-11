@@ -401,15 +401,15 @@ LEXICON N_ARTELI
 	:%{H%} D_ARTELI ;
 
 LEXICON D_ARTELI !!≈ @CODE@ arteli:arteli
-!! Gradation No
+!! Gradation: by the stem's letter (ammatti : ammatin), as in D_HÄKKI; the plural only -iloi
 !! Harmony: Back
 !:%{H%} ATTESTED-NOUN-STEM ;
-	:%^NoGrad D_ARTELI-SG ;
-	:%^NoGrad D_ARTELI-PL ;
+	D_ARTELI-SG ;
+	D_ARTELI-PL ;
 LEXICON D_ARTELI-SG
-	:%^NoGrad D_LEIRI-SG ;
+	D_LEIRI-SG ;
 LEXICON D_ARTELI-PL
-	:%^NoGrad D_LEIRI-PL ;
+	D_LEIRI-PL ;
 
 LEXICON N_PUHTAHUS
 	:%{H%} D_PUHTAHUS ;
