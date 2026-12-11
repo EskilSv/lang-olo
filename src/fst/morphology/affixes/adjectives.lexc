@@ -13,6 +13,7 @@ LEXICON A_ !!≈ * @CODE@
 !! ## Somewhat open issues
 
 LEXICON A_TULLUT !!≈ * @CODE@ IS THIS LIVVI? tullut:tullu
+! JUNK 2026-12-11: one entry; participle declension (plan step 5)
 +Pos:%^NoGrad%{H%} NMN_TULLUT ; 
 
 LEXICON A_BAHUV !!≈ @CODE@ 
@@ -86,7 +87,7 @@ LEXICON A_RUADO
 !:%{H%} NMN_PAPPI/HÄKKI ;
 
 LEXICON A_HÄKKI !!≈ @CODE@ häkki:häkki
-+Pos: N_HÄKKI-SG ; ! was NMN_PAPPI/HÄKKI (2026-12-11: the noun declension)
++Pos: N_PADA-SG ; ! was NMN_PAPPI/HÄKKI (2026-12-11: the noun declension)
 +Pos: N_HÄKKI-PL ; ! was NMN_PAPPI/HÄKKI (2026-12-11: the noun declension)
 
 LEXICON A_ARTELI !!≈ @CODE@ 
@@ -260,8 +261,6 @@ LEXICON A_TUORES !!≈ @CODE@ tuores:tuore
 LEXICON A_SUARI !!≈ @CODE@ suari:suar
 :%^NoGrad%{H%} A_SUARI/KIELI_01 ; ! +Pos is added there (it was doubled: suuri+A+Pos+Pos)
 
-LEXICON A_KIELI !!≈ @CODE@ kieli:kiel
-:%^NoGrad%{H%} A_SUARI/KIELI_01 ;
 LEXICON A_SUARI/KIELI_01 !!≈ @CODE@ suari:suar
 +Pos: N_KIELI-SG ; ! was NMN_SUARI/KIELI (2026-12-11: the noun declension)
 +Pos: N_KIELI-PL ; ! was NMN_SUARI/KIELI (2026-12-11: the noun declension)
@@ -322,7 +321,7 @@ LEXICON Adj-NB-i
 +Pos+Pl:%>i Adj-NB-01 ;
 ! The next two share the same stem vowel
 +Pos: SG-ACC/APR/COM/GENSUF ; ! number comes from the suffix lexicons (was +Sg+Sg)
-+Pos: PLNOMSUF ; ! (was +Pl+Pl)
++Pos: PLNOMSUF-USUALLY-WEAK ; ! (was +Pl+Pl)
 
 !LEXICON Adj-NB-loi
 !! These cases are symmetrically marked for number

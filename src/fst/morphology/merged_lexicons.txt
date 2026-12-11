@@ -347,3 +347,13 @@ N_KNIIGU -> N_AKKU + %^NoGrad on the entry (gradation per entry, tools/giellalt/
 N_KNIIGU-SG -> N_AKKU-SG + %^NoGrad on the entry (gradation per entry, tools/giellalt/grade_evidence.py)
 N_KNIIGU-PL -> N_AKKU-PL + %^NoGrad on the entry (gradation per entry, tools/giellalt/grade_evidence.py)
 N_AIGOMUS -> N_ALUS + %^NoGrad on the entry (gradation per entry, tools/giellalt/grade_evidence.py)
+A_KIELI -> A_SUARI   ! identical body, tools/giellalt/merge_identical.py 2026-12-11
+N_HÄKKI-SG -> N_PADA-SG   ! identical body, tools/giellalt/merge_identical.py 2026-12-11
+NMN_SUZI-PL -> NMN_KARJALAINE/LIYGILÄINE-PL   ! identical body, tools/giellalt/merge_identical.py 2026-12-11
+NMN_PAREMBI/ENÄMBI-PL -> NMN_LÄMMIN-PL   ! identical body, tools/giellalt/merge_identical.py 2026-12-11
+NMN_PAGIZII-SG -> NMN_KARJAL-SG   ! identical body, tools/giellalt/merge_identical.py 2026-12-11
+NMN_TULLUH-PL -> NMN_OLUT-PL   ! identical body, tools/giellalt/merge_identical.py 2026-12-11
+NMN_RUIS-PL -> NMN_RAIŠ-PL   ! identical body, tools/giellalt/merge_identical.py 2026-12-11
+NMN_TULLUT-SG -> NMN_OLUT-SG   ! identical body, tools/giellalt/merge_identical.py 2026-12-11
+PLNOMSUF -> PLNOMSUF-USUALLY-WEAK   ! identical body, tools/giellalt/merge_identical.py 2026-12-11
+V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS -> VBA_PAST   ! identical body, tools/giellalt/merge_identical.py 2026-12-11

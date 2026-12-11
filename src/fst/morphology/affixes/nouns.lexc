@@ -25,10 +25,8 @@ LEXICON N_HÄKKI !!≈ @CODE@ häkki:häkki
 !! Harmony: Front
 !! stem final i is retained
 !: ATTESTED-NOUN-STEM ; 
-	N_HÄKKI-SG ;
+	N_PADA-SG ;
 	N_HÄKKI-PL ;
-LEXICON N_HÄKKI-SG
-:%{H%} NMN_PADA-SG ;
 LEXICON N_HÄKKI-PL
 :%{H%} NMN_PAPPI/HÄKKI-PL ;
 
@@ -157,6 +155,7 @@ LEXICON N_MÄRGY-PL
 
 
 LEXICON N_YLE-SG
+! JUNK 2026-12-11: singular-only copy of a class; singular-only becomes a switch (plan step 5)
 :%^NoGrad%{H%} NMN_YLE-SG ;
 
 LEXICON N_MEČČY !!≈ @CODE@ meččy:meččä
@@ -300,7 +299,7 @@ LEXICON N_VEZI-PL
 LEXICON N_SUZI !!≈ @CODE@ suzi:su
 !! suzi suzen suttu
  :%^NoGrad%{H%} NMN_SUZI-SG ;
- :%^NoGrad%{H%} NMN_SUZI-PL ;
+ :%^NoGrad%{H%} NMN_KARJALAINE/LIYGILÄINE-PL ;
 
 LEXICON N_KARJAL-SG !!≈ @CODE@ karjal:karjal
 :%{H%}	NMN_KARJAL-SG ;
@@ -429,7 +428,7 @@ LEXICON N_TOINE-PL
 LEXICON N_RUIS !!≈ @CODE@ ruis:ru
 !! ruis rugehen ruistu, rais ragehen raistu (VepKar; text ruistu 31, rugehen 13)
 	:%^NoGrad%{H%} NMN_RUIS-SG	;
-	:%^NoGrad%{H%} NMN_RUIS-PL	;
+	:%^NoGrad%{H%} NMN_RAIŠ-PL	;
 
 
 LEXICON N_HUIKEH !!≈ @CODE@ huikeh:huikkeh
@@ -566,7 +565,7 @@ LEXICON N_PAREMBI !!≈ @CODE@ parembi:paremb
 LEXICON N_PAREMBI-SG
 :%{H%} NMN_PAREMBI/ENÄMBI-SG   ;
 LEXICON N_PAREMBI-PL
-:%^NoGrad%{H%} NMN_PAREMBI/ENÄMBI-PL   ;
+:%^NoGrad%{H%} NMN_LÄMMIN-PL   ;
 
 LEXICON N_PESSYH !!≈ @CODE@ pessyh:pessy
 !! Gradation NA
@@ -577,7 +576,7 @@ LEXICON N_PESSYH !!≈ @CODE@ pessyh:pessy
 LEXICON N_PESSYH-SG
 :%{H%} NMN_TULLUH-SG ;
 LEXICON N_PESSYH-PL
-:%{H%} NMN_TULLUH-PL ;
+:%{H%} NMN_OLUT-PL ;
 
 !LEXICON N_TULLUH !!≈ @CODE@ tulluh
 !!! Gradation NA
@@ -709,12 +708,6 @@ LEXICON NMN_SUZI-SG
 :t SGPARSUF_dU ;
 @D.Num.Pl@+Sg:@D.Num.Pl@ze OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
-LEXICON NMN_SUZI-PL
-:ze PLNOMSUF-USUALLY-WEAK ;
-:zi PL-GEN/COM/APRSUF_EN ;
-:zi PLPARSUF_i ;
-:zi PLINSSUF ;
-@D.Num.Sg@+Pl:@D.Num.Sg@zi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_HANGI/NIMI
 	NMN_HANGI/NIMI-SG	;
@@ -869,7 +862,7 @@ LEXICON NMN_PAREMBI/ENÄMBI !!≈ @CODE@ parembi:paremb
 !!€ tuorehembi: tuores+A+Comp+Sg+Nom
 !!$ tuorehembembannu: tuores+A+Comp+Comp+Sg+Ess
  NMN_PAREMBI/ENÄMBI-SG ;
- NMN_PAREMBI/ENÄMBI-PL ;
+ NMN_LÄMMIN-PL ;
 
 LEXICON NMN_PAREMBI/ENÄMBI-SG
 :i SGNOMSUF ;
@@ -877,12 +870,6 @@ LEXICON NMN_PAREMBI/ENÄMBI-SG
 :%{ui%} SGPARSUF_A2 ;
 @D.Num.Pl@+Sg:@D.Num.Pl@%{aä%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
-LEXICON NMN_PAREMBI/ENÄMBI-PL
-:%{aä%} PLNOMSUF-USUALLY-WEAK ;
-:i PL-GEN/COM/APRSUF_EN ;
-:i PLPARSUF_i ;
-:i PLINSSUF ;
-@D.Num.Sg@+Pl:@D.Num.Sg@i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON	NMN_KUDAI !!≈ @CODE@ kudai:kuda
  NMN_KUDAI-SG ;
@@ -912,14 +899,9 @@ LEXICON NMN_PIIRAI/VERÄI-PL
 
 
 LEXICON NMN_PAGIZII
- NMN_PAGIZII-SG ;
+ NMN_KARJAL-SG ;
  NMN_PAGIZII-PL ;
 
-LEXICON NMN_PAGIZII-SG !!≈ @CODE@ 
- SGNOMSUF ;
-:%{aä%} SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-:%{ui%} SGPARSUF_A2 ;
-@D.Num.Pl@+Sg:@D.Num.Pl@%{aä%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_PAGIZII-PL !!≈ @CODE@ 
 !! Plural stem -joi- (Pyöli, Livvinkarjalan kielioppi pp. 129-130: tutkijoin, tutkijoi, tutkijois); the -ji- forms
@@ -1301,7 +1283,7 @@ LEXICON NMN_PADA-PL-OBL !!= the a > o plural without the nominative
 
 LEXICON NMN_TULLUH !!≈ @CODE@ tulluh:tullu
         NMN_TULLUH-SG ;
-        NMN_TULLUH-PL ;
+        NMN_OLUT-PL ;
 
 !! ### Nominative singular in "h"
 LEXICON NMN_TULLUH-SG
@@ -1311,12 +1293,6 @@ LEXICON NMN_TULLUH-SG
 :t SGPARSUF_dU ;
 @D.Num.Pl@+Sg:@D.Num.Pl@%{oö%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
-LEXICON NMN_TULLUH-PL
-:%{oö%} PLNOMSUF-USUALLY-WEAK ;
-:zi PL-GEN/COM/APRSUF_EN ; !!≈ * @CODE@ the +Pl+Com comes here
-:zi PLPARSUF_i ;
-:zi PLINSSUF ;
-@D.Num.Sg@+Pl:@D.Num.Sg@zi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_KARJAL !!≈ @CODE@ karjal:karjal
 	NMN_KARJAL-SG ;
@@ -1567,12 +1543,6 @@ LEXICON NMN_RUIS-SG
 :gehe SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
 :is SGPARSUF_dU ;
 @D.Num.Pl@+Sg:@D.Num.Pl@gehe OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-LEXICON NMN_RUIS-PL
-:gehe PLNOMSUF-USUALLY-WEAK ;
-:gehi PL-GEN/COM/APRSUF_EN ;
-:gehi PLPARSUF_i ;
-:gehi PLINSSUF ;
-@D.Num.Sg@+Pl:@D.Num.Sg@gehi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_KUURNIS !!≈ @CODE@ kuurnis:kuurne
 	NMN_KUURNIS-SG ;
@@ -1629,14 +1599,9 @@ LEXICON NMN_TUHAT-PL
 @D.Num.Sg@+Pl:@D.Num.Sg@nzi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_TULLUT !!≈ * @CODE@ tullut:tullu
-+Use/NG: NMN_TULLUT-SG ;
++Use/NG: NMN_OLUT-SG ;
 +Use/NG: NMN_PUHTAHUS/VÄHYS-PL ;
 
-LEXICON NMN_TULLUT-SG
-:t SGNOMSUF ;
-:%{oö%} SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-:t SGPARSUF_dU ;
-@D.Num.Pl@+Sg:@D.Num.Pl@%{oö%} OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON NMN_TOVESTEH/PEREH !!≈ @CODE@ pereh:pereh
 	NMN_PENGER-SG	;
@@ -2006,9 +1971,6 @@ LEXICON PLNOMSUF-USUALLY-WEAK
 @D.Num.Sg@+Pl+Nom:@D.Num.Sg@%^G%>t K ;
 @D.Num.Sg@+Pl+Acc:@D.Num.Sg@%^G%>t K ;
 
-LEXICON PLNOMSUF
-@D.Num.Sg@+Pl+Nom:@D.Num.Sg@%^G%>t K ;
-@D.Num.Sg@+Pl+Acc:@D.Num.Sg@%^G%>t K ;
 
 LEXICON PLPARSUF_Zero
 @D.Num.Sg@+Pl+Par:@D.Num.Sg@ K ;

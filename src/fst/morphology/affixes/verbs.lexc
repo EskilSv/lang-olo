@@ -82,7 +82,7 @@ LEXICON V_OTTUA/HEITTIÄ_01 !!≈ * **@CODE@** ottua:otta
 !! Gradation Yes
 +Der+Der/Rc+V: VR_OTTUA/HEITTIÄ_01 ;
 :%^WGStem  V-VV_01_Harm-Neutr_USUALLY-WEAK ;
-:%^WGStem%^RmVow V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
+:%^WGStem%^RmVow VBA_PAST ;
 
 :  V-VV_01_Harm-Neutr_USUALLY-STRONG ;
 :%^RmVow  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
@@ -103,7 +103,7 @@ LEXICON V_TIEDIÄ_01
 !! Gradation Yes
 +Der+Der/Rc+V: VR_TIEDIÄ_01 ;
 :ijä  V-VV_01_Harm-Neutr_USUALLY-WEAK ;
-:ez V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS ;
+:ez VBA_PAST ;
 
 :edä  V-VV_01_Harm-Neutr_USUALLY-STRONG ;
 :ez  V-VV_01_BACK_USUALLY-STRONG-VOWEL-LOSS ;
@@ -594,7 +594,7 @@ LEXICON V-VV_01_Harm-Neutr_USUALLY-WEAK
 @R.ImprtS.on@+Act+Use/NG:@R.ImprtS.on@%^GS%^AltW IMPRT_kkA ;
 : PSS-PRSPRC_ttAvU ;
 
-LEXICON V-VV_01_Harm-Neutr_USUALLY-WEAK-VOWEL-LOSS
+LEXICON VBA_PAST
 +Act: INDPRTSG1 ;
 +Act: INDPRTSG2 ;
 +Act: INDPRTPL1 ;
@@ -959,12 +959,6 @@ LEXICON VB_PAST
 @D.Rfl.ON@ VBA_PAST ;
 @R.Rfl.ON@ VBR_PAST ;
 
-LEXICON VBA_PAST
-! past stem, 1st and 2nd persons (the -i- is in the endings): tuli-n, tuli-t, tuli-mmo, tuli-tto (3sg is the class's)
-+Act: INDPRTSG1 ;
-+Act: INDPRTSG2 ;
-+Act: INDPRTPL1 ;
-+Act: INDPRTPL2 ;
 
 LEXICON VB_N
 @D.Rfl.ON@ VBA_N ;
