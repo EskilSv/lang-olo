@@ -44,12 +44,12 @@ Jekonii+N+Prop+Sem/Ant-Mal:Jekoni PROP_KONDII ;
 Jerusalim+N+Prop+Sem/Plc:Jerusalim PROP_KARJAL ;
 Juulii+N+Prop:Juuli PROP_KONDII ;
 Muumipeigoi+N+Prop+Sem/Ant-Mal:Muumi#peigoi PROP_REBOI ;
-Mörgö+N+Prop:Mörgö PROP_KYNDÖ ;
+Mörgö+N+Prop:Mör%{gr%}ö PROP_KYNDÖ ;
 Myy+N+Prop+Sem/Ant-Fem:Myy A_MUA ;
 
 Nipsu+N+Prop:Nipsu PROP_HERY "" ;
-Jordanjogi+N+Prop:Jordan#jog N_JOGI ;
-Jefratjogi+N+Prop:Jefratjog N_JOGI ;
+Jordanjogi+N+Prop:Jordan#jo%{gv%} N_JOGI ;
+Jefratjogi+N+Prop:Jefratjo%{gv%} N_JOGI ;
 Muikkuine+N+Prop:Muikku PRON_KARJALAINE "" ;
 Ninnineidoi+N+Prop:Ninnineidoi PROP_REBOI "" ;
 Ninnettäi+N+Prop:Ninnettäi N_ARTELI "" ;
@@ -83,9 +83,9 @@ folk-projektu+N+Prop:folk-projekta%^NoGrad N_AKKU ;
 ELDIA-projektu+N+Prop:ELDIA-projekta%^NoGrad N_AKKU ;
 Družba-projektu+N+Prop:Družba-projekta%^NoGrad N_AKKU ;
 Afganistuanu+N+Prop+Sem/Plc:Afganistuana%^NoGrad N_AKKU "" ;
-Afriekku+N+Prop+Sem/Plc:Afriekka N_AKKU "" ;
+Afriekku+N+Prop+Sem/Plc:Afriek%{k0%}a N_AKKU "" ;
 Albuanii+N+Prop+Sem/Plc:Albuani PROP_KONDII "" ;
-Amierikku+N+Prop+Sem/Plc:Amierikka N_AKKU "" ;
+Amierikku+N+Prop+Sem/Plc:Amierik%{k0%}a N_AKKU "" ;
 Armienii+N+Prop+Sem/Plc:Armieni PROP_KONDII "" ;
 Avstrualii+N+Prop+Sem/Plc:Avstruali PROP_KONDII "" ;
 Azerbaidžuanu+N+Prop+Sem/Plc:Azerbaidžuana%^NoGrad N_AKKU "" ;
@@ -95,7 +95,7 @@ Bolguarii+N+Prop+Sem/Plc:Bolguari PROP_KONDII "" ;
 Braziilii+N+Prop+Sem/Plc:Braziili PROP_KONDII "" ;
 Griekanmua+N+Prop+Sem/Plc:Griekanmua A_MUA "" ;
 Jegiptu+N+Prop+Sem/Plc:Jegipta%^NoGrad N_AKKU "" ;
-Jevrouppu+N+Prop+Sem/Plc:Jevrouppa N_AKKU "" ;
+Jevrouppu+N+Prop+Sem/Plc:Jevroup%{p0%}a N_AKKU "" ;
 Norviegii+N+Prop+Sem/Plc:Norviegi PROP_KONDII "" ;
 Rumiinii+N+Prop+Sem/Plc:Rumiini PROP_KONDII "" ;
 Serbii+N+Prop+Sem/Plc:Serbi PROP_KONDII "" ;
@@ -103,8 +103,8 @@ Turkanmua+N+Prop+Sem/Plc:Turkanmua A_MUA "" ;
 Sroičanpäivy+N+Prop:Sroičanpäivä N_MÄRGY "" ;
 Äijypäivy+N+Prop:Äijypäivä N_MÄRGY "" ;
 
-Hurualistoliitto+N+Prop+Sem/Org:Hurualistoliitto PROP_KYNDÖ ;
+Hurualistoliitto+N+Prop+Sem/Org:Hurualistoliit%{t0%}o PROP_KYNDÖ ;
 @P.Num.Pl@Vihandat+N+Prop+Sem/Org:@P.Num.Pl@Vihanda%^NoGrad N_AKKU ;
 @P.Num.Pl@Perussuomelazet+N+Prop+Sem/Org:@P.Num.Pl@Perussuomela N_KARJALAINE ;
 @P.Num.Pl@Kristillisdemokruatat+N+Prop+Sem/Org:@P.Num.Pl@Kristillisdemokruatta N_AKKU ;
-Liike+N+Prop+Sem/Org:Liikkeh N_HUIKEH ; ! PROP_LIIKEH
+Liike+N+Prop+Sem/Org:Liik%{k0%}eh N_HUIKEH ; ! PROP_LIIKEH

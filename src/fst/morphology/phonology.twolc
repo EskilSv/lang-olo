@@ -214,6 +214,16 @@ Cns = b c č d f g h j k l m n p r s ş š t v z ƶ ž %{kg%}
       %{k0%} %{t0%} %{p0%} %{č0%} %{s0%} %{dn%} %{dl%} %{dr%} %{gl%} %{gr%} %{bm%} %{bv%} %{dv%} %{dj%} %{d0%} %{gv%} %{gj%} %{g0%}
       B C Č D F G H J K L M N P R S Ş Š T V Z Ƶ Ž ;
 
+! a consonant and its gradation letters, for rule contexts (2026-12-11)
+GrK = k %{k0%} ;
+GrT = t %{t0%} ;
+GrP = p %{p0%} ;
+GrČ = č %{č0%} ;
+GrS = s %{s0%} ;
+GrD = d %{dn%} %{dl%} %{dr%} %{dv%} %{dj%} %{d0%} ;
+GrG = g %{gl%} %{gr%} %{gv%} %{gj%} %{g0%} ;
+GrB = b %{bm%} %{bv%} ;
+
 Letters = Vow Cns ;
 
 HarmDummy = %{back%} %{front%} ;
@@ -532,7 +542,7 @@ Rules
 
 "a:u before subsequent a"
 !! **@RULENAME@**  Diphthong a+a => ua
-a:u <=> ConsPalOrNot _ [%{back%}:  ( d:0 ) a  |d:0 a| (%{back%}:) %> [ %{aä%}: | A2:a ] ]; 
+a:u <=> ConsPalOrNot _ [%{back%}:  ( [d:0|%{d0%}:] ) a  |[d:0|%{d0%}:] a| (%{back%}:) %> [ %{aä%}: | A2:a ] ]; 
     		       ConsPalOrNot %{back%}: _ %>  %{aäoeöuiy%}: ;
 
 !! ostua+V+Inf: **buy/ostaa**
@@ -584,18 +594,18 @@ o:u <=> Cns (ʼ) _ (%{back%}:) %> [ %{oö%}: | %{aäoeö%}: |%{aäoeöuiy%}: | o
 !!€0 valgi%>e00t
 !!€# hävi%>%{aäPar%}%>n
 !!€0 hävi%>e0n
-        i _ d: [ o | ä: ] (HarmDummy:) %^WGStem: ;
+        i _ GrD: [ o | ä: ] (HarmDummy:) %^WGStem: ;
 !!€# tiedo%^WGStem%>n
 !!€# tiijo0%>n
 
-         ä [ g: | d: ] (%{front%}:) _ (%{front%}:) %^WGStem: %> Cns: ;
+         ä [ GrG: | GrD: ] (%{front%}:) _ (%{front%}:) %^WGStem: %> Cns: ;
 !!€ väge%{front%}%^WGStem>n
 !!€ vä0i00%>n
-         a g: %{back%}: _ %^WGStem: %> Cns: ; ! lagi: lain (noun stem lag{back}e; verbs such as paita: page are not affected)
+         a GrG: %{back%}: _ %^WGStem: %> Cns: ; ! lagi: lain (noun stem lag{back}e; verbs such as paita: page are not affected)
 !!€ lag%{back%}e%^WGStem>n
 !!€ la00i0%>n
         (HarmDummy:) _ (HarmDummy:) %> %{ijPRC%}: ;
-         #: Cns* _ [ d: | g: ] HarmDummy: e (HarmDummy:) %^WGStem: %> ; ! ee > ie: vezi vien, regi rien (noun stems: ved{front}e)
+         #: Cns* _ [ GrD: | GrG: ] HarmDummy: e (HarmDummy:) %^WGStem: %> ; ! ee > ie: vezi vien, regi rien (noun stems: ved{front}e)
          Cns (HarmDummy:) _ (HarmDummy:) %> j e [ n | s ] ; ! infinitive II of e-stems: lähtijen 106, lähtijes 59, lugijes 33 (-ejen 0 in text)
 !!€# luge>%{ijPRC%}
 !!€0 lugi%>j
@@ -849,18 +859,18 @@ d:j <=> [ u a ] _ [ i ] (%{back%}:) %^WGStem: [ (%^E1:) %> | # ] ; ! # : luadie 
 
 "y:v"
 !! **Rule: @RULENAME@**
-y:v <=>  [ ö | ä ] _ d: [ ä: | (%{front%}:) e | y ] (%{front%}:) %^WGStem: [%>| #:] ;
-         [ ö | ä ] _ g:v [ ä: | ö ] WV ; ! pöygätä pövvätäh (VepKar 2026-12-09)
-         ö _ d:v ö WT ; ! löydö lövvön (2026-12-09)
+y:v <=>  [ ö | ä ] _ GrD: [ ä: | (%{front%}:) e | y ] (%{front%}:) %^WGStem: [%>| #:] ;
+         [ ö | ä ] _ [g:v|%{gv%}:] [ ä: | ö ] WV ; ! pöygätä pövvätäh (VepKar 2026-12-09)
+         ö _ [d:v|%{dv%}:] ö WT ; ! löydö lövvön (2026-12-09)
 !!€# täydy%^WGStem
 !!€0 tävvy0
 !! lʼöydiä:lʼövvä
 
 "u:v"
 !! **Rule: @RULENAME@**
-u:v <=> [ o | u ] _ d: [ a: | (%{back%}:) e | u ] (%{back%}:) %^WGStem: [%>| #:] ;
-        [ a | o ] _ g:v [ a: | o ] WV ; ! back pendant of pövvätä (2026-12-09)
-        [ a | o | u ] _ d:v [ a: | i | o | u ] WT ; ! haudu havvan, taudi tavvin, oudo ovvon, suudo suvvon (2026-12-09)
+u:v <=> [ o | u ] _ GrD: [ a: | (%{back%}:) e | u ] (%{back%}:) %^WGStem: [%>| #:] ;
+        [ a | o ] _ [g:v|%{gv%}:] [ a: | o ] WV ; ! back pendant of pövvätä (2026-12-09)
+        [ a | o | u ] _ [d:v|%{dv%}:] [ a: | i | o | u ] WT ; ! haudu havvan, taudi tavvin, oudo ovvon, suudo suvvon (2026-12-09)
 !! juodu+N+Pl+Ade
 !!€ juoda%{back%}%^RmVow%>i%^WGStem%>l
 !!€ juod000%>i0%>l
@@ -869,8 +879,8 @@ u:v <=> [ o | u ] _ d: [ a: | (%{back%}:) e | u ] (%{back%}:) %^WGStem: [%>| #:]
 "o:v Lengthening with Ut:vv weakening"
 !! **@RULENAME@**  
 !! ```
-o:v <=> u _ d: [ (%{back%}:) e | a: ] [(%{back%}:) (%^RmVow:) %> i | (%{back%}:)] %^WGStem:  ;
-        u _ d:v [ o | u ] WT ; ! muodo muvvon (2026-12-09)
+o:v <=> u _ GrD: [ (%{back%}:) e | a: ] [(%{back%}:) (%^RmVow:) %> i | (%{back%}:)] %^WGStem:  ;
+        u _ [d:v|%{dv%}:] [ o | u ] WT ; ! muodo muvvon (2026-12-09)
 !! ```
 
 ! vuozi:vuod
@@ -887,8 +897,8 @@ d:z <=> [Vow | r | n ] _ (HarmDummy:) %^D2Z:0 %> i ;
 ! vuozi:vuod+d%{uy%}, armas:armas+d%{uy%}
 "d:t in partitive"
 !! **@RULENAME@**  
-d:t <=> [ d: | h | :t | (HarmDummy:) [ s | z:s ] ] (HarmDummy:) ( %^KS2S:0 ) (%^WGStem:) %> _ ; ! ^WGStem: V-VV_03 weak slots, paistih
-         [Vow | r | n ] _ (HarmDummy:) %> [ d: %{uy%}: | t y | t u ] ;
+d:t <=> [ GrD: | h | :t | (HarmDummy:) [ s | z:s ] ] (HarmDummy:) ( %^KS2S:0 ) (%^WGStem:) %> _ ; ! ^WGStem: V-VV_03 weak slots, paistih
+         [Vow | r | n ] _ (HarmDummy:) %> [ GrD: %{uy%}: | t y | t u ] ;
 !!€# pagis%>d%{aä%}%^WGStemh
 !!€0 pa0is%>ta0h
 
@@ -1016,7 +1026,7 @@ k:0 <=> _ s (HarmDummy:) %^KS2S:0 ;
 "gToZero"
 !! **@RULENAME@**  aika: ajan
 g:0 <=>
-        [ Vow: - [ o | u ] ] _ i s (HarmDummy:) %> d: [ %{aä%}: %^WGStem: | i h ] ;
+        [ Vow: - [ o | u ] ] _ i s (HarmDummy:) %> GrD: [ %{aä%}: %^WGStem: | i h ] ;
         [ [ Vow - [ o | u | i ] ] | [ #: | Cns ] i ] _ (HarmDummy:) e: (HarmDummy:) %^WGStem:0 %> ; ! not after an i-diphthong: oigeta oijetah (g:j)
 !!€ väge%{front%}%^WGStem>n
 !!€ vä0i00%>n
