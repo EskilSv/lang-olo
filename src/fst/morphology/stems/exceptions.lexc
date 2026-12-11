@@ -3,7 +3,7 @@
 LEXICON Exceptions
 
 !! Special verbal forms
-kuolla+V+Act+PrfPrc:kuolli A_KONDII ;
+kuolla+V+Act+PrfPrc:kuolli%^NoGrad A_KONDII ;
 pidiä+V+Ind+Prs+ConNeg:pie K ;
 pidiä+V+Imprt+ScSg2:pie K ;
 ruadua+V+Ind+Prs+ScPl3:ruatah K ;
@@ -11,20 +11,20 @@ ruadua+V+Ind+Prs+ConNeg+ScPl3:ruatah K ;
 ruadua+V+Ind+Prt+ScPl3:ruattih K ;
 ruadua+V+Ind+Prt+ConNeg+ScPl3:ruattu K ;
 ruadua+V+Pss+PrfPrc:ruattu K ;
-ruadua+V+Pss+PrfPrc:ruattu A_HERY ;
+ruadua+V+Pss+PrfPrc:ruattu%^NoGrad A_HERY ;
 tiediä+V+Ind+Prs+ScPl3:tietäh K ;
 tiediä+V+Ind+Prs+ConNeg+ScPl3:tietäh K ;
 tiediä+V+Ind+Prt+ScPl3:tiettih K ;
 tiediä+V+Ind+Prt+ConNeg+ScPl3:tietty K ;
 tiediä+V+Pss+PrfPrc:tietty K ;
-tiediä+V+Pss+PrfPrc:tietty A_HERY ;
+tiediä+V+Pss+PrfPrc:tietty%^NoGrad A_HERY ;
 
 työndiä+V+Ind+Prs+ScPl3:työtäh K ;
 työndiä+V+Ind+Prs+ConNeg+ScPl3:työtäh K ;
 työndiä+V+Ind+Prt+ScPl3:työttih K ;
 työndiä+V+Ind+Prt+ConNeg+ScPl3:työtty K ;
 työndiä+V+Pss+PrfPrc:työtty K ;
-työndiä+V+Pss+PrfPrc:työtty A_HERY ;
+työndiä+V+Pss+PrfPrc:työtty%^NoGrad A_HERY ;
 
 
 !! ADJECTIVES 
