@@ -33,9 +33,6 @@ LEXICON D_HÄKKI !!≈ @CODE@ häkki:häkki
 !: ATTESTED-NOUN-STEM ; 
 	D_PADA-SG ;
 	D_HÄKKI-PL ;
-LEXICON N_HÄKKI-PL
-	:%{H%} D_HÄKKI-PL ;
-
 LEXICON N_PADA
 	:%{H%} D_PADA ;
 
@@ -47,12 +44,6 @@ LEXICON D_PADA !!≈ @CODE@ pada:pada
 !: ATTESTED-NOUN-STEM ; 
 	D_PADA-SG ;
 	D_PADA-PL ;
-LEXICON N_PADA-SG
-	:%{H%} D_PADA-SG ;
-
-LEXICON N_PADA-PL
-	:%{H%} D_PADA-PL ;
-
 LEXICON N_LUBA
 	:%{H%} D_LUBA ;
 
@@ -79,12 +70,6 @@ LEXICON D_IDY !!≈ @CODE@ idy:idy
         D_IDY-SG ;
         D_IDY-PL ;
 
-LEXICON N_IDY-SG
-	:%{H%} D_IDY-SG ;
-
-LEXICON N_IDY-PL
-	:%{H%} D_IDY-PL ;
-
 LEXICON N_KYNDÖ
 	:%{H%} D_KYNDÖ ;
 
@@ -95,12 +80,6 @@ LEXICON D_KYNDÖ !!≈ @CODE@ kyndö:kyndö
 	 D_KYNDÖ-SG ;
 	 D_KYNDÖ-PL ;
 
-LEXICON N_KYNDÖ-SG
-	:%{H%} D_KYNDÖ-SG ;
-
-LEXICON N_KYNDÖ-PL
-	:%{H%} D_KYNDÖ-PL ;
-
 LEXICON N_JOGI
 	:%{H%} D_JOGI ;
 
@@ -110,12 +89,6 @@ LEXICON D_JOGI  !!≈ @CODE@ jogi:jog
 !:i ATTESTED-NOUN-STEM ;
  D_JOGI-SG ;
  D_JOGI-PL ;
-
-LEXICON N_JOGI-SG
-	:%{H%} D_JOGI-SG ;
-
-LEXICON N_JOGI-PL
-	:%{H%} D_JOGI-PL ;
 
 LEXICON N_TUATTO
 	:%{H%} D_TUATTO ;
@@ -137,12 +110,6 @@ LEXICON D_AKKU !!≈ @CODE@ akku:akka
  D_AKKU-SG ;
  D_AKKU-PL ;
 
-LEXICON N_AKKU-SG
-	:%{H%} D_AKKU-SG ;
-
-LEXICON N_AKKU-PL
-	:%{H%} D_AKKU-PL ;
-
 LEXICON D_AKKU-PL
 	D_AKKU-PL-BASE ;
 ! Alternative plural (+Use/NG), as Finnish omenia/omenoita: text has both types for some words of the class
@@ -160,12 +127,6 @@ LEXICON D_MÄRGY !!≈ @CODE@ märgy:märgä
 !:%^A2U ATTESTED-NOUN-STEM ;
  D_MÄRGY-SG ;
  D_MÄRGY-PL ;
-
-LEXICON N_MÄRGY-SG
-	:%{H%} D_MÄRGY-SG ;
-
-LEXICON N_MÄRGY-PL
-	:%{H%} D_MÄRGY-PL ;
 
 LEXICON N_YLE-SG
 	:%{H%} D_YLE-SG ;
@@ -206,12 +167,6 @@ LEXICON D_JÄNÖI !!≈ @CODE@ jänöi:jänöi
 !: ATTESTED-NOUN-STEM ;
         :%^NoGrad D_JÄNÖI-SG ;
         :%^NoGrad D_JÄNÖI-PL ;
-LEXICON N_JÄNÖI-SG
-	:%{H%} D_JÄNÖI-SG ;
-
-LEXICON N_JÄNÖI-PL
-	:%{H%} D_JÄNÖI-PL ;
-
 LEXICON D_JÄNÖI-PL
 	:%^NoGrad D_REBOI-PL ;
 
@@ -233,12 +188,6 @@ LEXICON D_LIBEI !!≈ @CODE@ libei:libe
 !:i ATTESTED-NOUN-STEM ;
         :%^NoGrad D_LIBEI-SG ;
         :%^NoGrad D_LIBEI-PL ;
-
-LEXICON N_LIBEI-SG
-	:%{H%} D_LIBEI-SG ;
-
-LEXICON N_LIBEI-PL
-	:%{H%} D_LIBEI-PL ;
 
 LEXICON N_PEZII
 	:%{H%} D_PEZII ;
@@ -291,12 +240,6 @@ LEXICON D_KIELI !!≈ @CODE@ kieli:kiel
  :%^NoGrad D_KIELI-SG ;
  :%^NoGrad D_KIELI-PL ;
 
-LEXICON N_KIELI-SG
-	:%{H%} D_KIELI-SG ;
-
-LEXICON N_KIELI-PL
-	:%{H%} D_KIELI-PL ;
-
 LEXICON N_LAPSI
 	:%{H%} D_LAPSI ;
 
@@ -317,12 +260,6 @@ LEXICON D_VEZI !!≈ @CODE@ vezi:ved
  D_VEZI-SG ;
  D_VEZI-PL ;
 
-LEXICON N_VEZI-SG
-	:%{H%} D_VEZI-SG ;
-
-LEXICON N_VEZI-PL
-	:%{H%} D_VEZI-PL ;
-
 LEXICON N_SUZI
 	:%{H%} D_SUZI ;
 
@@ -330,9 +267,6 @@ LEXICON D_SUZI !!≈ @CODE@ suzi:su
 !! suzi suzen suttu
  :%^NoGrad D_SUZI-SG ;
  :%^NoGrad D_LIYGILÄINE-PL ;
-
-LEXICON N_KARJAL-SG
-	:%{H%} D_KARJAL-SG ;
 
 LEXICON N_JÄGÄL
 	:%{H%} D_JÄGÄL ;
@@ -343,9 +277,6 @@ LEXICON D_JÄGÄL !!≈ @CODE@ jägäl:jägäl
 !: ATTESTED-NOUN-STEM ;
 	:%^NoGrad D_KARJAL-SG ;
 	:%^NoGrad D_JÄGÄL-PL ;
-LEXICON N_JÄGÄL-PL
-	:%{H%} D_JÄGÄL-PL ;
-
 LEXICON N_PIIRAI
 	:%{H%} D_PIIRAI ;
 
@@ -355,12 +286,6 @@ LEXICON D_PIIRAI !!≈ @CODE@ piirai:piira CHECK THIS
 !:i ATTESTED-NOUN-STEM ;
         :%^NoGrad D_PIIRAI-SG ;
         :%^NoGrad D_PIIRAI-PL ;
-
-LEXICON N_PIIRAI-SG
-	:%{H%} D_PIIRAI-SG ;
-
-LEXICON N_PIIRAI-PL
-	:%{H%} D_PIIRAI-PL ;
 
 LEXICON D_PIIRAI-PL
 	:%^NoGrad D_VERÄI-PL ;
@@ -392,12 +317,6 @@ LEXICON D_HUOLETOI !!≈ @CODE@ huoletoi: huolet
  :%^NoGrad D_HUOLETOI-SG ;
  :%^NoGrad D_HUOLETOI-PL ;
 
-LEXICON N_HUOLETOI-SG
-	:%{H%} D_HUOLETOI-SG ;
-
-LEXICON N_HUOLETOI-PL
-	:%{H%} D_HUOLETOI-PL ;
-
 LEXICON N_KEITIN
 	:%{H%} D_KEITIN ;
 
@@ -410,12 +329,6 @@ LEXICON D_KEITIN !!≈ @CODE@ keitin:keitti
 !:%^WGStem%>n ATTESTED-NOUN-STEM ;
  D_KEITIN-SG ;
  D_KEITIN-PL ;
-
-LEXICON N_KEITIN-SG
-	:%{H%} D_KEITIN-SG ;
-
-LEXICON N_KEITIN-PL
-	:%{H%} D_KEITIN-PL ;
 
 LEXICON D_KEITIN-PL
 	:%^NoGrad D_SAMMUTIN-PL ;
@@ -433,12 +346,6 @@ LEXICON D_TAIGIN !!≈ @CODE@ taigin:taigin
  :%^NoGrad D_TAIGIN-SG ;
  :%^NoGrad D_TAIGIN-PL ;
 
-LEXICON N_TAIGIN-SG
-	:%{H%} D_TAIGIN-SG ;
-
-LEXICON N_TAIGIN-PL
-	:%{H%} D_TAIGIN-PL ;
-
 LEXICON N_KARJALAINE
 @D.Num.Pl@+Cmp/Sh:@D.Num.Pl@%^NoGrads ATTESTED-NOUN-STEM ;
 	:%{H%} D_KARJALAINE ;
@@ -448,12 +355,6 @@ LEXICON D_KARJALAINE !!≈ @CODE@ karjalaine:karjala
 !! Harmony: Back
  :%^NoGrad D_KARJALAINE-SG ;
  :%^NoGrad D_KARJALAINE-PL ;
-
-LEXICON N_KARJALAINE-SG
-	:%{H%} D_KARJALAINE-SG ;
-
-LEXICON N_KARJALAINE-PL
-	:%{H%} D_KARJALAINE-PL ;
 
 LEXICON D_KARJALAINE-PL
 	:%^NoGrad D_LIYGILÄINE-PL ;
@@ -477,12 +378,6 @@ LEXICON D_TOINE !!≈ @CODE@ toine:to
 !+Cmp/Sh:s ATTESTED-NOUN-STEM ; Work needed
  :%^NoGrad D_TOINE-SG ;
  :%^NoGrad D_TOINE-PL ;
-
-LEXICON N_TOINE-SG
-	:%{H%} D_TOINE-SG ;
-
-LEXICON N_TOINE-PL
-	:%{H%} D_TOINE-PL ;
 
 LEXICON N_RUIS
 	:%{H%} D_RUIS ;
@@ -511,14 +406,8 @@ LEXICON D_ARTELI !!≈ @CODE@ arteli:arteli
 !:%{H%} ATTESTED-NOUN-STEM ;
 	:%^NoGrad D_ARTELI-SG ;
 	:%^NoGrad D_ARTELI-PL ;
-LEXICON N_ARTELI-SG
-	:%{H%} D_ARTELI-SG ;
-
 LEXICON D_ARTELI-SG
 	:%^NoGrad D_LEIRI-SG ;
-LEXICON N_ARTELI-PL
-	:%{H%} D_ARTELI-PL ;
-
 LEXICON D_ARTELI-PL
 	:%^NoGrad D_LEIRI-PL ;
 
@@ -532,14 +421,8 @@ LEXICON D_PUHTAHUS !!≈ @CODE@ puhtahus:puhtahu
 	:%^NoGrad D_PUHTAHUS-SG ;
         :%^NoGrad D_PUHTAHUS-PL ;
 	+Use/NG:ks D_ALUS ; ! -ukse- forms as in alus (puhtahuksen): text 162 tokens vs 2,460 for -uo-, VepKar 15 of 135 genitives
-LEXICON N_PUHTAHUS-SG
-	:%{H%} D_PUHTAHUS-SG ;
-
 LEXICON D_PUHTAHUS-SG
 	:%^NoGrad D_VÄHYS-SG ;
-LEXICON N_PUHTAHUS-PL
-	:%{H%} D_PUHTAHUS-PL ;
-
 LEXICON N_ALUS
 	:%{H%} D_ALUS ;
 
@@ -549,12 +432,6 @@ LEXICON D_ALUS !!≈ @CODE@ alus:aluks
 !:%^KS2S ATTESTED-NOUN-STEM ;
  :%^NoGrad D_ALUS-SG ;
  :%^NoGrad D_ALUS-PL ;
-
-LEXICON N_ALUS-SG
-	:%{H%} D_ALUS-SG ;
-
-LEXICON N_ALUS-PL
-	:%{H%} D_ALUS-PL ;
 
 LEXICON D_ALUS-PL !!≈ @CODE@ alus:aluks
 	:%^NoGrad D_ILVES-PL ;
@@ -586,12 +463,6 @@ LEXICON D_OLUT !!≈ @CODE@ olut:olu
 !:t ATTESTED-NOUN-STEM ;
  :%^NoGrad D_OLUT-SG ;
  :%^NoGrad D_OLUT-PL ;
-
-LEXICON N_OLUT-SG
-	:%{H%} D_OLUT-SG ;
-
-LEXICON N_OLUT-PL
-	:%{H%} D_OLUT-PL ;
 
 LEXICON D_OLUT-PL
 	:%^NoGrad D_PESSYH-PL ;
@@ -625,12 +496,6 @@ LEXICON D_ARMAS !!≈ @CODE@ armas:arma
 !:s ATTESTED-NOUN-STEM ;
     D_ARMAS-SG ;
     D_ARMAS-PL ;
-LEXICON N_ARMAS-SG
-	:%{H%} D_ARMAS-SG ;
-
-LEXICON N_ARMAS-PL
-	:%{H%} D_ARMAS-PL ;
-
 LEXICON D_ARMAS-PL
 	:%^NoGrad D_EVAES-PL ;
 
@@ -654,12 +519,6 @@ LEXICON D_PAREMBI !!≈ @CODE@ parembi:paremb
 !:i ATTESTED-NOUN-STEM ; Work needed
  D_PAREMBI-SG ;
  D_PAREMBI-PL ;
-
-LEXICON N_PAREMBI-SG
-	:%{H%} D_PAREMBI-SG ;
-
-LEXICON N_PAREMBI-PL
-	:%{H%} D_PAREMBI-PL ;
 
 LEXICON D_PAREMBI-PL
 	:%^NoGrad D_JÄGÄL-PL ;

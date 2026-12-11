@@ -42,65 +42,52 @@ LEXICON A-DEM_NÄMÄ !!≈ @CODE@ nämä:nämä
 
 !! ### ONE-SYLLABLE VOWEL-FINAL STEMS ENDING IN LONG VOWEL SEGMENT
 LEXICON A_KUU !!≈ @CODE@ kuu:kuu
-+Pos:%^NoGrad N_KUU ; ! was D_PII (2026-12-11: the noun declension)
+	+Pos:%^NoGrad%{H%} D_KUU ;
 
 LEXICON A_MUA !!≈ @CODE@ mua:maa
-:%^NoGrad N_KUU ; ! no +Pos: 254 proper names are filed here (Walkeapää), one adjective (refile list)
+	:%^NoGrad%{H%} D_KUU ; ! no +Pos: 254 proper names are filed here (Walkeapää), one adjective (refile list)
 
 LEXICON A_HYVÄ !!≈ @CODE@ hyvä:hyvä
 !! the comparatives and superlatives are supletive
-+Pos:%^NoGrad N_LUBA ; ! was D_OZA (2026-12-11: the noun declension)
+	+Pos:%^NoGrad%{H%} D_LUBA ;
 
 LEXICON A_OZA !!≈ @CODE@ oza:oza
-+Pos:%^NoGrad N_LUBA ; ! was D_OZA (2026-12-11: the noun declension)
-	+Comp:%^NoGrad%{H%}%^E1%>mb D_ENÄMBI ;
-	+Superl:%^NoGrad%{H%}%^RmVow%>i D_ENIN ;
+	+Pos:%^NoGrad%{H%} D_LUBA ;
+	:%^NoGrad%{H%} CMP_OZA ;
 
 LEXICON A_KALA !!≈ @CODE@ kala:kala
-+Pos:%^NoGrad N_PADA-SG ; ! was D_KALA (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_PADA-PL ; ! was D_KALA (2026-12-11: the noun declension)
-	+Comp:%^NoGrad%{H%}%^E1%>mb D_ENÄMBI ;
-	+Superl:%^NoGrad%{H%}%^RmVow%>i D_ENIN ;
+	+Pos:%^NoGrad%{H%} D_PADA ;
+	:%^NoGrad%{H%} CMP_OZA ;
 
 LEXICON A_HERY !!≈ @CODE@ hery:hery
-+Pos:%^NoGrad N_IDY-SG ; ! was D_KOIVU (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_IDY-PL ; ! was D_KOIVU (2026-12-11: the noun declension)
-	+Comp:%^NoGrad%{H%}%>mb D_ENÄMBI ;
-	+Superl:%^NoGrad%{H%}vi D_ENIN ;
+	+Pos:%^NoGrad%{H%} D_IDY ;
+	:%^NoGrad%{H%} CMP_HERY ;
 
 LEXICON A_IDY !!≈ @CODE@ idy:idy
-+Pos: N_IDY-SG ; ! was D_IDY (2026-12-11: the noun declension)
-+Pos: N_IDY-PL ; ! was D_IDY (2026-12-11: the noun declension)
-	+Comp:%{H%}%^WGStem%>mb D_ENÄMBI ;
-	+Superl:%{H%}vi D_ENIN ;
+	+Pos:%{H%} D_IDY ;
+	:%{H%} CMP_IDY ;
 
 LEXICON A_RUNO
 :%^NoGrad A_RUADO ; ! as A_RUADO without consonant gradation
 
 LEXICON A_RUADO
-+Pos: N_KYNDÖ-SG ; ! was D_KYNDÖ (2026-12-11: the noun declension)
-+Pos: N_KYNDÖ-PL ; ! was D_KYNDÖ (2026-12-11: the noun declension)
-	+Comp:%{H%}%>mb D_ENÄMBI ;
-	+Superl:%{H%}vi D_ENIN ;
+	+Pos:%{H%} D_KYNDÖ ;
+	:%{H%} CMP_HERY ;
 
 !LEXICON A_PAPPI !!≈ @CODE@ pappi:pappi
 !:%{H%} D_HÄKKI ;
 
 LEXICON A_HÄKKI !!≈ @CODE@ häkki:häkki
-+Pos: N_PADA-SG ; ! was D_HÄKKI (2026-12-11: the noun declension)
-+Pos: N_HÄKKI-PL ; ! was D_HÄKKI (2026-12-11: the noun declension)
+	+Pos:%{H%} D_HÄKKI ;
 
 LEXICON A_ARTELI !!≈ @CODE@ 
-+Pos:%^NoGrad N_ARTELI-SG ; ! was D_LEIRI (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_ARTELI-PL ; ! was D_LEIRI (2026-12-11: the noun declension)
+	+Pos:%^NoGrad%{H%} D_ARTELI ;
 !LEXICON A_LEIRI !!≈ @CODE@ 
 !:%{H%}     D_LEIRI ;
 
 LEXICON A_ALUS !!≈ @CODE@ alus:aluks
-+Pos:%^NoGrad N_ALUS-SG ; ! was D_ILVES (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_ALUS-PL ; ! was D_ILVES (2026-12-11: the noun declension)
-	+Comp:%^NoGrad%{H%}e%>mb D_ENÄMBI ;
-	+Superl:%^NoGrad%{H%}i D_ENIN ;
+	+Pos:%^NoGrad%{H%} D_ALUS ;
+	:%^NoGrad%{H%} CMP_ALUS ;
 
 !LEXICON A_SUALIŠ !!≈ @CODE@ suališ:suali
 !:%{H%}	 NMN_SUALIŠ ;
@@ -110,45 +97,37 @@ LEXICON A_KUURNIS !!≈ @CODE@ kuurnis:kuurne
 	+Pos:%^NoGrad%{H%} D_KUURNIS ;
 
 LEXICON A_PUHTAHUS !!≈ @CODE@ puhtahus:puhtahu
-+Pos:%^NoGrad N_PUHTAHUS-SG ; ! was D_VÄHYS (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_PUHTAHUS-PL ; ! was D_VÄHYS (2026-12-11: the noun declension)
+	+Pos:%^NoGrad%{H%} D_PUHTAHUS-SG ;
+	+Pos:%^NoGrad%{H%} D_PUHTAHUS-PL ;
 !LEXICON A_VÄHYS !!≈ @CODE@ vähys:vähy
 !:%{H%}	D_VÄHYS ;
 
 LEXICON A_OLUT !!≈ @CODE@ olut:olu
-+Pos:%^NoGrad N_OLUT-SG ; ! was D_OLUT-BASE (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_OLUT-PL ; ! was D_OLUT-BASE (2026-12-11: the noun declension)
+	+Pos:%^NoGrad%{H%} D_OLUT ;
 
 !! ### TWO-SYLLABLE VOWEL-FINAL STEM WITH UNIQUE +Nom+Sg VOWEL
 LEXICON A_MUARJU !!≈ @CODE@ muarju:muarja
 :%^NoGrad A_AKKU ; ! as A_AKKU without consonant gradation
 
 LEXICON A_AKKU !!≈ @CODE@ akku:akka
-+Pos: N_AKKU-SG ; ! was D_AKKU-BASE (2026-12-11: the noun declension)
-+Pos: N_AKKU-PL ; ! was D_AKKU-BASE (2026-12-11: the noun declension)
-	+Comp:%{H%}%^E1%>mb D_ENÄMBI ;
-	+Superl:%{H%}%^RmVow%>i D_ENIN ;
+	+Pos:%{H%} D_AKKU ;
+	:%{H%} CMP_OZA ;
 
 LEXICON A_KOIRU
-+Pos:%^NoGrad N_MÄRGY-SG ; ! was D_KOIRU (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_MÄRGY-PL ; ! was D_KOIRU (2026-12-11: the noun declension)
-	+Comp:%^NoGrad%{H%}%^E1%>mb D_ENÄMBI ;
-	+Superl:%^NoGrad%{H%}%^RmVow%>i D_ENIN ;
+	+Pos:%^NoGrad%{H%} D_MÄRGY ;
+	:%^NoGrad%{H%} CMP_OZA ;
 
 
 LEXICON A_VALGEI !!≈ @CODE@ valgei:valge
-+Pos:%^NoGrad N_LIBEI-SG ; ! was D_VALGEI (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_LIBEI-PL ; ! was D_VALGEI (2026-12-11: the noun declension)
-	+Comp:%^NoGrad%{H%}%>emb D_ENÄMBI ;
-	+Superl:%^NoGrad%{H%}vi D_ENIN ;
+	+Pos:%^NoGrad%{H%} D_LIBEI ;
+	:%^NoGrad%{H%} CMP_VALGEI ;
 
 LEXICON A_RAHMANNOI !!≈ @CODE@ rahmannoi:rahmannoi
-+Pos:%^NoGrad%{H%} N_JÄNÖI-SG ;
-+Pos:%^NoGrad%{H%} N_JÄNÖI-PL ;
+	+Pos:%^NoGrad%{H%}%{H%} D_JÄNÖI ;
 
 
 LEXICON A_HARDIE
- A_KUU ; ! identical to A_KUU (2026-12-11) ! was D_HARDIE (2026-12-11: the noun declension)
+ A_KUU ; ! identical to A_KUU (2026-12-11)
 
 LEXICON A_OSTAI
 	+Pos:%^NoGrad%{H%}%>%{ijPRC%} D_OSTAI ;
@@ -160,8 +139,7 @@ LEXICON A_PEZII
 	+Pos:%^NoGrad%{H%}%>%{ijPRC%} D_PEZII-BASE ;
 
 LEXICON A_KONDII
-+Pos:%^NoGrad N_LIBEI-SG ; ! was D_KONDII (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_LIBEI-PL ; ! was D_KONDII (2026-12-11: the noun declension)
+	+Pos:%^NoGrad%{H%} D_LIBEI ;
 !LEXICON A_STIPENDII
 !:%{H%} D_KONDII ;
 
@@ -173,42 +151,34 @@ LEXICON A_KESTÄY !!≈ @CODE@ kestäy:kestä
 
 !! ### THREE-SYLLABLE VOWEL-FINAL STEMS
 LEXICON A_PAREMBI !!≈ @CODE@ parembi:paremb
-+Pos:%^NoGrad N_PAREMBI-SG ; ! was D_ENÄMBI (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_PAREMBI-PL ; ! was D_ENÄMBI (2026-12-11: the noun declension)
-+Der/MWN:%^NoGrad%{H%} N_PAREMBI ;
+	+Pos:%^NoGrad%{H%} D_PAREMBI ;
+	+Der/MWN:%^NoGrad%{H%}%{H%} D_PAREMBI ;
 !+N:%{aä%} Adj-NB-i ; !2012-09-27 unknown -loi vs -i
 
 LEXICON A_HUOLETOI !!≈ @CODE@ huoletoi:huolet
 :%{H%} A_HUOLETOI/JIÄTÖI ;
 LEXICON A_HUOLETOI/JIÄTÖI !!≈ @CODE@ huoletoi:huolet
 	+Der/Us+N:t%{oö%}m%{uy%} D_VÄHYS ;
-+Pos: N_HUOLETOI-SG ; ! was D_JIÄTÖI (2026-12-11: the noun declension)
-+Pos: N_HUOLETOI-PL ; ! was D_JIÄTÖI (2026-12-11: the noun declension)
-+Der/MWN: N_HUOLETOI ; 
+	+Pos:%{H%} D_JIÄTÖI ;
+	+Der/MWN:%{H%} D_HUOLETOI ;
 +Der/MWN+N:t%{oö%}m%{aä%} Adj-NB-i ; !2012-09-27 unknown -loi vs -i
-	+Comp:t%{oö%}memb D_ENÄMBI ;
-	+Superl:t%{oö%}mi D_ENIN ;
+	CMP_HUOLETOI ;
 
 LEXICON A_KARJALAINE !!≈ @CODE@ karjalaine:karjala
-+Der/Us:%^NoGrad%{H%}z%{uy%} N_PUHTAHUS ;
-+Pos:%^NoGrad N_KARJALAINE-SG ; ! was D_LIYGILÄINE (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_KARJALAINE-PL ; ! was D_LIYGILÄINE (2026-12-11: the noun declension)
-	+Comp:%^NoGrad%{H%}zemb D_ENÄMBI ;
-	+Superl:%^NoGrad%{H%}zi D_ENIN ;
+	+Der/Us:%^NoGrad%{H%}z%{uy%}%{H%} D_PUHTAHUS ;
+	+Pos:%^NoGrad%{H%} D_KARJALAINE ;
+	:%^NoGrad%{H%} CMP_KARJALAINE ;
 
 LEXICON A_KIELINE !!≈ @CODE@ kieline:kieli
 :%^NoGrad%{H%} A_NAINE/KIELINE_01 ;
 LEXICON A_NAINE/KIELINE_01 !!≈ @CODE@ kieline:kieli naine:nai
 	+Der/Us+N:z%{uy%} D_VÄHYS ;
-+Pos: N_KIELINE ; ! was D_NAINE (2026-12-11: the noun declension)
-	+Comp:zemb D_ENÄMBI ;
-	+Superl:zi D_ENIN ;
++Pos: N_KIELINE ;
+	CMP_KARJALAINE ;
 
 LEXICON A_TOINE !!≈ @CODE@ toine:to
-+Pos:%^NoGrad N_TOINE-SG ; ! was D_TOINE-BASE (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_TOINE-PL ; ! was D_TOINE-BASE (2026-12-11: the noun declension)
-	+Comp:%^NoGrad%{H%}izemb D_ENÄMBI ;
-	+Superl:%^NoGrad%{H%}izi D_ENIN ;
+	+Pos:%^NoGrad%{H%} D_TOINE ;
+	:%^NoGrad%{H%} CMP_TOINE ;
 LEXICON A_TOINE-PL !!≈ @CODE@ toine:to
 	+Pos:%^NoGrad%{H%} D_TOINE-PL ;
 
@@ -219,15 +189,12 @@ LEXICON A_TOINE-PL !!≈ @CODE@ toine:to
 !+Superl:%{H%}i D_ENIN        ;
 
 LEXICON A_MADAL !!≈ @CODE@ madal:madal
-+Der/Us:%^NoGrad%{H%}%{uy%} N_PUHTAHUS ;
-+Pos:%^NoGrad N_KARJAL-SG ; ! was D_MADAL (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_JÄGÄL-PL ; ! was D_MADAL (2026-12-11: the noun declension)
-	+Comp:%^NoGrad%{H%}emb D_ENÄMBI ;
-	+Superl:%^NoGrad%{H%}i D_ENIN ;
+	+Der/Us:%^NoGrad%{H%}%{uy%}%{H%} D_PUHTAHUS ;
+	+Pos:%^NoGrad%{H%} D_JÄGÄL ;
+	:%^NoGrad%{H%} CMP_MADAL ;
 
 LEXICON A_PIIRAI !!≈ @CODE@ piirai:piira 
-+Pos:%^NoGrad N_PIIRAI-SG ; ! was D_VERÄI (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_PIIRAI-PL ; ! was D_VERÄI (2026-12-11: the noun declension)
+	+Pos:%^NoGrad%{H%} D_PIIRAI ;
 !LEXICON A_VERÄI !!≈ @CODE@ veräi:verä 
 !:%{H%}	D_VERÄI   ;
 
@@ -238,22 +205,19 @@ LEXICON A_RAIŠ !!≈ @CODE@ raiš:ra
 !:%{H%}	D_TOVESTEH	;
 
 LEXICON A_PEREH !!≈ @CODE@ pereh:pereh
-+Pos:%^NoGrad N_HUIKEH ; ! was D_TOVESTEH (2026-12-11: the noun declension)
+	+Pos:%^NoGrad%{H%} D_HUIKEH ;
 
 LEXICON A_PESSYH !!≈ @CODE@ pessyh:pessy
 	+Pos:%^NoGrad%{H%} D_TULLUH ;
 
 LEXICON A_ARMAS !!≈ @CODE@ armas:arma
-+Pos: N_ARMAS-SG ; ! was D_EVAES (2026-12-11: the noun declension)
-+Pos: N_ARMAS-PL ; ! was D_EVAES (2026-12-11: the noun declension)
-	+Comp:%{H%}h%{aä%}mb D_ENÄMBI ;
-	+Superl:%{H%}hi D_ENIN ;
+	+Pos:%{H%} D_ARMAS ;
+	:%{H%} CMP_ARMAS ;
 
 LEXICON A_TUORES !!≈ @CODE@ tuores:tuore
 !!≈ * Yaml: **A-tuores**
 	+Pos:%{H%} D_TUORES ;
-	+Comp:%{H%}hemb D_ENÄMBI ;
-	+Superl:%{H%}hi D_ENIN ;
+	:%{H%} CMP_TUORES ;
 
 !LEXICON A_SUURIM !!≈ @CODE@ suurim:suurim
 !:%{H%}	NMN_SUURIM ;
@@ -262,20 +226,16 @@ LEXICON A_SUARI !!≈ @CODE@ suari:suar
 :%^NoGrad%{H%} A_SUARI/KIELI_01 ; ! +Pos is added there (it was doubled: suuri+A+Pos+Pos)
 
 LEXICON A_SUARI/KIELI_01 !!≈ @CODE@ suari:suar
-+Pos: N_KIELI-SG ; ! was D_SUARI-BASE (2026-12-11: the noun declension)
-+Pos: N_KIELI-PL ; ! was D_SUARI-BASE (2026-12-11: the noun declension)
-	+Comp:emb D_ENÄMBI ;
-	+Superl:i D_ENIN ;
+	+Pos:%{H%} D_KIELI-SG ;
+	+Pos:%{H%} D_KIELI-PL ;
+	CMP_MADAL ;
 
 LEXICON A_VUOZI !!≈ @CODE@ vuozi:vuod
-+Pos: N_VEZI-SG ; ! was D_VEZI (2026-12-11: the noun declension)
-+Pos: N_VEZI-PL ; ! was D_VEZI (2026-12-11: the noun declension)
-	+Comp:%{H%}%^WGStem%>emb D_ENÄMBI ;
-	+Superl:%{H%}%^WGStem%>i D_ENIN ;
+	+Pos:%{H%} D_VEZI ;
+	:%{H%} CMP_VUOZI ;
 
 LEXICON A_VEZI !!≈ @CODE@ vezi:ved
-+Pos: N_VEZI-SG ; ! was D_VEZI (2026-12-11: the noun declension)
-+Pos: N_VEZI-PL ; ! was D_VEZI (2026-12-11: the noun declension)
+	+Pos:%{H%} D_VEZI ;
 
 LEXICON A_NIMI !!≈ @CODE@ nimi:nim
 :%^NoGrad A_JÄLGI ; ! as A_JÄLGI without consonant gradation
@@ -283,10 +243,8 @@ LEXICON A_NIMI !!≈ @CODE@ nimi:nim
 LEXICON A_JÄLGI  !!≈ @CODE@ jälgi:jälg
 !! front vowel
 !! gradation Yes
-+Pos: N_JOGI-SG ; ! was D_JOGI (2026-12-11: the noun declension)
-+Pos: N_JOGI-PL ; ! was D_JOGI (2026-12-11: the noun declension)
-	+Comp:%{H%}emb D_ENÄMBI ;
-	+Superl:%{H%}i D_ENIN ;
+	+Pos:%{H%} D_JOGI ;
+	:%{H%} CMP_MADAL ;
 
 
 
@@ -299,19 +257,16 @@ LEXICON A_VAŽEN !!≈ @CODE@ važen:važe
 
 
 LEXICON A_LÄMMIN !!≈ @CODE@ lämmin:lämm
-+Pos:%^NoGrad N_LÄMMIN ; ! was D_LÄMMIN (2026-12-11: the noun declension)
+	+Pos:%^NoGrad%{H%} D_LÄMMIN ;
 
 LEXICON A_TAIGIN !!≈ @CODE@ taigin:taigin
-+Pos:%^NoGrad N_TAIGIN-SG ; ! was D_TAIGIN-BASE (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_TAIGIN-PL ; ! was D_TAIGIN-BASE (2026-12-11: the noun declension)
+	+Pos:%^NoGrad%{H%} D_TAIGIN ;
 
 LEXICON A_SALBOIN !!≈ @CODE@ salboin:salboi
-+Pos:%^NoGrad N_KEITIN-SG ; ! was D_SALBOIN (2026-12-11: the noun declension)
-+Pos:%^NoGrad N_KEITIN-PL ; ! was D_SALBOIN (2026-12-11: the noun declension)
+	+Pos:%^NoGrad%{H%} D_KEITIN ;
 
 LEXICON A_ENIN !!≈ @CODE@ enin:eni
-	+Pos:%^NoGrad%{H%} D_ENIN-SG ;
-	+Pos:%^NoGrad%{H%} D_ENIN-PL ;
+	+Pos:%^NoGrad%{H%} D_ENIN ;
 
 
 
@@ -351,3 +306,53 @@ LEXICON Adj-NB-01
 
 ! vim: set ft=xfst-lexc:
 
+
+!! ## Comparison: one lexicon per type (what comes before -mb- / -i-), named after its first class
+
+LEXICON CMP_OZA ! A_OZA A_KALA A_AKKU A_KOIRU
+	+Comp:%^E1%>mb D_ENÄMBI ;
+	+Superl:%^RmVow%>i D_ENIN ;
+
+LEXICON CMP_HERY ! A_HERY A_RUADO
+	+Comp:%>mb D_ENÄMBI ;
+	+Superl:vi D_ENIN ;
+
+LEXICON CMP_IDY ! A_IDY
+	+Comp:%^WGStem%>mb D_ENÄMBI ;
+	+Superl:vi D_ENIN ;
+
+LEXICON CMP_ALUS ! A_ALUS
+	+Comp:e%>mb D_ENÄMBI ;
+	+Superl:i D_ENIN ;
+
+LEXICON CMP_VALGEI ! A_VALGEI
+	+Comp:%>emb D_ENÄMBI ;
+	+Superl:vi D_ENIN ;
+
+LEXICON CMP_HUOLETOI ! A_HUOLETOI/JIÄTÖI
+	+Comp:t%{oö%}memb D_ENÄMBI ;
+	+Superl:t%{oö%}mi D_ENIN ;
+
+LEXICON CMP_KARJALAINE ! A_KARJALAINE A_NAINE/KIELINE_01
+	+Comp:zemb D_ENÄMBI ;
+	+Superl:zi D_ENIN ;
+
+LEXICON CMP_TOINE ! A_TOINE
+	+Comp:izemb D_ENÄMBI ;
+	+Superl:izi D_ENIN ;
+
+LEXICON CMP_MADAL ! A_MADAL A_SUARI/KIELI_01 A_JÄLGI
+	+Comp:emb D_ENÄMBI ;
+	+Superl:i D_ENIN ;
+
+LEXICON CMP_ARMAS ! A_ARMAS
+	+Comp:h%{aä%}mb D_ENÄMBI ;
+	+Superl:hi D_ENIN ;
+
+LEXICON CMP_TUORES ! A_TUORES
+	+Comp:hemb D_ENÄMBI ;
+	+Superl:hi D_ENIN ;
+
+LEXICON CMP_VUOZI ! A_VUOZI
+	+Comp:%^WGStem%>emb D_ENÄMBI ;
+	+Superl:%^WGStem%>i D_ENIN ;
