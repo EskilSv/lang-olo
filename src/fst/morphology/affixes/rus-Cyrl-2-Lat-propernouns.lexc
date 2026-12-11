@@ -10,39 +10,39 @@
 LEXICON PropNameMaleDer-J-0Evich
 	+Orth/Colloq+Sem/Patr-Mal:ič PROP_ABRAMOV ;
 	+Sem/Patr-Mal:jevič PROP_ABRAMOV ;
-	+Sem/Patr-Fem:jevna PROP_KALA ;
+	+Sem/Patr-Fem:jevna PROP_PADA ;
 :%>%{ijPRC%} PROP_OSTAI_MAL ;
 
 LEXICON PropNameMaleDer-IJ-Y0Evich
 	+Orth/Colloq+Sem/Patr-Mal:ʼič PROP_ABRAMOV ;
 	+Sem/Patr-Mal:ʼjevič PROP_ABRAMOV ;
-	+Sem/Patr-Fem:ʼjevna PROP_KALA ;
+	+Sem/Patr-Fem:ʼjevna PROP_PADA ;
 	+Sem/Mal:ii PROP_PAGIZII ;
 
 LEXICON PropNameMaleDer-IJ-I0Evich
 	+Orth/Colloq+Sem/Patr-Mal:ʼič PROP_ABRAMOV ;
 	+Sem/Patr-Mal:ijevič PROP_ABRAMOV ;
-	+Sem/Patr-Fem:ijevna PROP_KALA ;
+	+Sem/Patr-Fem:ijevna PROP_PADA ;
 	+Sem/Mal:ii PROP_PAGIZII ;
 
 LEXICON PropNameMaleDer-Y-0Evich
 	+Orth/Colloq+Sem/Patr-Mal:ič PROP_ABRAMOV ;
 	+Sem/Patr-Mal:jevič PROP_ABRAMOV ;
-	+Sem/Patr-Fem:jevna PROP_KALA ;
+	+Sem/Patr-Fem:jevna PROP_PADA ;
 	+Sem/Mal:ʼ PROP_ABRAMOV ;
 
 !! Vili:Vil
 LEXICON PropNameMaleDer-I-YEvich
 	+Orth/Colloq+Sem/Patr-Mal:ič PROP_ABRAMOV ;
 	+Sem/Patr-Mal:ʼjevič PROP_ABRAMOV ;
-	+Sem/Patr-Fem:ʼjevna PROP_KALA ;
+	+Sem/Patr-Fem:ʼjevna PROP_PADA ;
 	+Sem/Mal:i PROP_ABRAMOV ;
 
 
 LEXICON PropNameMaleDer-Ovich
 	+Orth/Colloq+Sem/Patr-Mal:šč PROP_ABRAMOV ;
 	+Sem/Patr-Mal:ovič PROP_ABRAMOV ;
-	+Sem/Patr-Fem:ovna PROP_KALA ;
+	+Sem/Patr-Fem:ovna PROP_PADA ;
 	+Sem/Mal:%{H%} PROP_ABRAMOV ;
 
 !!!!!!!!!!!!!!!!!!!!!!!!!!!
@@ -51,25 +51,25 @@ LEXICON PropNameMaleDer-Ovich
 !! Abdʼejev:Abdʼejev
 LEXICON Deriv-RUS-V_SURMAL
 	+Sem/Sur-Mal: PROP_ABRAMOV ;
-	+Sem/Sur-Fem:a PROP_KALA ;
+	+Sem/Sur-Fem:a PROP_PADA ;
 
 !! Bagrij:Bagr
 LEXICON Deriv-RUS-IJ_SURMAL
 	+Sem/Mal:ii PROP_PAGIZII ;
-	+Sem/Sur-Fem:jaja PROP_KALA ;
+	+Sem/Sur-Fem:jaja PROP_PADA ;
 
 !! Amorskij:Amorsk
 LEXICON Deriv-RUS-KIJ_SURMAL
 	+Sem/Mal:ii PROP_PAGIZII ;
-	+Sem/Sur-Fem:aja PROP_KALA ;
+	+Sem/Sur-Fem:aja PROP_PADA ;
 
 LEXICON Deriv-RUS-OJ_SURMAL
 :oj PROP_KAL_SURMAL ;
-	+Sem/Sur-Fem:aja PROP_KALA ;
+	+Sem/Sur-Fem:aja PROP_PADA ;
 
 LEXICON Deriv-RUS-HIJ_SURMAL
 :šʼ PROP_KAL_SURMAL ;
-	+Sem/Sur-Fem:aja PROP_KALA ;
+	+Sem/Sur-Fem:aja PROP_PADA ;
 
 LEXICON Deriv-RUS-AN_SURMAL
  Deriv-RUS-V_SURMAL ;
@@ -101,5 +101,5 @@ LEXICON CYRL-SIBILANT_SUR
  +Sem/Sur: PROP_ABRAMOV ;
 
 LEXICON CYRL-A_SUR
- +Sem/Sur: PROP_KALA ;
+ +Sem/Sur: PROP_PADA ;
 

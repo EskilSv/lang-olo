@@ -212,8 +212,8 @@ vazitakseh+V:vazita VR_  "olla varovainen, varoa, karttaa" ;
 
 !! PROPER NOUNS FROM LIVVI KARELIAN
 Iisussu+N:Iisus%{s0%}a N_AKKU "" ;
-Iivan+N:Iivan PROP_KARJAL "" ;
-Puavil+N:Puavil PROP_KARJAL "" ;
+Iivan+N:Iivan PROP_TAIGIN "" ;
+Puavil+N:Puavil PROP_TAIGIN "" ;
 
 
 !! Undentified Morph

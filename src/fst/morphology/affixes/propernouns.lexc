@@ -6,41 +6,60 @@
 
 !! ## Proper-noun wrappers: one per declension (meaning tags are on the entry line)
 
+LEXICON PROP_AKKU
+	:%{H%} D_AKKU ;
+
+LEXICON PROP_AKKU-PL
+	:%{H%} D_AKKU-PL ;
+
+LEXICON PROP_ALUS
+	:%{H%} D_ALUS ;
+
+LEXICON PROP_HUIKEH
+	:%{H%} D_HUIKEH ;
+
+LEXICON PROP_IDY
+	:%{H%} D_IDY ;
+
+LEXICON PROP_JOGI
+	:%{H%} D_JOGI ;
+
+LEXICON PROP_JÄNÖI
+	:%{H%} D_JÄNÖI ;
+
+LEXICON PROP_LIBEI
+	:%{H%} D_LIBEI ;
+
+LEXICON PROP_LUBA
+	:%{H%} D_LUBA ;
+
+LEXICON PROP_MÄRGY
+	:%{H%} D_MÄRGY ;
+
+LEXICON PROP_PADA
+	:%{H%} D_PADA ;
+
+LEXICON PROP_SUARI
+	:%{H%} D_SUARI ;
+
+LEXICON PROP_TAIGIN
+	:%{H%} D_TAIGIN ;
+
 LEXICON PROP_ABRAMOV
 	:%{H%} D_ABRAMOV ;
 
-LEXICON PROP_AKKU-BASE
-	:%{H%} D_AKKU-BASE ;
 
-LEXICON PROP_HANGI
-	:%{H%} D_HANGI ;
 
 LEXICON PROP_HÄKKI
 	:%{H%} D_HÄKKI ;
 
-LEXICON PROP_ILVES
-	:%{H%} D_ILVES ;
 
-LEXICON PROP_KALA
-	:%{H%} D_KALA ;
 
-LEXICON PROP_KARJAL
-	:%{H%} D_KARJAL ;
 
-LEXICON PROP_KNIIGU
-	:%{H%} D_KNIIGU ;
 
-LEXICON PROP_KNIIGU-PL
-	:%{H%} D_KNIIGU-PL ;
 
-LEXICON PROP_KOIRU
-	:%{H%} D_KOIRU ;
 
-LEXICON PROP_KOIVU
-	:%{H%} D_KOIVU ;
 
-LEXICON PROP_KONDII
-	:%{H%} D_KONDII ;
 
 LEXICON PROP_KYNDÖ
 	:%{H%} D_KYNDÖ ;
@@ -48,26 +67,14 @@ LEXICON PROP_KYNDÖ
 LEXICON PROP_OSTAI
 	:%{H%} D_OSTAI ;
 
-LEXICON PROP_OZA
-	:%{H%} D_OZA ;
 
 LEXICON PROP_PAGIZII
 	:%{H%} D_PAGIZII ;
 
-LEXICON PROP_REBOI
-	:%{H%} D_REBOI ;
 
-LEXICON PROP_RUNO
-	:%{H%} D_RUNO ;
 
-LEXICON PROP_SUARI-BASE
-	:%{H%} D_SUARI-BASE ;
 
-LEXICON PROP_TAIGIN-BASE
-	:%{H%} D_TAIGIN-BASE ;
 
-LEXICON PROP_TOVESTEH
-	:%{H%} D_TOVESTEH ;
 
 LEXICON PROP_TVER
 	:%{H%} D_TVER ;
@@ -84,23 +91,23 @@ LEXICON PROP_ !!≈ @CODE@
 !:%{H%} D_PII ;
 LEXICON PROP_OZA_FEM !!≈ @CODE@
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Fem: PROP_OZA ;
+	+Sem/Fem: PROP_LUBA ;
 +Sem/Fem: HUMAN-PROP-DERIVATION ;
 
 LEXICON PROP_RUS-IN_SUR
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Sur+Sem/Fem:a PROP_KALA ;
-	+Sem/Sur+Sem/Mal: PROP_TAIGIN-BASE ;
+	+Sem/Sur+Sem/Fem:a PROP_PADA ;
+	+Sem/Sur+Sem/Mal: PROP_TAIGIN ;
 
 LEXICON PROP_RUS-VIČ_PATR !! * @CODE@ Pavlovič:Pavlov
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Patr+Sem/Fem:na PROP_KALA ;
-	+Patr+Sem/Mal:ič PROP_TAIGIN-BASE ;
+	+Patr+Sem/Fem:na PROP_PADA ;
+	+Patr+Sem/Mal:ič PROP_TAIGIN ;
  PROP_RUS-V_SUR ; 
 
 LEXICON PROP_RUS-V_SUR
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Sur+Sem/Fem:a PROP_KALA ;
+	+Sem/Sur+Sem/Fem:a PROP_PADA ;
 	+Sem/Sur+Sem/Mal: PROP_ABRAMOV ;
 
 LEXICON HUMAN-PROP-DERIVATION
