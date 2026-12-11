@@ -5,42 +5,16 @@
 
 LEXICON V_NEWWORDS
 !! ADD VERBS BELOW!
-firnie+V:firni V_EČČIE "viskata|singota" ;
 fuknie+V:fukni V_EČČIE "tehdä nopeasti|hurauttaa|kulauttaa|hassata" ;
 !! These Below exist in xml but lack Finnish translation
-avvuo+V:avvuo V_PUNUO "" ;
 furskua+V:furska V_KANDUA "" ;
-heštiä+V:heštä V_KANDUA "" ;
-huuhkua+V:huuhka V_KANDUA "" ;
-kintuja+V:kintuja V_AHAVOIJA "" ;
 krapikoijakseh+V:krapikoi VR_EMÄNDÖIJÄ "" ;
-kuarata+V:kuara V_ALLATA "" ;
-kudvua+V:kudva V_KANDUA "" ;
-kuoluo+V:kuoluo V_PUNUO "" ;
-kypsiä+V:kypsä V_KANDUA "" ;
-manevuo+V:manevuo V_PEZEVYÖ "" ;
 perähtiäkseh+V:perähtä VR_KANDUA "" ;
-pompata+V:pompa V_ALLATA "" ;
 rauduakseh+V:raudua VR_KANDUA "" ;
-rohkendua+V:rohkenda V_LIIKUTTUA "" ;
-rouendua+V:rouen%{dn%}a V_KANDUA "" ;
-rounendua+V:rounenda V_LIIKUTTUA "" ;
-rovendua+V:rovenda V_LIIKUTTUA "" ;
-savendua+V:savenda V_LIIKUTTUA "" ;
 särjättiäkseh+V:särjättä VR_KANDUA "" ;
 yhteiskunnallistuo+V:yhteis#kunnallistu V_PUNUO "" ;
 šeikuija+V:šeikui V_SUVAIJA "" ;
-puhaldella+V:puhaldel V_EZITELLAE "" ;
-mukeldella+V:mukeldel V_EZITELLAE "" ;
-temmaldella+V:temmaldel V_EZITELLAE "" ;
-dezinfitsiiruija+V:dezinfitsiirui V_AHAVOIJA "" ;
-egzamenuija+V:egzamenui V_AHAVOIJA "" ;
-mačkutella+V:mačkut%{t0%}el V_EZITELLAE "" ;
 numeruija+V:numerui V_AHAVOIJA "" ;
-štrafuija+V:štrafui V_SUVAIJA "" ;
-strahuija+V:strahui V_SUVAIJA "" ;
-tsitiiruija+V:tsitiirui V_AHAVOIJA "" ;
-ymbärileikata+V:ymbärileik%{k0%}a V_ALLATA "" ;
 assimiliiruijakseh+V:assimiliirui VR_EMÄNDÖIJÄ "" ;
 assotsiiruijakseh+V:assotsiirui VR_EMÄNDÖIJÄ "" ;
 atkaloijakseh+V:atkaloi VR_EMÄNDÖIJÄ "" ;
