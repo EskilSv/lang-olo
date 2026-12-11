@@ -249,7 +249,7 @@ LEXICON N_KESTÄY-PL
 !! ### TWO-SYLLABLE VOWEL-FINAL STEMS WITH CONSONANT-FINAL PARTITIVE STEM
 LEXICON N_SUARI !!≈ @CODE@ suari:suar
 !! Harmony: Back
-:%^NoGrad%{H%} N_SUARI/KIELI_01 ;
+:%^NoGrad N_SUARI/KIELI_01 ; ! {H} comes in N_KIELI-SG / N_SUARI/KIELI-PL (twice gave riihdy; text riihty 83, riihdy 0)
 
 LEXICON N_SUARI/KIELI_01 !!≈ @CODE@ kieli:kiel
 !! Gradation No
