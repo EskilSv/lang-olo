@@ -673,6 +673,8 @@ E1   !!≈ * @CODE@
  @P.Rfl.ON@         !!≈ |  **@CODE@** | reflexive verb: set by the VR_ wrappers over the active classes
  @D.Rfl.ON@         !!≈ |  **@CODE@** | active-only endings of the shared verb blocks
  @R.Rfl.ON@         !!≈ |  **@CODE@** | reflexive endings of the shared verb blocks
+! gradation letters (plan step 3)
+%{k0%} %{t0%} %{p0%} %{č0%} %{s0%} %{dn%} %{dl%} %{dr%} %{gl%} %{gr%} %{bm%} %{bv%} %{dv%} %{dj%} %{d0%} %{gv%} %{gj%} %{g0%}
 !! 
 !! For languages that allow compounding, the following flag diacritics are needed
 !! to control position-based compounding restrictions for nominals. Their use is

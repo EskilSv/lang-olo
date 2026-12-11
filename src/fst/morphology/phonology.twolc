@@ -20,6 +20,26 @@ Y !!≈ **@CODE@**
 %{kg%}:k !!≈ **@CODE@** imperative -k-/-g- of consonant stems (IMPRT_GA): paiskua, noskua
 %{kg%}:g !!≈ **@CODE@** after l, n, r: tulgua, pangua, olgua
 
+! Gradation letters (2026-12-11): only weak ones reach twolc (gradation.regex makes the others strong)
+%{k0%}:0
+%{t0%}:0
+%{p0%}:0
+%{č0%}:0
+%{s0%}:0
+%{dn%}:n
+%{dl%}:l
+%{dr%}:r
+%{gl%}:l
+%{gr%}:r
+%{bm%}:m
+%{bv%}:v
+%{dv%}:v
+%{dj%}:j
+%{d0%}:0
+%{gv%}:v
+%{gj%}:j
+%{g0%}:0
+
 ! Note these two aoeInf and äöeInf are not is use, which I think is just as fine, as I see no rationale for it. TT.
  %{aoeInf%}:a	!!= @CODE@ Back vowel infinitive marker
  %{äöeInf%}:ä	!!= @CODE@ Front vowel infinitive marker
@@ -191,6 +211,7 @@ Vow = a o u ä ö y ü e i
       A O U Ä Ö Y Ü E I ;
 
 Cns = b c č d f g h j k l m n p r s ş š t v z ƶ ž %{kg%} 
+      %{k0%} %{t0%} %{p0%} %{č0%} %{s0%} %{dn%} %{dl%} %{dr%} %{gl%} %{gr%} %{bm%} %{bv%} %{dv%} %{dj%} %{d0%} %{gv%} %{gj%} %{g0%}
       B C Č D F G H J K L M N P R S Ş Š T V Z Ƶ Ž ;
 
 Letters = Vow Cns ;
