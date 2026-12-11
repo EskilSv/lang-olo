@@ -2679,7 +2679,7 @@ kodiurokku+N:kodi#urok%{k0%}a N_AKKU  "läksy" ;
 kodivägi+N:kodi#vä%{g0%} N_JOGI  "kotiväki (erit.aikuiset)" ;
 kodoi+N:kodoi%^NoGrad N_JÄNÖI  "kotitalo" ;
 kodoilu+N:kodoila%^NoGrad N_AKKU  "vaimon (t. kotivävyn) syntymäkoti" ;
-kodvaine+N:kodva%^NoGrad N_TOINE  "hetkinen" ;
+kodvaine+N:kodva N_KARJALAINE  "hetkinen" ;
 kodvu+N:kodva%^NoGrad N_MÄRGY  "hetki" ;
 kogeilupalaine+N:kogeilu#pala%^NoGrad N_KARJALAINE  "koekappale" ;
 kogomus+N:kogomuks%^NoGrad N_ALUS  "koostumus" ;
