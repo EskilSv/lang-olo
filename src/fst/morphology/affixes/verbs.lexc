@@ -128,7 +128,7 @@ LEXICON  V_PIDIÄ !!≈ * **@CODE@** pidiä:pidä
 LEXICON V_ALENDUA !!≈ * **@CODE@** alendua:alenda
 !! Harmony: Back
 ! = V1_A_LONG without gradation (alendan, alendannus; VepKar) (2026-12-09)
-:%^NoGrad%{H%} V1_A_LONG ;
+:%{H%} V1_A_LONG ;
 
 LEXICON V_LIIKUTTUA !!≈ * **@CODE@** liikuttua:liikutta
 !! Harmony: Back
@@ -421,7 +421,7 @@ LEXICON V_NÄHTÄ_01 !!≈ * **@CODE@** nähtä:nä
 
 :h GER_ten ;
 :h GER-TEMP_tes ;
-	+Act+PrsPrc:gev%{aäuyiØ%}%^NoGrad D_KOIRU ;
+	+Act+PrsPrc:gev%{aäuyiØ%} D_KOIRU ;
 
 !! polysyllable stem, ommella, kävellä, ulista, pölistä
 
@@ -995,7 +995,7 @@ LEXICON VBA_PASS
 +Act+Imprt+Pl3:%{aä%}hes K ;
 +Act+Imprt+ConNeg+Pl3:%{aä%}hes K ;
 +Pss+PrsPrc:%{aä%}v%{uy%} K ;
-	+Pss+PrsPrc:%{aä%}v%{aäuyiØ%}%^NoGrad D_KOIRU ;
+	+Pss+PrsPrc:%{aä%}v%{aäuyiØ%} D_KOIRU ;
 +Pss+PrfPrc:%{uy%} K ;
 +Pss+PrfPrc:%{uy%} A_IDY ;
 
@@ -2013,7 +2013,7 @@ LEXICON  ACT-PRSPRC_KANDAI
 
 LEXICON PSS-PRSPRC_DAvU
 +Pss+PrsPrc:%>d%{aä%}v%{uy%} K ;
-	+Pss+PrsPrc:%>d%{aä%}v%{aäuyiØ%}%^NoGrad D_KOIRU ;
+	+Pss+PrsPrc:%>d%{aä%}v%{aäuyiØ%} D_KOIRU ;
 
 LEXICON  PSS-PRSPRC_Davu
 +Pss+PrsPrc:%>davu K ;
@@ -2024,13 +2024,13 @@ LEXICON  PSS-PRSPRC_Dävy
 
 LEXICON  PSS-PRSPRC_tAvU
 +Pss+PrsPrc:%>t%{aä%}v%{uy%} K ;
-	+Pss+PrsPrc:%>t%{aä%}v%{aäuyiØ%}%^NoGrad D_KOIRU ;
+	+Pss+PrsPrc:%>t%{aä%}v%{aäuyiØ%} D_KOIRU ;
 LEXICON  PSS-PRSPRC_ttAvU
 +Pss+PrsPrc:%^WGStem%>t%{t0%}%{aä%}v%{uy%} K     ;
-	+Pss+PrsPrc:%^WGStem%>t%{t0%}%{aä%}v%{aäuyiØ%}%^NoGrad D_KOIRU ;
+	+Pss+PrsPrc:%^WGStem%>t%{t0%}%{aä%}v%{aäuyiØ%} D_KOIRU ;
 LEXICON  PSS-PRSPRC_EttAvU
 +Pss+PrsPrc:%^WGStem%^E1%>t%{t0%}%{aä%}v%{uy%} K	;
-	+Pss+PrsPrc:%^WGStem%^E1%>t%{t0%}%{aä%}v%{aäuyiØ%}%^NoGrad D_KOIRU ;
+	+Pss+PrsPrc:%^WGStem%^E1%>t%{t0%}%{aä%}v%{aäuyiØ%} D_KOIRU ;
 LEXICON ACT-PRFPRC_nUH
 +Act+PrfPrc:%>%{lnrs%}%{uy%}h K ;
 +Act+PrfPrc+Err/Orth:%>%{lnrs%}%{uy%}t K ;

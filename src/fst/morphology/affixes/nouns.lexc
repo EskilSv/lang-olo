@@ -21,8 +21,8 @@ LEXICON D_KUU !!≈ @CODE@ kuu:kuu
 !! Gradation: No
 !! Harmony: Back
 !:%{H%} ATTESTED-NOUN-STEM ; 
- :%^NoGrad D_JÄNÖI-SG ;
- :%^NoGrad D_HERY-PL ;
+ : D_JÄNÖI-SG ;
+ : D_HERY-PL ;
 LEXICON N_HÄKKI
 	:%{H%} D_HÄKKI ;
 
@@ -56,7 +56,7 @@ LEXICON N-HUM_KALA
 	+Sem/Hum: D_KALA ;
 
 LEXICON D_HERY-PL
-	:%^NoGrad D_IDY-PL ; ! as N_IDY-PL without consonant gradation
+	: D_IDY-PL ; ! as N_IDY-PL without consonant gradation
 
 LEXICON N_IDY
 	:%{H%} D_IDY ;
@@ -151,12 +151,12 @@ LEXICON D_LATE !!≈ @CODE@ late:latt
 !! (late, latettu), every other form is the strong stem + ie, inflected like lattie in N_KUU
 !! (lattien, lattiet, lattieloi; VepKar and text: lattien 18, lattieloi 7, aihien, pärien, pärielöi).
 	D_LATE-SG ;
-	:ie%^NoGrad D_HERY-PL ;
+	:ie D_HERY-PL ;
 LEXICON D_LATE-SG
 	:e%^WGStem SGNOMSUF ;
 	:e%^WGStem SGPARSUF_ttU ;
-	:ie%^NoGrad SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-	@D.Num.Pl@+Sg:@D.Num.Pl@ie%^NoGrad OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+	:ie SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
+	@D.Num.Pl@+Sg:@D.Num.Pl@ie OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON N_JÄNÖI
 	:%{H%} D_JÄNÖI ;
@@ -165,10 +165,10 @@ LEXICON D_JÄNÖI !!≈ @CODE@ jänöi:jänöi
 !! Gradation No
 !! Harmony: Back
 !: ATTESTED-NOUN-STEM ;
-        :%^NoGrad D_JÄNÖI-SG ;
-        :%^NoGrad D_JÄNÖI-PL ;
+        : D_JÄNÖI-SG ;
+        : D_JÄNÖI-PL ;
 LEXICON D_JÄNÖI-PL
-	:%^NoGrad D_REBOI-PL ;
+	: D_REBOI-PL ;
 
 LEXICON N_PÖČÖI
 	:%{H%} D_PÖČÖI ;
@@ -186,8 +186,8 @@ LEXICON D_LIBEI !!≈ @CODE@ libei:libe
 !! Gradation NA
 !! Harmony: Back
 !:i ATTESTED-NOUN-STEM ;
-        :%^NoGrad D_LIBEI-SG ;
-        :%^NoGrad D_LIBEI-PL ;
+        : D_LIBEI-SG ;
+        : D_LIBEI-PL ;
 
 LEXICON N_PEZII
 	:%{H%} D_PEZII ;
@@ -196,8 +196,8 @@ LEXICON D_PEZII !!≈ @CODE@ pezii:pezi
 !! Gradation NA
 !! Harmony: Front
 !:i ATTESTED-NOUN-STEM ;
-        :%^NoGrad D_PEZII-SG ;
-        :%^NoGrad D_PAGIZII-PL ;
+        : D_PEZII-SG ;
+        : D_PAGIZII-PL ;
 
 LEXICON D_PEZII-SG
 	:%>%{ijPRC%} D_ABRAMOV-SG ;
@@ -209,8 +209,8 @@ LEXICON D_KESTÄY !!≈ @CODE@ kestäy:kestä
 !! Gradation NA
 !! Harmony: Front
 !:y ATTESTED-NOUN-STEM ;
-        :%^NoGrad D_KESTÄY-SG ;
-        :%^NoGrad D_KESTÄY-PL ;
+        : D_KESTÄY-SG ;
+        : D_KESTÄY-PL ;
 
 LEXICON D_KESTÄY-SG
 	:%> D_KESTÄY-SG-BASE ;
@@ -224,7 +224,7 @@ LEXICON N_SUARI
 
 LEXICON D_SUARI !!≈ @CODE@ suari:suar
 !! Harmony: Back
-	:%^NoGrad D_SUARI-BASE ; ! {H} comes in N_KIELI-SG / N_SUARI/KIELI-PL (twice gave riihdy; text riihty 83, riihdy 0)
+	: D_SUARI-BASE ; ! {H} comes in N_KIELI-SG / N_SUARI/KIELI-PL (twice gave riihdy; text riihty 83, riihdy 0)
 
 LEXICON D_SUARI-BASE !!≈ @CODE@ kieli:kiel
 !! Gradation No
@@ -237,8 +237,8 @@ LEXICON N_KIELI
 
 LEXICON D_KIELI !!≈ @CODE@ kieli:kiel
 !! Harmony: Front
- :%^NoGrad D_KIELI-SG ;
- :%^NoGrad D_KIELI-PL ;
+ : D_KIELI-SG ;
+ : D_KIELI-PL ;
 
 LEXICON N_LAPSI
 	:%{H%} D_LAPSI ;
@@ -247,8 +247,8 @@ LEXICON D_LAPSI !!≈ @CODE@ lapsi:laps lapsi:laps
 !! Gradation NA
 !! Harmony: Back
 !:i ATTESTED-NOUN-STEM ;
-        :%^NoGrad D_LAPSI-SG ;
-        :%^NoGrad D_ALUS-PL ;
+        : D_LAPSI-SG ;
+        : D_ALUS-PL ;
 
 LEXICON N_VEZI
 	:%{H%} D_VEZI ;
@@ -265,8 +265,8 @@ LEXICON N_SUZI
 
 LEXICON D_SUZI !!≈ @CODE@ suzi:su
 !! suzi suzen suttu
- :%^NoGrad D_SUZI-SG ;
- :%^NoGrad D_LIYGILÄINE-PL ;
+ : D_SUZI-SG ;
+ : D_LIYGILÄINE-PL ;
 
 LEXICON N_JÄGÄL
 	:%{H%} D_JÄGÄL ;
@@ -275,8 +275,8 @@ LEXICON D_JÄGÄL !!≈ @CODE@ jägäl:jägäl
 !! Gradation No
 !! Harmony: Back
 !: ATTESTED-NOUN-STEM ;
-	:%^NoGrad D_KARJAL-SG ;
-	:%^NoGrad D_JÄGÄL-PL ;
+	: D_KARJAL-SG ;
+	: D_JÄGÄL-PL ;
 LEXICON N_PIIRAI
 	:%{H%} D_PIIRAI ;
 
@@ -284,14 +284,14 @@ LEXICON D_PIIRAI !!≈ @CODE@ piirai:piira CHECK THIS
 !! Gradation NA
 !! Harmony: Back
 !:i ATTESTED-NOUN-STEM ;
-        :%^NoGrad D_PIIRAI-SG ;
-        :%^NoGrad D_PIIRAI-PL ;
+        : D_PIIRAI-SG ;
+        : D_PIIRAI-PL ;
 
 LEXICON D_PIIRAI-PL
-	:%^NoGrad D_VERÄI-PL ;
+	: D_VERÄI-PL ;
 
 LEXICON D_KANDAI-PL
-	:%^NoGrad D_KANDAI-PL-BASE ;
+	: D_KANDAI-PL-BASE ;
 
 LEXICON N_AVUAJU
 	:%{H%} D_AVUAJU ;
@@ -301,11 +301,11 @@ LEXICON  D_AVUAJU !!≈ @CODE@ kuvuaju:kuvua
 !! Harmony: Back
 !! Agent noun in -ju: inflects as N_KANDAI (kuvuaju/kuvuai, kuvuajan, kuvuajua, kuvuajat, kuvuajien, kuvuajii;
 !! Pyöli, Livvinkarjalan kielioppi p. 129). Stem without -ja.
- :%^NoGrad D_KANDAI-SG ;
- :%^NoGrad D_KANDAI-PL ;
+ : D_KANDAI-SG ;
+ : D_KANDAI-PL ;
 
 LEXICON D_PAGIZII-PL !!≈ @CODE@ 
-	:%^NoGrad%>%{ijPRC%} D_PAGIZII-PL-BASE ;
+	:%>%{ijPRC%} D_PAGIZII-PL-BASE ;
 
 LEXICON N_HUOLETOI
 	:%{H%} D_HUOLETOI ;
@@ -314,8 +314,8 @@ LEXICON D_HUOLETOI !!≈ @CODE@ huoletoi: huolet
 !! Gradation Yes
 !! Harmony: Back
 !:%^A2U ATTESTED-NOUN-STEM ; Work needed
- :%^NoGrad D_HUOLETOI-SG ;
- :%^NoGrad D_HUOLETOI-PL ;
+ : D_HUOLETOI-SG ;
+ : D_HUOLETOI-PL ;
 
 LEXICON N_KEITIN
 	:%{H%} D_KEITIN ;
@@ -331,7 +331,7 @@ LEXICON D_KEITIN !!≈ @CODE@ keitin:keitti
  D_KEITIN-PL ;
 
 LEXICON D_KEITIN-PL
-	:%^NoGrad D_SAMMUTIN-PL ;
+	: D_SAMMUTIN-PL ;
 
 LEXICON N_LÄMMIN
 	:%{H%} D_LÄMMIN ;
@@ -343,31 +343,31 @@ LEXICON D_TAIGIN !!≈ @CODE@ taigin:taigin
 !! Gradation No
 !! Harmony: Back
 !: ATTESTED-NOUN-STEM ;
- :%^NoGrad D_TAIGIN-SG ;
- :%^NoGrad D_TAIGIN-PL ;
+ : D_TAIGIN-SG ;
+ : D_TAIGIN-PL ;
 
 LEXICON N_KARJALAINE
-@D.Num.Pl@+Cmp/Sh:@D.Num.Pl@%^NoGrads ATTESTED-NOUN-STEM ;
+@D.Num.Pl@+Cmp/Sh:@D.Num.Pl@s ATTESTED-NOUN-STEM ;
 	:%{H%} D_KARJALAINE ;
 
 LEXICON D_KARJALAINE !!≈ @CODE@ karjalaine:karjala
 !! Gradation NA
 !! Harmony: Back
- :%^NoGrad D_KARJALAINE-SG ;
- :%^NoGrad D_KARJALAINE-PL ;
+ : D_KARJALAINE-SG ;
+ : D_KARJALAINE-PL ;
 
 LEXICON D_KARJALAINE-PL
-	:%^NoGrad D_LIYGILÄINE-PL ;
+	: D_LIYGILÄINE-PL ;
 
 LEXICON N_KIELINE
-@D.Num.Pl@+Cmp/Sh:@D.Num.Pl@%^NoGrads ATTESTED-NOUN-STEM ;
+@D.Num.Pl@+Cmp/Sh:@D.Num.Pl@s ATTESTED-NOUN-STEM ;
 	:%{H%} D_KIELINE ;
 
 LEXICON D_KIELINE !!≈ @CODE@ kieline:kieli
 !! Gradation NA
 !! Harmony: Front
- :%^NoGrad D_KIELINE-SG ;
- :%^NoGrad D_KARJALAINE-PL ;
+ : D_KIELINE-SG ;
+ : D_KARJALAINE-PL ;
 
 LEXICON N_TOINE
 	:%{H%} D_TOINE ;
@@ -376,16 +376,16 @@ LEXICON D_TOINE !!≈ @CODE@ toine:to
 !! Gradation NA
 !! Harmony: Back
 !+Cmp/Sh:s ATTESTED-NOUN-STEM ; Work needed
- :%^NoGrad D_TOINE-SG ;
- :%^NoGrad D_TOINE-PL ;
+ : D_TOINE-SG ;
+ : D_TOINE-PL ;
 
 LEXICON N_RUIS
 	:%{H%} D_RUIS ;
 
 LEXICON D_RUIS !!≈ @CODE@ ruis:ru
 !! ruis rugehen ruistu, rais ragehen raistu (VepKar; text ruistu 31, rugehen 13)
-	:%^NoGrad D_RUIS-SG ;
-	:%^NoGrad D_RAIŠ-PL ;
+	: D_RUIS-SG ;
+	: D_RAIŠ-PL ;
 
 
 LEXICON N_HUIKEH
@@ -418,11 +418,11 @@ LEXICON D_PUHTAHUS !!≈ @CODE@ puhtahus:puhtahu
 !! Harmony: Back
 !! Gradation NA
 !:%{H%}%>s ATTESTED-NOUN-STEM ;
-	:%^NoGrad D_PUHTAHUS-SG ;
-        :%^NoGrad D_PUHTAHUS-PL ;
+	: D_PUHTAHUS-SG ;
+        : D_PUHTAHUS-PL ;
 	+Use/NG:ks D_ALUS ; ! -ukse- forms as in alus (puhtahuksen): text 162 tokens vs 2,460 for -uo-, VepKar 15 of 135 genitives
 LEXICON D_PUHTAHUS-SG
-	:%^NoGrad D_VÄHYS-SG ;
+	: D_VÄHYS-SG ;
 LEXICON N_ALUS
 	:%{H%} D_ALUS ;
 
@@ -430,11 +430,11 @@ LEXICON D_ALUS !!≈ @CODE@ alus:aluks
 !! Gradation No
 !! Harmony: Back
 !:%^KS2S ATTESTED-NOUN-STEM ;
- :%^NoGrad D_ALUS-SG ;
- :%^NoGrad D_ALUS-PL ;
+ : D_ALUS-SG ;
+ : D_ALUS-PL ;
 
 LEXICON D_ALUS-PL !!≈ @CODE@ alus:aluks
-	:%^NoGrad D_ILVES-PL ;
+	: D_ILVES-PL ;
 
 LEXICON N_MIES
 	:%{H%} D_MIES ;
@@ -443,16 +443,16 @@ LEXICON D_MIES !!≈ @CODE@ mies:mie
 !! Gradation No
 !! Harmony: Front
 !:s ATTESTED-NOUN-STEM ;
- :%^NoGrad D_MIES-SG ;
- :%^NoGrad D_MIES-PL ;
+ : D_MIES-SG ;
+ : D_MIES-PL ;
 
 LEXICON N_SUALIS
 	:%{H%} D_SUALIS ;
 
 LEXICON D_SUALIS !!≈ @CODE@ sualis:sual
 !! sualis sualehen sualistu sualehii (VepKar, text)
- :%^NoGrad D_SUALIS-SG ;
- :%^NoGrad D_SUALIS-PL ;
+ : D_SUALIS-SG ;
+ : D_SUALIS-PL ;
 
 LEXICON N_OLUT
 	:%{H%} D_OLUT ;
@@ -461,11 +461,11 @@ LEXICON D_OLUT !!≈ @CODE@ olut:olu
 !! Gradation No
 !! Harmony: Back
 !:t ATTESTED-NOUN-STEM ;
- :%^NoGrad D_OLUT-SG ;
- :%^NoGrad D_OLUT-PL ;
+ : D_OLUT-SG ;
+ : D_OLUT-PL ;
 
 LEXICON D_OLUT-PL
-	:%^NoGrad D_PESSYH-PL ;
+	: D_PESSYH-PL ;
 
 LEXICON N_KEVÄT
 	:%{H%} D_KEVÄT ;
@@ -474,8 +474,8 @@ LEXICON D_KEVÄT !!≈ @CODE@ kevät:kevä
 !! Gradation No
 !! Harmony: Front
 !:t ATTESTED-NOUN-STEM ;
- :%^NoGrad D_KEVÄT-SG ;
- :%^NoGrad D_KEVÄT-PL ;
+ : D_KEVÄT-SG ;
+ : D_KEVÄT-PL ;
 
 LEXICON N_TUHAT
 	:%{H%} D_TUHAT ;
@@ -484,8 +484,8 @@ LEXICON D_TUHAT !!≈ @CODE@ tuhat:tuha
 !! Gradation No
 !! Harmony: Back
 !: ATTESTED-NOUN-STEM ; Work needed
- :%^NoGrad D_TUHAT-SG ;
- :%^NoGrad D_TUHAT-PL ;
+ : D_TUHAT-SG ;
+ : D_TUHAT-PL ;
 
 LEXICON N_ARMAS
 	:%{H%} D_ARMAS ;
@@ -497,7 +497,7 @@ LEXICON D_ARMAS !!≈ @CODE@ armas:arma
     D_ARMAS-SG ;
     D_ARMAS-PL ;
 LEXICON D_ARMAS-PL
-	:%^NoGrad D_EVAES-PL ;
+	: D_EVAES-PL ;
 
 !LEXICON N_EVAES !!≈ @CODE@ eväs:evä
 !!! Gradation Yes
@@ -521,7 +521,7 @@ LEXICON D_PAREMBI !!≈ @CODE@ parembi:paremb
  D_PAREMBI-PL ;
 
 LEXICON D_PAREMBI-PL
-	:%^NoGrad D_JÄGÄL-PL ;
+	: D_JÄGÄL-PL ;
 
 LEXICON N_PESSYH
 	:%{H%} D_PESSYH ;
@@ -530,10 +530,10 @@ LEXICON D_PESSYH !!≈ @CODE@ pessyh:pessy
 !! Gradation NA
 !! Harmony: Front
 !: ATTESTED-NOUN-STEM ; Work needed
- :%^NoGrad D_PESSYH-SG ;
- :%^NoGrad D_PESSYH-PL ;
+ : D_PESSYH-SG ;
+ : D_PESSYH-PL ;
 LEXICON D_BEMMEL-PL
-	:%^NoGrad D_BEMMEL-PL-BASE ;
+	: D_BEMMEL-PL-BASE ;
 
 !LEXICON N_VIDEL !!≈ @CODE@ videl:videl
 !!! Gradation NA
@@ -552,8 +552,8 @@ LEXICON N_VAHNIN
 	:%{H%} D_VAHNIN ;
 
 LEXICON D_VAHNIN !!≈ @CODE@ vahnin:vahni
- :%^NoGrad D_VAHNIN-SG ;
- :%^NoGrad D_VAHNIN-PL ;
+ : D_VAHNIN-SG ;
+ : D_VAHNIN-PL ;
 
 LEXICON N_SIEMEN
 	:%{H%} D_SIEMEN ;
@@ -568,7 +568,7 @@ LEXICON D_SIEMEN !!≈ @CODE@ siemen:siemen
 LEXICON D_SIEMEN-SG
         D_BEMMEL-SG ;
 LEXICON D_SIEMEN-PL
-	:%^NoGrad D_JOGI-PL ; ! as N_JOGI-PL without consonant gradation
+	: D_JOGI-PL ; ! as N_JOGI-PL without consonant gradation
 
 LEXICON D_TUATTO-SG
 :%^A2O SGNOMSUF ;
@@ -676,10 +676,10 @@ LEXICON D_HANGI-PL
 @D.Num.Sg@+Pl:@D.Num.Sg@il%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON D_YLE-SG
-	:%^NoGrade SGNOMSUF ;
-	:%^NoGrade SGPARSUF_A2 ;
-	:%^NoGrade SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
-	@D.Num.Pl@+Sg:@D.Num.Pl@%^NoGrade OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+	:e SGNOMSUF ;
+	:e SGPARSUF_A2 ;
+	:e SG-ACC/APR/COM/GENSUF-USUALLY-WEAK ;
+	@D.Num.Pl@+Sg:@D.Num.Pl@e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON D_JOGI-SG
 :i SGNOMSUF ;
@@ -722,15 +722,15 @@ LEXICON D_KIELI-SG
 @D.Num.Pl@+Sg:@D.Num.Pl@e OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 LEXICON D_KIELI-PL
-	:%^NoGrade PLNOMSUF-USUALLY-WEAK ;
-	:%^NoGradi PL-GEN/COM/APRSUF_EN ;
-	:%^NoGradi PLPARSUF_i ;
-	:%^NoGradi PLINSSUF ;
-	@D.Num.Sg@+Pl:@D.Num.Sg@%^NoGradi OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
-	:%^NoGradi%>l%{oö%}i PL-GEN/COM/APRSUF_N ;
-	:%^NoGradi%>l%{oö%}i PLPARSUF_Zero ;
-	:%^NoGradi%>l%{oö%}i PLINSSUF ;
-	@D.Num.Sg@+Pl:@D.Num.Sg@%^NoGradi%>l%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+	:e PLNOMSUF-USUALLY-WEAK ;
+	:i PL-GEN/COM/APRSUF_EN ;
+	:i PLPARSUF_i ;
+	:i PLINSSUF ;
+	@D.Num.Sg@+Pl:@D.Num.Sg@i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
+	:i%>l%{oö%}i PL-GEN/COM/APRSUF_N ;
+	:i%>l%{oö%}i PLPARSUF_Zero ;
+	:i%>l%{oö%}i PLINSSUF ;
+	@D.Num.Sg@+Pl:@D.Num.Sg@i%>l%{oö%}i OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES ;
 
 
 
@@ -1696,8 +1696,8 @@ LEXICON D_VAŽEN !!≈ @CODE@ važen:važe
  D_SAMMUTIN-PL ;
 
 LEXICON D_LÄMMIN !!≈ @CODE@ lämmin:lämm
- :%^NoGrad D_LÄMMIN-SG ;
- :%^NoGrad D_JÄGÄL-PL ;
+ : D_LÄMMIN-SG ;
+ : D_JÄGÄL-PL ;
 
 LEXICON D_LÄMMIN-SG
 :in SGNOMSUF ;

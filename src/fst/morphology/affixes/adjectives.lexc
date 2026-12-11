@@ -45,7 +45,7 @@ LEXICON A_KUU !!≈ @CODE@ kuu:kuu
 	+Pos:%{H%} D_KUU ;
 
 LEXICON A_MUA !!≈ @CODE@ mua:maa
-	:%^NoGrad%{H%} D_KUU ; ! no +Pos: 254 proper names are filed here (Walkeapää), one adjective (refile list)
+	:%{H%} D_KUU ; ! no +Pos: 254 proper names are filed here (Walkeapää), one adjective (refile list)
 
 LEXICON A_HYVÄ !!≈ @CODE@ hyvä:hyvä
 !! the comparatives and superlatives are supletive

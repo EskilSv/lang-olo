@@ -542,7 +542,7 @@ Rules
 
 "a:u before subsequent a"
 !! **@RULENAME@**  Diphthong a+a => ua
-a:u <=> ConsPalOrNot _ [%{back%}:  ( [d:0|%{d0%}:] ) a  |[d:0|%{d0%}:] a| (%{back%}:) %> [ %{aä%}: | A2:a ] ]; 
+a:u <=> ConsPalOrNot _ [%{back%}:  ( %{d0%}: ) a  |%{d0%}: a| (%{back%}:) %> [ %{aä%}: | A2:a ] ]; 
     		       ConsPalOrNot %{back%}: _ %>  %{aäoeöuiy%}: ;
 
 !! ostua+V+Inf: **buy/ostaa**
@@ -594,18 +594,18 @@ o:u <=> Cns (ʼ) _ (%{back%}:) %> [ %{oö%}: | %{aäoeö%}: |%{aäoeöuiy%}: | o
 !!€0 valgi%>e00t
 !!€# hävi%>%{aäPar%}%>n
 !!€0 hävi%>e0n
-        i _ GrD: [ o | ä: ] (HarmDummy:) %^WGStem: ;
+        i _ %{dj%}: [ o | ä: ] (HarmDummy:) %^WGStem: ;
 !!€# tiedo%^WGStem%>n
 !!€# tiijo0%>n
 
-         ä [ GrG: | GrD: ] (%{front%}:) _ (%{front%}:) %^WGStem: %> Cns: ;
+         ä [ %{g0%}: | %{d0%}: ] (%{front%}:) _ (%{front%}:) %^WGStem: %> Cns: ;
 !!€ väge%{front%}%^WGStem>n
 !!€ vä0i00%>n
-         a GrG: %{back%}: _ %^WGStem: %> Cns: ; ! lagi: lain (noun stem lag{back}e; verbs such as paita: page are not affected)
+         a %{g0%}: %{back%}: _ %^WGStem: %> Cns: ; ! lagi: lain (noun stem lag{back}e; verbs such as paita: page are not affected)
 !!€ lag%{back%}e%^WGStem>n
 !!€ la00i0%>n
         (HarmDummy:) _ (HarmDummy:) %> %{ijPRC%}: ;
-         #: Cns* _ [ GrD: | GrG: ] HarmDummy: e (HarmDummy:) %^WGStem: %> ; ! ee > ie: vezi vien, regi rien (noun stems: ved{front}e)
+         #: Cns* _ [ %{d0%}: | %{g0%}: ] HarmDummy: e (HarmDummy:) %^WGStem: %> ; ! ee > ie: vezi vien, regi rien (noun stems: ved{front}e)
          Cns (HarmDummy:) _ (HarmDummy:) %> j e [ n | s ] ; ! infinitive II of e-stems: lähtijen 106, lähtijes 59, lugijes 33 (-ejen 0 in text)
 !!€# luge>%{ijPRC%}
 !!€0 lugi%>j
@@ -762,115 +762,30 @@ i:0 <=> o _ (HarmDummy:)  %^ILoss: %> l [ %{oö%}: |o|ö] i ;
 !! ## Consonant change
 
 !
-"g:j"
-!! **Rule: @RULENAME@**
-!! ```
-g:j <=> i _ [ a: ] (HarmDummy:) ( %> i ) %^WGStem:0 ;
-        Vow i _ [ a: | ä: | e | o | u | y | ö ] WV ; ! after an i-diphthong (verbs, VepKar 2026-12-09): čäijätä, oijeta, muijota
-!!€ poiga%^WGStem%>n
-!!€ poija0%>n
-!! ```
-
-"g:v"
-!! **Rule: @RULENAME@**
-g:v <=> [ o | u ] _ (HarmDummy:) [e|u] (HarmDummy:) %^WGStem:0 ;
-        [ #: | Cns: ] [ a | e | i | o | u | y | ä | ö ] _ [ o | u | y | ö | i: ] WV ; ! verbs (VepKar 2026-12-09): sevota, livota, tavon, suvin
-        [ ö y: | o u: | ä y: | a u: ] _ [ a: | ä: | o | ö ] WV ; ! pövvätä, bövvätä
-        # Cns* [ o | u ] _ a: (HarmDummy:) ([%^A2O:|%^RmVow:] %> i) %^WGStem:0 ; ! suga suvan
-!!jogi+N+Sg+Gen: __river/joki__
-!!€ jog%{back%}e%^WGStem%>n
-!!€ jov0e0%>n
-
-!!€ jog%{back%}e%^WGStem%>n
-!!€ jov0e0%>n
-
-
-
-"g:l"
-!! **@RULENAME@**  
-g:l <=> l _ (HarmDummy:) [[ a: ] (HarmDummy:) ((%^A2O:|%^RmVow:) %> i )| i | e | u ] (HarmDummy:) %^WGStem:0 ;
-        l _ Vow: (HarmDummy:) %^WGStem: %^RmVow: %> i ; ! weak plural when the vowel drops: sellil, nällil (VepKar)
-        l _ [ ä: | o | ö | y | u ] WV ; ! verbs: hylgätä hyllätäh (VepKar 2026-12-09)
-!!€ sulga%^WGStem%>n
-!!€ sulla0%>n
-!!€ jalga%^A2O%>i%^WGStem%>s
-!!€ jallo0%>i0%>s
-!! sulgu+N+Pl+Ins **feather/sulka**
-!!€ sulga%^RmVow%>i%^WGStem%>n
-!!€ sull0%>i0%>n
-!!€ jälg%{front%}e%^WGStem%>l
-!!€ jäll0e0%>l
-
-"g:r"
-!! **@RULENAME@**  
-!! ```
-g:r <=> r _ (HarmDummy:) [[ a: ] (HarmDummy:) ( %> i )| i | e |ä|ö:] (HarmDummy:) %^WGStem:0 ;
-        r _ [ o | u | y | ö ] WV ; ! verbs: virgota virrotah (VepKar 2026-12-09)
-!!€# särge%^WGStem%>n
-!!€0 särre0%>n
-!!€# kergi%^WGStem%>t%{aäPar%}
-!!€0 kerri0%>tä
-!! ```
-
-! lʼöydiä:lʼövvä
-"d:v"
-!! **@RULENAME@**  
-!! ```
-d:v <=> [ ö y: | o u: ] _ [ ä: | a ] (HarmDummy:) %^WGStem:0 ; !!= @CODE@
-        # Cns* o _ a: (HarmDummy:) ([%^A2O:|%^RmVow:] %> i) %^WGStem:0 ; ! koda kovan, soda sovan, plural kovis
-          u a           _   o       (%{back%}:) %^WGStem:0 ; !!= @CODE@
-          a             _   u       (%{back%}:) %^WGStem:0 ; !!= @CODE@
-        [ u o: | u: ]   _  [ (%{back%}:) e | a: ]  (%{back%}:) ((%^RmVow:) %> i )    %^WGStem:0 ; !!= @CODE@ 
-        !!€# vuode%^WGStem%>n
-        !!€0 vuvve0%>n
-        [ ä y: ]   _  [(%{front%}:) e | y ]  (%{front%}:) ((%^RmVow:) %> i )    %^WGStem:0 ; !!= @CODE@ 
-        ! 2026-12-09, from VepKar's tables (text agrees where it has the forms):
-        [ #: | Cns: ] [ a | e | i | o | u | y | ä | ö ] _ [ o | u | y | ö ] WT ; ! mado mavon, rodu rovun, vedo vevon, idu ivun, kydy kyvyn
-        [ i ä | y ö ] _ [ y | ö ] WT ; ! riädy riävyn, hyödy hyövyn
-        [ u o: | u: ] _ [ o | u | i ] WT ; ! muodo muvvon, suudo suvvon, taudi tavvin
-        [ ö y: | o u: ] _ [ ö | o ] WT ; ! löydö lövvön, oudo ovvon
-        [ #: | Cns: ] [ e | u | y | ö ] _ i: WV ; ! verbs: sydie syvitäh (VepKar 2026-12-09); not after a, ä, o: d:0 (käzi käis, kodi koin)
-!!€ täydy%{front%}%^WGStem
-!!€ tävvy00
-
-!! ```
-
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "g:j"
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "g:v"
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "g:l"
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "g:r"
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "d:v"
 "v:y"
 !! **Rule: @RULENAME@**
  v:y <=> VowFront _ (%{front%}:) %^V2U: ;
 ! luadie:luajitah
-"d:j"
-!! **@RULENAME@**  
-d:j <=> [ u a ] _ [ i ] (%{back%}:) %^WGStem: [ (%^E1:) %> | # ] ; ! # : luadie connegative luaji
-        [ i e: | a i ] _ [ o | a] (HarmDummy:) %^WGStem: (%^E1:) %> ;
-        [ i e: | a i ] _ a: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural: aidu aijois
-      Vow i _ (HarmDummy:) e %^WGStem: %> [ l | n | s ] ; ! viizi viijel 2026-05-19 long vowel?
-!        i _ (HarmDummy:) e %^WGStem: %> [ l | n | s ] ; ! viizi viijel
-!!€ maido%^WGStem%>n
-!!€ maijo0%>n
-!!€ tiedo%^WGStem%>n
-!!€ tiijo0%>n
-        i e:  _ ä: (%{front%}:) %^WGStem: %> ;
-        Vow i _ [ o | u | y | ö | a: | ä: ] WT ; ! after an i-diphthong (2026-12-09): hoido hoijon, viidu viijan
-        Vow i _ e l (HarmDummy:) %^WGStem: %> ; ! -ella verbs: uidella uijellah (VepKar 2026-12-09)
-!!€ tiedä%^WGStem%>n
-!!€ tiijä0%>n
-
-
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "d:j"
 "y:v"
 !! **Rule: @RULENAME@**
-y:v <=>  [ ö | ä ] _ GrD: [ ä: | (%{front%}:) e | y ] (%{front%}:) %^WGStem: [%>| #:] ;
-         [ ö | ä ] _ [g:v|%{gv%}:] [ ä: | ö ] WV ; ! pöygätä pövvätäh (VepKar 2026-12-09)
-         ö _ [d:v|%{dv%}:] ö WT ; ! löydö lövvön (2026-12-09)
+y:v <=>  [ ö | ä ] _ %{dv%}: [ ä: | (%{front%}:) e | y ] (%{front%}:) %^WGStem: [%>| #:] ;
+         [ ö | ä ] _ %{gv%}: [ ä: | ö ] WV ; ! pöygätä pövvätäh (VepKar 2026-12-09)
+         ö _ %{dv%}: ö WT ; ! löydö lövvön (2026-12-09)
 !!€# täydy%^WGStem
 !!€0 tävvy0
 !! lʼöydiä:lʼövvä
 
 "u:v"
 !! **Rule: @RULENAME@**
-u:v <=> [ o | u ] _ GrD: [ a: | (%{back%}:) e | u ] (%{back%}:) %^WGStem: [%>| #:] ;
-        [ a | o ] _ [g:v|%{gv%}:] [ a: | o ] WV ; ! back pendant of pövvätä (2026-12-09)
-        [ a | o | u ] _ [d:v|%{dv%}:] [ a: | i | o | u ] WT ; ! haudu havvan, taudi tavvin, oudo ovvon, suudo suvvon (2026-12-09)
+u:v <=> [ o | u ] _ %{dv%}: [ a: | (%{back%}:) e | u ] (%{back%}:) %^WGStem: [%>| #:] ;
+        [ a | o ] _ %{gv%}: [ a: | o ] WV ; ! back pendant of pövvätä (2026-12-09)
+        [ a | o | u ] _ %{dv%}: [ a: | i | o | u ] WT ; ! haudu havvan, taudi tavvin, oudo ovvon, suudo suvvon (2026-12-09)
 !! juodu+N+Pl+Ade
 !!€ juoda%{back%}%^RmVow%>i%^WGStem%>l
 !!€ juod000%>i0%>l
@@ -879,8 +794,8 @@ u:v <=> [ o | u ] _ GrD: [ a: | (%{back%}:) e | u ] (%{back%}:) %^WGStem: [%>| #
 "o:v Lengthening with Ut:vv weakening"
 !! **@RULENAME@**  
 !! ```
-o:v <=> u _ GrD: [ (%{back%}:) e | a: ] [(%{back%}:) (%^RmVow:) %> i | (%{back%}:)] %^WGStem:  ;
-        u _ [d:v|%{dv%}:] [ o | u ] WT ; ! muodo muvvon (2026-12-09)
+o:v <=> u _ %{dv%}: [ (%{back%}:) e | a: ] [(%{back%}:) (%^RmVow:) %> i | (%{back%}:)] %^WGStem:  ;
+        u _ %{dv%}: [ o | u ] WT ; ! muodo muvvon (2026-12-09)
 !! ```
 
 ! vuozi:vuod
@@ -921,39 +836,9 @@ s:z <=> _ (HarmDummy:) %^VOICE:0 ; !!= * @CODE@ pestä: pezen
 !! **@RULENAME@** pestä: peskäh
 k:g <=> [ n | l |r ] (HarmDummy:) %> _ (%{ui%}:) %{aä%}: ;
 
-"rd:rr weakening"
-!! **@RULENAME@**  
-d:r <=>
-     Vow: r _ (HarmDummy:) Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ %> | # ] ; ! virzi: virren
-     #: Cns* Vow (Vow) r _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: %^E1: %> ; ! kaiverdettu (kaiverrettu 0)
-     Vow: r _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural
-   Vow r (HarmDummy:) %> _ [ GRC | e %^WGStem: ] ; 
-!!purra+Ind+Prs+ScPl3: purrah
-
-
-"ld:ll weakening"
-!! **@RULENAME@**  
-d:l <=>
-  Vow: l _ Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ %> | # ] ;
-  #: Cns* Vow (Vow) l _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: %^E1: %> ; ! uskaldettu 32 (uskallettu 0)
-  Vow: l _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural
-  Vow l (HarmDummy:) (%^WGStem:) %> _ [ GRC | e %^WGStem: ] ;
-
-"nd:nn weakening"
-!! **@RULENAME@** 
-d:n <=>
-     Vow: n _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: [(%^A2O:) %> i| %> | # ] ; ! kynzi: kynnen
-     #: Cns* Vow (Vow) n _ (HarmDummy:) Vow: (HarmDummy:) %^WGStem: %^E1: %> ; ! passive -e- forms only in the first syllable: annettu, but rakendettu 53, čomendettu 49 (rakennettu 0)
-     Vow: n _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem: ; ! weak plural: randu rannoil
-     Vow: n _ Vow: (HarmDummy:) %^WGStem: %^RmVow: %> i ; ! the same with the marker first: hännil (VepKar)
-     #: Cns* Vow (Vow) n _ e [ l | r ] (HarmDummy:) %^WGStem: ; ! kuundel- : kuunnella, kandel- : kannella (root -nd-, not derived -ndel-: juoksendella); mander- : manner, mannerdu (manderen)
-!     Vow: n _ Vow: (HarmDummy:) ((%^A2O:) %> i) %^WGStem: [ (%^E1:) %> | # ] ;
-  Vow (HarmDummy:) ( %^WGStem:0 %> ) n %> _ [ GRC | e %^WGStem: ] ;
-!! mennä+Ind+Prs+ScPl3: mennäh
-!!€# kanda%^WGStem%^E1%>tt%{aä%}s
-!!€0 kanne00%>ttas
-
-
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "rd:rr weakening"
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "ld:ll weakening"
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "nd:nn weakening"
 "rn:rr in prtprc"
 !! **@RULENAME@**  
 %{lnrs%}:r <=> r (HarmDummy:) (%^WGStem:) %> _ (%{uy%}:) (%^WGStem:)  ;
@@ -999,21 +884,13 @@ d:n <=>
 
 !! ### CONSONANT LOSS
  
-"čToZero"
-!! **@RULENAME@**  
-!! ```
-č:0 <=> _ č [ ((HarmDummy:) %>) Vow | Vow: (HarmDummy:) %> i ] %^WGStem:0 ; !! * @CODE@ suvaija:suvaičen
-        _ č e n (HarmDummy:) %^WGStem:0 ; ! jouččen- : joučen, joučendu (VepKar); not -el: kačella has its own rule
-        _ č e l (HarmDummy:) %^WGStem:0 %> ; ! -ella verbs: kačella kačeltih (VepKar 2026-12-09; the rule meant above did not apply)
- _ č Vow: (HarmDummy:) %^WGStem:0 ; 
-!! ```
-
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "čToZero"
 "kToZero"
 !! **@RULENAME@**  aika: ajan
 !! ```
 k:0 <=> _ s (HarmDummy:) %^KS2S:0 ;
-        _ k [ Vow (HarmDummy:) | Vow: (HarmDummy:) %^A2O: %> i | e h (HarmDummy:) ] %^WGStem:0 ;
-        _ k Vow: (HarmDummy:) %^WGStem: %^RmVow: %> i ; ! weak plural when the a drops: hukis, bokis (VepKar)
+! removed 2026-12-11 (gradation, now a letter): _ k [ Vow (HarmDummy:) | Vow: (HarmDummy:) %^A2O: %> i | e h (HarmDummy:) ] %^WGStem:0 ;
+! removed 2026-12-11 (gradation, now a letter): _ k Vow: (HarmDummy:) %^WGStem: %^RmVow: %> i ; ! weak plural when the a drops: hukis, bokis (VepKar)
 !!€ lʼykkä%{front%}%^WGStem%>t%{AÄ%}
 !!€ lʼy0kä00%>tä
 !!€ abuniekka%{back%}%^A2O%>i%>l
@@ -1023,67 +900,26 @@ k:0 <=> _ s (HarmDummy:) %^KS2S:0 ;
 
 !! ```
 
-"gToZero"
-!! **@RULENAME@**  aika: ajan
-g:0 <=>
-        [ Vow: - [ o | u ] ] _ i s (HarmDummy:) %> GrD: [ %{aä%}: %^WGStem: | i h ] ;
-        [ [ Vow - [ o | u | i ] ] | [ #: | Cns ] i ] _ (HarmDummy:) e: (HarmDummy:) %^WGStem:0 %> ; ! not after an i-diphthong: oigeta oijetah (g:j)
-!!€ väge%{front%}%^WGStem>n
-!!€ vä0i00%>n
-        [ Vow: - [ o | u ] ] _ i Cns:+ (HarmDummy:) (%^Pen:) %^WGStem: ; ! V-VV_03 weak slots: paista, paistah (2026-12-09: without ^Pen)
-!!€ pagis%{back%}%^Pen%^WGStem%>%{dtlnr%}%{aä%}h
-!!€ pa0is000%>tah
-
-
-
-!2013-04-29! tToZero in weak
-"tToZero in weak geminate"
- t:0 <=>
-  _ t [ %{uy%}: | u | y | %{aäuyiØ%}: |Vow: ] (HarmDummy:) %^WGStem:0  ;
- Vow: _ t [ Vow: (%> i)| e h | Vow: Cns: ] (HarmDummy:) %^WGStem:0  ;
-!! ezitellä+V+Inf: **present/esitellä**
-!!€ ezittel%{front%}%^WGStem%>%{lnrs%}%{aä%}%^WGStem
-!!€ ezi0tel00%>lä0
-! [ # Cns* Vow | # Cns* Vow [ Vow - [ i | u | y ] ] | Vow h [ y | u ] ] _  GRC ;
-!2013-04-29!        [ #: Cns*  Vow+ [ h | (r) t ] | Vow ( %^WGStem:0 %> ) t | Cns* Vow+ Cns+ Vow+ ( n ) t | Vow t ] _  [ GRC | %^TS:0 i %^WGStem:0 %> ] ;
-!2013-04-29!        t _ Vow l %^WGStem:0 ; ! ottel- to otel-
-!!€# tavoitteh%^WGStem
-!!€0 tavoi0teh0
-
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "gToZero"
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "tToZero in weak geminate"
 "tTol in weak infinite form"
 t:l <=> l (HarmDummy:) %> _ (%{aä%}:|a|ä) %^WGStem: ;
 !!€ kuul%>t%{aä%}%^WGStem
 !!€ kuul%>la0
 
 ! luba : luvan
-"b:v"
-!! **@RULENAME@**  
-b:v <=> [ #: ] Cns* Vow ( r | l | Vow ) _ (HarmDummy:) Vow (HarmDummy:) %^WGStem:0 ;
-        [ #: ] Cns* Vow ( r | l | Vow ) _ e n (HarmDummy:) %^WGStem:0 ; ! kyben- : kyven, kyvendy (VepKar)
-        [ #: ] Cns* Vow ( r | l | Vow ) _ Vow: WV ; ! verbs, the vowel may drop: kuobie kuovin (VepKar 2026-12-09)
-        [ #: ] Cns* Vow ( r | l | Vow ) _ Vow: (HarmDummy:) [%^A2O:|%^RmVow:] %> i %^WGStem:0 ; ! weak plural: kilbu kilvois
-        [ #: ] Cns* Vow ( r | l | Vow ) _  [ Vow: (HarmDummy:) %^Pen: %^WGStem:0 %> ] ;
-! [ #: ] Cns* Vow ( r | l | Vow ) _  [ GRC | %^TS:0 i (HarmDummy:) %^WGStem:0 %> ] ;
-!r u b:v e {back}:0 ^WGStem:0 > t a
-
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "b:v"
 "n:0 in pl3 after l n r stems"
 !! oldaneh, tuldanus (text, VepKar), but buristanneh, pestännys after s
 n:0 <=> [ l | n | r ] (HarmDummy:) (%^WGStem:) %> d [ %{aä%}: | a | ä ] _ n [ e | %{uy%}: s ] ; ! ^WGStem: V-VV_03 weak slots
 !!€ ol%{back%}>d%{aä%}nneh
 !!€ ol0>da0neh
 
-"b:m"
-!! **Rule: @RULENAME@**
-!! ```
-b:m <=> m _  [ a | i ] (HarmDummy:) %^WGStem:0 ; !!≈ @CODE@
-!! ```
-
-!2013-04-29!"double pp to p"
-!2013-04-29!p:0 <=> [ #: Cns* Vow ( m ) p | #: Cns* Vow Vow p | Cns* Vow+ Cns+ Vow+ p ] _ [ GRC | %^TS:0 i %^WGStem:0 %> ] ;
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "b:m"
 "p:0 in lapsi"
 !! **@RULENAME@**  
 p:0 <=> Vow _ s  (HarmDummy:) %^KS2S:0  ;
- Vow: _ p Vow: (HarmDummy:) (%^RmVow:) (%> i) %^WGStem:0  ;
+! removed 2026-12-11 (gradation, now a letter): Vow: _ p Vow: (HarmDummy:) (%^RmVow:) (%> i) %^WGStem:0  ;
 !!€ kuoppa%{back%}%^WGStem%^RmVow%>i%>l
 !!€ kuo0p0000%>i%>l
 
@@ -1095,25 +931,8 @@ p:0 <=> Vow _ s  (HarmDummy:) %^KS2S:0  ;
 !2013-04-29!                Vy in (u y) matched ;
 
 !! ## Consonant loss
-"d:0"
-!! **@RULENAME@**   pidiä:piän
- d:0 <=>  # Cns* [ i | a: | ä ] _ (HarmDummy:) [ ä: | a: | e: | i ] (HarmDummy:) %^WGStem:0  ; ! käzi: käis
-         # Cns* o _ (HarmDummy:) [ e: | i ] (HarmDummy:) %^WGStem:0  ; ! kodi: koin (but koda: kovan, d:v)
-         # Cns* e: _ HarmDummy: e (HarmDummy:) %^WGStem:0  ; ! vezi: vien; the harmony marker between d and e keeps verbs (vediä, edetä) out
-!!€# pidä%^WGStem%>n
-!!€0 pi0ä0%>n
-
-"s:0"
-!! **@RULENAME@**   
- s:0 <=>  [ u | u a | e ] _ s [ ä: | a: ( (HarmDummy:) %^A2O: %> i) | e: | i ] (HarmDummy:) %^WGStem:0  ;
-          Vow _ s (HarmDummy:) [ u: | y: ] (HarmDummy:) ([%^A2O:|%^RmVow:] %> i) %^WGStem:0  ; ! u-stems: čuassu čuasun, riissu riisun (text)
-!!€# bussa%^WGStem%>l
-!!€0 bu0sa0%>l
-
-
-!"Disallow V3 after two consecutive realized vowels"
-! V3: /<= :Vow :0* :Vow :0* _ ;
-
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "d:0"
+! removed 2026-12-11 (plan step 6: gradation comes from the letters): "s:0"
 "Disallow a:u before a and %> i"
 a:u /<= _ a: %> i ;
 

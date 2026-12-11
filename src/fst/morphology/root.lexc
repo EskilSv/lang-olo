@@ -592,7 +592,7 @@ Multichar_Symbols
  %^AltW      !!≈ * **@CODE@**  alternative grade (+Use/NG line): weak in place of the main line's grade
  %^AltN      !!≈ * **@CODE@**  alternative without gradation (+Use/NG stem entry, at the end of the stem): rodun beside rovun
  %^WGQ       !!≈ * **@CODE@**  weak grade only for a long consonant (puuttuo puutui; kerduo kerdoi stays): gradation.regex
- %^NoGrad    !!≈ * **@CODE@**  stem or class without consonant gradation
+     !!≈ * **@CODE@**  stem or class without consonant gradation
  %^E1        !!≈ * **@CODE@**  causes a:e in kandua : kannettu
  %^SyllBound !!≈ * **@CODE@**  syllable boundary
  %^D2Z       !!≈ * **@CODE@** Triggers ti=>zi
