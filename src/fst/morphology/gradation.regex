@@ -36,6 +36,10 @@
 # {gv} (g:v), {dn} (nd:nn) ... A letter stays only where the class's weak marker ^WGStem follows in the same syllable
 # (nothing but vowels, markers, the plural i and at most one closing consonant in between); everywhere else it becomes
 # its strong consonant here. phonology.twolc gives a remaining letter its weak sound. No letter = no gradation.
+# d before the -i of the -zi stems becomes z (vuozi vuozis, käzi käzil), whatever the grade: a d letter followed by
+# the class's ^D2Z is the plain d the twolc rule d:z expects
+[ "{dn}" -> d , "{dl}" -> d , "{dr}" -> d , "{dv}" -> d , "{dj}" -> d , "{d0}" -> d || _ [\[b|c|d|f|g|h|j|k|l|m|n|p|r|s|t|v|z|č|š|ž|"{dtlnr}"|"{lnrs}"|"{kg}"|"{ijPRC}"|"#"]]* "^D2Z" ]
+.o.
 [ [..] -> "^LW" || ["{k0}"|"{t0}"|"{p0}"|"{č0}"|"{s0}"|"{bv}"|"{dv}"|"{dj}"|"{d0}"|"{gv}"|"{gj}"|"{g0}"|"{dn}"|"{dl}"|"{dr}"|"{gl}"|"{gr}"|"{bm}"] _ [\[b|c|d|f|g|h|j|k|l|m|n|p|r|s|t|v|z|č|š|ž|"{dtlnr}"|"{lnrs}"|"{kg}"|"{ijPRC}"|"{k0}"|"{t0}"|"{p0}"|"{č0}"|"{s0}"|"{dn}"|"{dl}"|"{dr}"|"{gl}"|"{gr}"|"{bm}"|"{bv}"|"{dv}"|"{dj}"|"{d0}"|"{gv}"|"{gj}"|"{g0}"|"#"|"^WGStem"]]* ([b|c|d|f|g|h|j|k|l|m|n|p|r|s|t|v|z|č|š|ž|"{dtlnr}"|"{lnrs}"|"{kg}"|"{ijPRC}"|"{k0}"|"{t0}"|"{p0}"|"{č0}"|"{s0}"|"{dn}"|"{dl}"|"{dr}"|"{gl}"|"{gr}"|"{bm}"|"{bv}"|"{dv}"|"{dj}"|"{d0}"|"{gv}"|"{gj}"|"{g0}"] ["{back}"|"{front}"|"^A2O"|"^A2U"|"^D2Z"|"^DEVOICE"|"^E1"|"^E2O"|"^ILoss"|"^KS2S"|"^NONE"|"^Pen"|"^RmVow"|"^SyllBound"|"^V2U"|"^VOICE"]*) "^WGStem" ]
 .o.
 [ "{k0}" -> k , "{t0}" -> t , "{p0}" -> p , "{č0}" -> č , "{s0}" -> s , "{dn}" -> d , "{dl}" -> d , "{dr}" -> d , "{gl}" -> g , "{gr}" -> g , "{bm}" -> b , "{bv}" -> b , "{dv}" -> d , "{dj}" -> d , "{d0}" -> d , "{gv}" -> g , "{gj}" -> g , "{g0}" -> g || _ [\"^LW" | .#.] ]
