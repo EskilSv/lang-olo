@@ -6,6 +6,12 @@
 
 !! ## Proper-noun wrappers: one per declension (meaning tags are on the entry line)
 
+LEXICON PROP_ARTELI
+	:%{H%} D_ARTELI ;
+
+LEXICON PROP_YLE-SG
+	:%{H%} D_YLE-SG ;
+
 LEXICON PROP_AKKU
 	:%{H%} D_AKKU ;
 
