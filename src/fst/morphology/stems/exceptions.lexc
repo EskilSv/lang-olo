@@ -203,7 +203,7 @@ tartuokseh+V:tartu VR_PUNUO  "tarttua, saada t. tavata kiinni" ;
 vazitakseh+V:vazita VR_  "olla varovainen, varoa, karttaa" ;
 ällistyttiä+V:ällistyt%{t0%}ä V_LIIKUTTUA  "ällistyttää" ;
 čakkaillakseh+V:čakkail VR_  "nuhdella, torua, moittia, soimata, haukkua" ;
-čongurdua+V:čongurda V_LIIKUTTUA  "tonkia, kaivertaa, kovertaa" ;
+čongurdua+V:čongur%{dr%}a V_LIIKUTTUA  "tonkia, kaivertaa, kovertaa" ;
 čuraittua+V:čurait%{t0%}a V_LIIKUTTUA  "lasketella, liukua, ajaa" ;
 šiivilöijä+V:šiivilei V_AHAVOIJA  "siivilöidä" ;
 šuoriekseh+V:šuore VR_  "lähteä matkaan, lähteä jnnek, aikoa jnnek, valmistautua lähtemään, varustautua lähtemään" ;
