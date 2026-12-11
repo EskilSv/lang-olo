@@ -1900,19 +1900,19 @@ LEXICON SG-ACC/APR/COM/GENSUF
  SGINSSUF ;
 
 LEXICON SGACCSUF_n
-@D.Num.Pl@+Sg+Acc:@D.Num.Pl@%^G%>n K ;
+@D.Num.Pl@+Sg+Acc:@D.Num.Pl@%^GW%>n K ;
 
 LEXICON SGAPRSUF_llUO
-@D.Num.Pl@+Sg+Apr:@D.Num.Pl@%^G%>ll%{uy%}%{oö%} K ;
+@D.Num.Pl@+Sg+Apr:@D.Num.Pl@%^GW%>ll%{uy%}%{oö%} K ;
 
 LEXICON SGCOMSUF_nke
-@D.Num.Pl@+Sg+Com:@D.Num.Pl@%^G%>nke K ;
+@D.Num.Pl@+Sg+Com:@D.Num.Pl@%^GW%>nke K ;
 
 LEXICON SGGENSUF_n
-@D.Num.Pl@+Sg+Gen:@D.Num.Pl@%^G%>n K ;
+@D.Num.Pl@+Sg+Gen:@D.Num.Pl@%^GW%>n K ;
 
 LEXICON SGINSSUF
-@D.Num.Pl@+Sg+Ins:@D.Num.Pl@%^G%>n K ;
+@D.Num.Pl@+Sg+Ins:@D.Num.Pl@%^GW%>n K ;
 
 LEXICON SGNOMSUF
 @D.Num.Pl@+Sg+Nom:@D.Num.Pl@ K ;
@@ -1920,30 +1920,30 @@ LEXICON SGNOMSUF
 @D.Num.Pl@+Sg+Acc:@D.Num.Pl@ K ;
 
 LEXICON SGPARSUF_dU
-@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^G%>d%{uy%} K ;
+@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^GS%>d%{uy%} K ;
 
 !LEXICON SGPARSUF_tU
 !+Sg+Par:%>t%{uy%} K ;
 
 LEXICON SGPARSUF_ttU
-@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^G%>tt%{uy%} K ;
+@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^GW%>tt%{uy%} K ;
 
 
 LEXICON SGPARSUF_A2
-@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^G%>%{aäoeöuiy%} K ;
+@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^GS%>%{aäoeöuiy%} K ;
 
 LEXICON SGPARSUF_U
-@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^G%>%{uy%} K ;
+@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^GS%>%{uy%} K ;
 !!€# luadi%^WGStem%^E1%>tt%{uy%}%>%{uy%}
 !!€0 luaji000ttu%>u
 
 LEXICON SGPARSUF_O
-@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^G%>%{oö%} K ;
+@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^GS%>%{oö%} K ;
 
 
 !! ### Plural suffixes
 LEXICON PL-GEN/COM/APRSUF_EN
-@D.Num.Sg@@D.Alt.on@+Use/NG+Pl+Com:@D.Num.Sg@@D.Alt.on@%^G%>nneh K ; ! -inneh on the plural stem, the standard plural comitative in Markianova and Pyöli (Karelian in Grammars, Table 38: lapsinneh, heboloinneh); text has the -nke type 2719 times, -nneh 47 (perehinneh 27)
+@D.Num.Sg@@D.Alt.on@+Use/NG+Pl+Com:@D.Num.Sg@@D.Alt.on@%^GW%>nneh K ; ! -inneh on the plural stem, the standard plural comitative in Markianova and Pyöli (Karelian in Grammars, Table 38: lapsinneh, heboloinneh); text has the -nke type 2719 times, -nneh 47 (perehinneh 27)
 @D.Num.Sg@+Pl+Gen:@D.Num.Sg@%^GS%>en K ;
 @D.Num.Sg@+Pl+Com:@D.Num.Sg@%^GS%>enke K ;
 @D.Num.Sg@+Pl+Apr:@D.Num.Sg@%^GS%>ell%{uy%}%{oö%} K ;
@@ -1951,7 +1951,7 @@ LEXICON PL-GEN/COM/APRSUF_EN
 LEXICON PL-GEN/COM/APRSUF_OIN !!= the -oi plural of a/ä-stems (akkoin, kaloin). Text, N_AKKU words:
 !! genitive both grades (pruazniekkoin 35 / pruazniekoin 27, virguniekkoin 21 / virguniekoin 37; strong as in the
 !! old *-oiden, cf. Finnish jalkoin), comitative mostly weak (-oinke weak 48, strong 10).
-@D.Num.Sg@@D.Alt.on@+Use/NG+Pl+Com:@D.Num.Sg@@D.Alt.on@%^G%>nneh K ; ! -inneh on the plural stem, the standard plural comitative in Markianova and Pyöli (Karelian in Grammars, Table 38: lapsinneh, heboloinneh); text has the -nke type 2719 times, -nneh 47 (perehinneh 27)
+@D.Num.Sg@@D.Alt.on@+Use/NG+Pl+Com:@D.Num.Sg@@D.Alt.on@%^GW%>nneh K ; ! -inneh on the plural stem, the standard plural comitative in Markianova and Pyöli (Karelian in Grammars, Table 38: lapsinneh, heboloinneh); text has the -nke type 2719 times, -nneh 47 (perehinneh 27)
 @D.Num.Sg@+Pl+Gen:@D.Num.Sg@%^GS%>n K ;
 @D.Num.Sg@+Use/NG+Pl+Gen:@D.Num.Sg@%^GS%^AltW%>n K ;
 @D.Num.Sg@+Pl+Com:@D.Num.Sg@%^GW%>nke K ;
@@ -1959,24 +1959,24 @@ LEXICON PL-GEN/COM/APRSUF_OIN !!= the -oi plural of a/ä-stems (akkoin, kaloin).
 @D.Num.Sg@+Pl+Apr:@D.Num.Sg@%^GS%>ll%{uy%}%{oö%} K ;
 
 LEXICON PL-GEN/COM/APRSUF_N
-@D.Num.Sg@@D.Alt.on@+Use/NG+Pl+Com:@D.Num.Sg@@D.Alt.on@%^G%>nneh K ; ! -inneh on the plural stem, the standard plural comitative in Markianova and Pyöli (Karelian in Grammars, Table 38: lapsinneh, heboloinneh); text has the -nke type 2719 times, -nneh 47 (perehinneh 27)
+@D.Num.Sg@@D.Alt.on@+Use/NG+Pl+Com:@D.Num.Sg@@D.Alt.on@%^GW%>nneh K ; ! -inneh on the plural stem, the standard plural comitative in Markianova and Pyöli (Karelian in Grammars, Table 38: lapsinneh, heboloinneh); text has the -nke type 2719 times, -nneh 47 (perehinneh 27)
 @D.Num.Sg@+Pl+Gen:@D.Num.Sg@%^GS%>n K ;
 @D.Num.Sg@+Pl+Com:@D.Num.Sg@%^GS%>nke K ;
 @D.Num.Sg@+Pl+Apr:@D.Num.Sg@%^GS%>ll%{uy%}%{oö%} K ;
 
 LEXICON PLINSSUF
-@D.Num.Sg@+Pl+Ins:@D.Num.Sg@%^G%>n K ;
+@D.Num.Sg@+Pl+Ins:@D.Num.Sg@%^GW%>n K ;
 
 LEXICON PLNOMSUF-USUALLY-WEAK
-@D.Num.Sg@+Pl+Nom:@D.Num.Sg@%^G%>t K ;
-@D.Num.Sg@+Pl+Acc:@D.Num.Sg@%^G%>t K ;
+@D.Num.Sg@+Pl+Nom:@D.Num.Sg@%^GW%>t K ;
+@D.Num.Sg@+Pl+Acc:@D.Num.Sg@%^GW%>t K ;
 
 
 LEXICON PLPARSUF_Zero
 @D.Num.Sg@+Pl+Par:@D.Num.Sg@ K ;
 
 LEXICON PLPARSUF_i
-@D.Num.Sg@+Pl+Par:@D.Num.Sg@%^G%>i K ;
+@D.Num.Sg@+Pl+Par:@D.Num.Sg@%^GS%>i K ;
 
 
 !LEXICON ILLSUF_he
@@ -2005,20 +2005,20 @@ LEXICON OBLIQUE-CASES-NOT-GENITIVE-DERIVATIVES
  OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE ;
 
 LEXICON OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE
-+Ade:%^G%>l K ;
++Ade:%^GW%>l K ;
 !+Abl:%>l K ;
-+Abl:%^G%>lpäi K ;
++Abl:%^GW%>lpäi K ;
 +All:%^GW%>le K ;
-+All+PxSg3:%^G%>lleh K ; ! More PX is needed 2015-11
-+Abe:%^G%>tt%{aä%}h K ;
++All+PxSg3:%^GW%>lleh K ; ! More PX is needed 2015-11
++Abe:%^GW%>tt%{aä%}h K ;
 +Abe:%^GW%>t%{aä%} K ;
-+Abe+Err/Orth:%^G%>tt%{aä%} K ;
++Abe+Err/Orth:%^GW%>tt%{aä%} K ;
 !+Ela:%>s K ;
-+Ela:%^G%>späi K ;
-+Ess:%^G%>nn%{uy%} K ;
-+Ine:%^G%>s K ;
++Ela:%^GW%>späi K ;
++Ess:%^GW%>nn%{uy%} K ;
++Ine:%^GW%>s K ;
 !+Ins:%>n K ; 
-+Tra:%^G%>kse K ;
++Tra:%^GW%>kse K ;
 +Prl:%^GW%>či K ;
 
 LEXICON OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE
