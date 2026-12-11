@@ -42,5 +42,5 @@ vardoijakseh+V:vardoi VR_EMÄNDÖIJÄ "" ;
 venčaijakseh+V:venčai VR_EMÄNDÖIJÄ "" ;
 verbuijakseh+V:verbui VR_EMÄNDÖIJÄ "" ;
 žualuijakseh+V:žualui VR_EMÄNDÖIJÄ "" ;
-kanduakseh+V:kanda VR_KANDUA "TESTING" ;
+kanduakseh+V:kan%{dn%}a VR_KANDUA "TESTING" ;
 nostuakseh+V:nosta VR_EISTIÄ "" ;
