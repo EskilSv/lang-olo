@@ -1926,7 +1926,7 @@ LEXICON SGPARSUF_dU
 !+Sg+Par:%>t%{uy%} K ;
 
 LEXICON SGPARSUF_ttU
-@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^GW%>tt%{uy%} K ;
+@D.Num.Pl@+Sg+Par:@D.Num.Pl@%^GW%>t%{t0%}%{uy%} K ;
 
 
 LEXICON SGPARSUF_A2
@@ -2010,9 +2010,9 @@ LEXICON OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE
 +Abl:%^GW%>lpäi K ;
 +All:%^GW%>le K ;
 +All+PxSg3:%^GW%>lleh K ; ! More PX is needed 2015-11
-+Abe:%^GW%>tt%{aä%}h K ;
++Abe:%^GW%>t%{t0%}%{aä%}h K ;
 +Abe:%^GW%>t%{aä%} K ;
-+Abe+Err/Orth:%^GW%>tt%{aä%} K ;
++Abe+Err/Orth:%^GW%>t%{t0%}%{aä%} K ;
 !+Ela:%>s K ;
 +Ela:%^GW%>späi K ;
 +Ess:%^GW%>nn%{uy%} K ;
@@ -2023,7 +2023,7 @@ LEXICON OBLIQUE-CASES-TYPICALLY-WITH-WEAK-GRADE
 
 LEXICON OBLIQUE-CASES-TYPICALLY-WITH-STRONG-GRADE
 +Ill:%^GS%>h K ;
-+Ter:%^GS%>ss%{aä%}h K ;
++Ter:%^GS%>s%{s0%}%{aä%}h K ;
 
 !! ### SINGULAR POSSESSA
 

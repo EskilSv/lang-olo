@@ -51,7 +51,7 @@ LEXICON PERS-SG1
 +Pers+Sg1+Par+Use/NG:uudani K ;
 +Pers+Sg1+All:ule K ;
 +Pers+Sg1+All+Use/NG:ulleni K ;
-+Pers+Sg1+Abe:uttah K ;
++Pers+Sg1+Abe:ut%{t0%}ah K ;
 +Pers+Sg1+Ade:ul K ;
 !+Pers+Sg1+Abl:ul K ;
 +Pers+Sg1+Abl+Use/NG:ulpäi K ;
@@ -69,7 +69,7 @@ LEXICON PERS-SG2
 +Pers+Sg2+All:ule K ;
 +Pers+Sg2+All+Use/NG:ulles K ;
 +Pers+Sg2+Ade:ul K ;
-+Pers+Sg2+Abe:uttah K ;
++Pers+Sg2+Abe:ut%{t0%}ah K ;
 !+Pers+Sg2+Abl:ul K ;
 +Pers+Sg2+Abl+Use/NG:ulpäi K ;
 +Pers+Sg2+Ill:uh K ;
@@ -82,7 +82,7 @@ LEXICON PERS-SG3
 +Pers+Sg3+Gen:nen K ;
 +Pers+Sg3+Com:nenke K ;
 +Pers+Sg3+Par:ndy K ;
-+Pers+Sg3+Abe:nettäh K ;
++Pers+Sg3+Abe:net%{t0%}äh K ;
 !+Pers+Sg3+Abl:nel K ;
 +Pers+Sg3+Abl+Use/NG:nelpäi K ;
 +Pers+Sg3+Ade:nel K ;
@@ -99,7 +99,7 @@ LEXICON PERS-PL1
 +Pers+Pl1+Acc:eijät K ;
 +Pers+Pl1+Com:eijänke K ;
 +Pers+Pl1+Par:eidy K ;
-+Pers+Pl2+Abe:eittäh K ;
++Pers+Pl2+Abe:eit%{t0%}äh K ;
 !+Pers+Pl1+Abl:eil K ;
 +Pers+Pl1+Abl+Use/NG:eilpäi K ;
 +Pers+Pl1+Ade:eil K ;
@@ -116,7 +116,7 @@ LEXICON PERS-PL2
 +Pers+Pl2+Acc:eijät K ;
 +Pers+Pl2+Com:eijänke K ;
 +Pers+Pl2+Par:eidy K ;
-+Pers+Pl2+Abe:eittäh K ;
++Pers+Pl2+Abe:eit%{t0%}äh K ;
 !+Pers+Pl2+Abl:eil K ;
 +Pers+Pl2+Abl+Use/NG:eilpäi K ;
 +Pers+Pl2+Ade:eil K ;
@@ -133,7 +133,7 @@ LEXICON PERS-PL3
 +Pers+Pl3+Acc:eijät K ;
 +Pers+Pl3+Com:eijänke K ;
 +Pers+Pl3+Par:eidy K ;
-+Pers+Pl3+Abe:eittäh K ;
++Pers+Pl3+Abe:eit%{t0%}äh K ;
 !+Pers+Pl3+Abl:eil K ;
 +Pers+Pl3+Abl+Use/NG:eilpäi K ;
 +Pers+Pl3+Ade:eil K ;
@@ -207,7 +207,7 @@ LEXICON PRON-DEM_NET !!≈ @CODE@ net:n
 +Dem+Pl+Com:iilöinke K ;
 +Dem+Pl+Par:iilöi K ;
 +Dem+Pl+Par:iidy K ;
-+Dem+Pl+Abe:iilöittäh K ;
++Dem+Pl+Abe:iilöit%{t0%}äh K ;
 !+Dem+Pl+Abl:iilöil K ;
 +Dem+Pl+Abl+Use/NG:iilöilpäi K ;
 +Dem+Pl+Ade:iilöil K ;
@@ -446,7 +446,7 @@ LEXICON PRON_KAI !!≈ @CODE@ requires developing
 :%{H%} PRON_KAI_01 ;
 LEXICON PRON_KAI_01
 +Pl+Nom: K ;
-+Pl+Gen:kkien K ;
++Pl+Gen:k%{k0%}ien K ;
 +Pl+All:kile K ;
 +Pl+Abl:kilpäi K ;
 !+Pl+Abl:kil K ;

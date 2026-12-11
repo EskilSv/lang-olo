@@ -67,8 +67,8 @@ LEXICON dateyearcase_nullsuff_w_dot
 LEXICON dateyearcase_fullsuff
           +Sg+Gen:%:n  #      ;
  +Err/Orth+Sg+Gen:n  #      ;
-          +Sg+Ine:%:ssa  #      ;
- +Err/Orth+Sg+Ine:ssa   #      ;
+          +Sg+Ine:%:s%{s0%}a  #      ;
+ +Err/Orth+Sg+Ine:s%{s0%}a   #      ;
           +Sg+Ela:%:sta  #      ;
  +Err/Orth+Sg+Ela:sta   #      ;
           +Sg+Ill:%:iin  #      ;
@@ -108,7 +108,7 @@ LEXICON DIGITCASE0
 LEXICON DIGITCASE
         +Arab+Sg+Gen:n       # ;
         +Arab+Sg+Ill:iin      # ;
-        +Arab+Sg+Ine:ssa     # ; ! NRK:sne
+        +Arab+Sg+Ine:s%{s0%}a     # ; ! NRK:sne
         +Arab+Sg+Ela:sta     # ; ! NRK:ste
         +Arab+Sg+All:lla     # ; ! NRK:sne
         +Arab+Sg+Abl:lta     # ; ! NRK:ste
@@ -116,7 +116,7 @@ LEXICON DIGITCASE
         +Arab+Pl+Nom:t       # ;
         +Arab+Pl+Gen:ien       # ;
         +Arab+Pl+Ill:ihin     # ;
-        +Arab+Pl+Ine:issa    # ;
+        +Arab+Pl+Ine:is%{s0%}a    # ;
         +Arab+Pl+Ela:ista    # ;
         +Arab+Pl+All:illa    # ;
         +Arab+Pl+Abl:ilta    # ;
@@ -127,13 +127,13 @@ LEXICON ARABICCASEORD
       +Arab+Sg+Nom:%>s       # ;
       +Arab+Sg+Gen:%>nnen      # ;
       +Arab+Sg+Ill:%>nteen    # ;
-      +Arab+Sg+Ine:%>nnessa   # ;
+      +Arab+Sg+Ine:%>nnes%{s0%}a   # ;
       +Arab+Sg+Ela:%>nnesta   # ;
       +Arab+Sg+Ess:%>ntena    # ;
       +Arab+Pl+Nom:%>nnet       # ;
       +Arab+Pl+Gen:%>nsien       # ;
       +Arab+Pl+Ill:%>nsiin    # ;
-      +Arab+Pl+Ine:%>nsissa    # ;
+      +Arab+Pl+Ine:%>nsis%{s0%}a    # ;
       +Arab+Pl+Ela:%>nsista  # ;
       +Arab+Pl+Com:%>nnine # ;
 
@@ -164,13 +164,13 @@ LEXICON dateyearcase
       +Sg+Nom:        #      ;
       +Sg+Gen:n       #      ;
       +Sg+Ill:iin      #      ;
-      +Sg+Ine:ssa     #      ; ! NRK:sne
+      +Sg+Ine:s%{s0%}a     #      ; ! NRK:sne
       +Sg+Ela:sta     #      ; ! NRK:ste
          +Ess:ine     #      ; ! NBR:ine
       +Pl+Nom:t       #      ;
       +Pl+Gen:ien       #      ;
       +Pl+Ill:isiin     #      ;
-      +Pl+Ine:issa     #      ;
+      +Pl+Ine:is%{s0%}a     #      ;
       +Pl+Ela:ista    #      ;
       +Pl+Com:ine #      ;
   +Cmp/SplitR:%-      ENDLEX ;
@@ -180,7 +180,7 @@ LEXICON dateyearcase
 LEXICON ROMNUMTAGOBL !
       +Rom+Sg+Gen:n   # ; ! But here 123a 123
       +Rom+Sg+Ill:iin  # ;
-      +Rom+Sg+Ine:ssa # ;
+      +Rom+Sg+Ine:s%{s0%}a # ;
       +Rom+Sg+Ela:sta # ;
       +Rom+Sg+Com:ine # ;
       +Rom+Sg+Ess:ina # ;

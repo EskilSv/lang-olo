@@ -340,12 +340,12 @@ LEXICON Adj-NB-01
 +Ade:%^WGStem%>l K ;
 +Abl:%^WGStem%>l K ;
 +All:%^WGStem%>le K ;
-+Abe:%^WGStem%>tt%{aä%}h K ;
-+Err/Orth+Abe:%^WGStem%>tt%{aä%} K ;
++Abe:%^WGStem%>t%{t0%}%{aä%}h K ;
++Err/Orth+Abe:%^WGStem%>t%{t0%}%{aä%} K ;
 +Err/Orth+Abe:%^WGStem%>t%{aä%} K ;
 +Prl:%>či K ;
 +Apr:%^WGStem%>ll%{uy%}%{oö%} K ;
-+Ter:%^WGStem%>ss%{aä%}h K ;
++Ter:%^WGStem%>s%{s0%}%{aä%}h K ;
 
 
 

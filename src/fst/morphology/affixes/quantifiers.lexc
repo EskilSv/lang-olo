@@ -12,7 +12,7 @@ kolme:#kolm%{H%} NUM_KOLME ;
 nelli:#nell%{H%} NUM_NELLI ;
 viizi:#viid%{H%} NUM_VIIZI ;
 kuuzi:#kuud%{H%} NUM_KUUZI ;
-seiččie:#seičče%{H%} NUM_SEIČČIE ;
+seiččie:#seič%{č0%}e%{H%} NUM_SEIČČIE ;
 kaheksa:#kaheks%{H%} NUM_KAHEKSA ;
 yheksä:#yheks%{H%} NUM_YHEKSÄ ;
 
@@ -350,7 +350,7 @@ LEXICON NUM-USUALLY-STRONG
  NUM-TER ;
 
 LEXICON NUM-ABE
-@U.DECL-CX.ABE@:@U.DECL-CX.ABE@%>tt%{aä%}h SUBSEQUENT-NUM_OPT ;
+@U.DECL-CX.ABE@:@U.DECL-CX.ABE@%>t%{t0%}%{aä%}h SUBSEQUENT-NUM_OPT ;
 !@U.DECL-CX.ABE@:@U.DECL-CX.ABE@%>t%{aä%} SUBSEQUENT-NUM_OPT ;
 !@U.DECL-CX.ABE@+Err/Orth:@U.DECL-CX.ABE@%>tt%{aä%} SUBSEQUENT-NUM_OPT ;
 
@@ -435,7 +435,7 @@ LEXICON NUM-PRL
 @U.DECL-CX.PRL@:@U.DECL-CX.PRL@%>či SUBSEQUENT-NUM_OPT ;
 
 LEXICON NUM-TER
-@U.DECL-CX.TER@:@U.DECL-CX.TER@%>ss%{aä%}h SUBSEQUENT-NUM_OPT ;
+@U.DECL-CX.TER@:@U.DECL-CX.TER@%>s%{s0%}%{aä%}h SUBSEQUENT-NUM_OPT ;
 
 LEXICON NUM-TRA
 @U.DECL-CX.TRA@:@U.DECL-CX.TRA@%>kse SUBSEQUENT-NUM_OPT ;
