@@ -421,7 +421,7 @@ LEXICON V_NÄHTÄ_01 !!≈ * **@CODE@** nähtä:nä
 
 :h GER_ten ;
 :h GER-TEMP_tes ;
-+Act+PrsPrc:gev%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY ;
+	+Act+PrsPrc:gev%{aäuyiØ%}%^NoGrad D_KOIRU ;
 
 !! polysyllable stem, ommella, kävellä, ulista, pölistä
 
@@ -995,7 +995,7 @@ LEXICON VBA_PASS
 +Act+Imprt+Pl3:%{aä%}hes K ;
 +Act+Imprt+ConNeg+Pl3:%{aä%}hes K ;
 +Pss+PrsPrc:%{aä%}v%{uy%} K ;
-+Pss+PrsPrc:%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY ;
+	+Pss+PrsPrc:%{aä%}v%{aäuyiØ%}%^NoGrad D_KOIRU ;
 +Pss+PrfPrc:%{uy%} K ;
 +Pss+PrfPrc:%{uy%} A_IDY ;
 
@@ -1992,49 +1992,49 @@ LEXICON VR_IMPRTPL3_Ettähes
 
 !LEXICON  ACT-PRSPRC_vU
 !+Act+PrsPrc:%>v%{uy%} K ;
-!+Act+PrsPrc:%>v%{aä%} NMN_KOIRU/PÄIVY ;
+!+Act+PrsPrc:%>v%{aä%} D_KOIRU ;
 
 !LEXICON  ACT-PRSPRC_IU
-!+Act+PrsPrc:%>%{ijPRC%} NMN_OSTAI ;
+!+Act+PrsPrc:%>%{ijPRC%} D_OSTAI ;
 
 LEXICON  ACT-PRSPRC_PEZII
 !! present participle of two-stem and -ija verbs, back and front alike (2026-12-09): -ii, -ijan/-ijän, plural -ijoi-/-ijöi-
 !! (arvostelijoin 44, ajattelijoi 19, pagizijat 90 in text); replaces ACT-PRSPRC_OSTAI, whose plural cases were missing
-+Act+PrsPrc:%>%{ijPRC%} NMN_PEZII ;
+	+Act+PrsPrc:%>%{ijPRC%} D_PEZII-BASE ;
 +Act+PrsPrc+Use/NG+Sg+Nom:%>%{ijPRC%}%{uy%} K ; ! tuliju 2, kävelijy 1
 
 LEXICON  ACT-PRSPRC_KANDAI
 !! -ai / -äi / -uaju participle of a- and ä-stem verbs (ottai, käyttäi / käyttäjy, käyttäjän, käyttäjii; avuaju),
 !! harmony already set by the verb: inflects as N_KANDAI / N_KERIÄJY / N_AVUAJU. (Replaces ACT-PRSPRC_AVUAJU and
 !! ACT-PRSPRC_KERIÄJY, which set the harmony a second time.)
-+Act+PrsPrc: NMN_KANDAI-SG ;
-+Act+PrsPrc: NMN_KANDAI-PL ;
-!NMN_KOIRU/PÄIVY 2015-05-13
+	+Act+PrsPrc: D_KANDAI-SG ;
+	+Act+PrsPrc: D_KANDAI-PL-BASE ;
+!D_KOIRU 2015-05-13
 
 LEXICON PSS-PRSPRC_DAvU
 +Pss+PrsPrc:%>d%{aä%}v%{uy%} K ;
-+Pss+PrsPrc:%>d%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY        ;
+	+Pss+PrsPrc:%>d%{aä%}v%{aäuyiØ%}%^NoGrad D_KOIRU ;
 
 LEXICON  PSS-PRSPRC_Davu
 +Pss+PrsPrc:%>davu K ;
-+Pss+PrsPrc:%>dava NMN_KOIRU/PÄIVY        ;
+	+Pss+PrsPrc:%>dava D_KOIRU ;
 LEXICON  PSS-PRSPRC_Dävy
 +Pss+PrsPrc:%>dävy K ;
-+Pss+PrsPrc:%>dävä NMN_KOIRU/PÄIVY        ;
+	+Pss+PrsPrc:%>dävä D_KOIRU ;
 
 LEXICON  PSS-PRSPRC_tAvU
 +Pss+PrsPrc:%>t%{aä%}v%{uy%} K ;
-+Pss+PrsPrc:%>t%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY        ;
+	+Pss+PrsPrc:%>t%{aä%}v%{aäuyiØ%}%^NoGrad D_KOIRU ;
 LEXICON  PSS-PRSPRC_ttAvU
 +Pss+PrsPrc:%^WGStem%>t%{t0%}%{aä%}v%{uy%} K     ;
-+Pss+PrsPrc:%^WGStem%>t%{t0%}%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY  ;
+	+Pss+PrsPrc:%^WGStem%>t%{t0%}%{aä%}v%{aäuyiØ%}%^NoGrad D_KOIRU ;
 LEXICON  PSS-PRSPRC_EttAvU
 +Pss+PrsPrc:%^WGStem%^E1%>t%{t0%}%{aä%}v%{uy%} K	;
-+Pss+PrsPrc:%^WGStem%^E1%>t%{t0%}%{aä%}v%{aäuyiØ%}%^NoGrad NMN_KOIRU/PÄIVY	;
+	+Pss+PrsPrc:%^WGStem%^E1%>t%{t0%}%{aä%}v%{aäuyiØ%}%^NoGrad D_KOIRU ;
 LEXICON ACT-PRFPRC_nUH
 +Act+PrfPrc:%>%{lnrs%}%{uy%}h K ;
 +Act+PrfPrc+Err/Orth:%>%{lnrs%}%{uy%}t K ;
-+Act+PrfPrc:%>%{lnrs%}%{uy%} NMN_TULLUH ;
+	+Act+PrfPrc:%>%{lnrs%}%{uy%} D_TULLUH ;
 +Act: INDPRTCONNEG_nUh ;
 +Act: CONDPRT_nUs ;
 +Act: POT_N ;
@@ -2042,16 +2042,16 @@ LEXICON ACT-PRFPRC_nUH
 LEXICON ACT-PRFPRC_nnuH
 +Act+PrfPrc:%^WGStem%>nnuh K ;
 +Act+PrfPrc+Err/Orth:%^WGStem%>nnuh K ;
-+Act+PrfPrc:%^WGStem%>nnu NMN_TULLUH ;
+	+Act+PrfPrc:%^WGStem%>nnu D_TULLUH ;
 
 LEXICON ACT-PRFPRC_nnyH
 +Act+PrfPrc:%^WGStem%>n%{lnrs%}yh K ;
 +Act+PrfPrc+Err/Orth:%^WGStem%>n%{lnrs%}yh K ;
-+Act+PrfPrc:%^WGStem%>n%{lnrs%}%{uy%} NMN_TULLUH ;
+	+Act+PrfPrc:%^WGStem%>n%{lnrs%}%{uy%} D_TULLUH ;
 
 LEXICON  PSS-PRFPRC_DU
 +Pss+PrfPrc:%>d%{uy%} K ;
-+Pss+PrfPrc:%>d%{uy%} NMN_LUGU/IDY ;
+	+Pss+PrfPrc:%>d%{uy%} D_IDY ;
 !LEXICON  PSS-PRFPRC_Du
 !+Pss+PrfPrc:%>du K ;
 !+Pss+PrfPrc:%>du A_LUGU ;
@@ -2061,7 +2061,7 @@ LEXICON  PSS-PRFPRC_DU
 
 LEXICON  PSS-PRFPRC_tU
 +Pss+PrfPrc:%>t%{uy%} K ;
-+Pss+PrfPrc:%>t%{uy%} NMN_LUGU/IDY ;
+	+Pss+PrfPrc:%>t%{uy%} D_IDY ;
 LEXICON  PSS-PRFPRC_EttU
 !! Weak grade, as in the text: otettu 301, annettu 330, pietty 262, opittu 37, luajittu 973 (strong forms 0-2).
 +Pss+PrfPrc:%^WGStem%^E1%>t%{t0%}%{uy%} K ;
@@ -2096,7 +2096,7 @@ LEXICON INF-RC_tAkseh
 +Inf+Rfl:%>t%{aä%}kseh K ;
 
 LEXICON M-INF
-+Der+Der/mine+N:%>mi NMN_NAINE/KIELINE ;
+	+Der+Der/mine+N:%>mi D_NAINE ;
 +Der+Der/mA+V+Inf+Abe:%>m%{aä%}%>t%{t0%}%{aä%}h K ;
 +Der+Der/mA+V+Inf+Abe+Err/Orth:%>m%{aä%}%>t%{t0%}%{aä%} K ;
 +Der+Der/mA+V+Inf+Abe:%>m%{aä%}%>t%{aä%} K ;
@@ -2106,7 +2106,7 @@ LEXICON M-INF
 +Der+Der/mA+V+Inf+Ine:%>m%{aä%}s K ;
 +Der+Der/mA+V+Inf+Par:%>m%{aäuyiØ%}%{aä%} K ;
 LEXICON M-INF_BACK
-+Der+Der/mine+N:%>mi NMN_NAINE/KIELINE ;
+	+Der+Der/mine+N:%>mi D_NAINE ;
 +Der+Der/mA+V+Inf+Abe:%>ma%>t%{t0%}ah K ;
 +Der+Der/mA+V+Inf+Abe+Err/Orth:%>ma%>t%{t0%}a K ;
 +Der+Der/mA+V+Inf+Abe:%>ma%>ta K ;
@@ -2116,7 +2116,7 @@ LEXICON M-INF_BACK
 +Der+Der/mA+V+Inf+Ine:%>mas K ;
 +Der+Der/mA+V+Inf+Par:%>mua K ;
 LEXICON M-INF_FRONT
-+Der+Der/mine+N:%>mi NMN_NAINE/KIELINE ;
+	+Der+Der/mine+N:%>mi D_NAINE ;
 +Der+Der/mA+V+Inf+Abe:%>mä%>t%{t0%}äh K ;
 +Der+Der/mA+V+Inf+Abe+Err/Orth:%>mä%>t%{t0%}ä K ;
 +Der+Der/mA+V+Inf+Abe:%>mä%>tä K ;

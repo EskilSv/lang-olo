@@ -389,7 +389,7 @@ LEXICON PRON-INTERR_KEN-01
 +Pl+Nom:t K ;
 
 LEXICON PRON-INTERR_KARJALAINE
-+Interr:%{H%} NMN_KARJALAINE/LIYGILÄINE ;
+	+Interr:%{H%} D_LIYGILÄINE ;
 
 !! ### REFLEXIVE PRONOUNS
 LEXICON PRON-REFL_ !!≈ **@CODE@** iče:ičče
@@ -417,30 +417,30 @@ LEXICON PRON-REFL_ !!≈ **@CODE@** iče:ičče
 
 !! ### RELATIVE PRONOUNS
 LEXICON PRON-REL_KUDAI !!≈ @CODE@ kudai:kuda
-+Rel:%{H%} NMN_KUDAI ;
-+Rel:%{H%} NMN_PIIRAI/VERÄI ; !2015-05-21
+	+Rel:%{H%} D_KUDAI ;
+	+Rel:%{H%} D_VERÄI ; !2015-05-21
 
 LEXICON PRON-REFL_IS-SG-PAR
 +Refl+Sg+Par: K ;
 +Refl+Sg+Par+PxSg3:däh K ;
 
 LEXICON PRON_ARMAS !!≈ @CODE@ armas:arma
-:%{H%} NMN_ARMAS/EVAES        ;
+	:%{H%} D_EVAES ;
 
 LEXICON PRON_OZA !!≈ @CODE@ oza:oza
-:%{H%} NMN_OZA/SÄYNÄ        ;
+	:%{H%} D_OZA ;
 
 LEXICON PRON-QNT_KIELI !!≈ @CODE@ kieli:kiel
-+Qnt:%{H%} NMN_SUARI/KIELI ;
+	+Qnt:%{H%} D_SUARI-BASE ;
 
 LEXICON PRON_KARJALAINE
-:%{H%} NMN_KARJALAINE/LIYGILÄINE ;
+	:%{H%} D_LIYGILÄINE ;
 
 LEXICON PRON_KIELINE
-:%{H%} NMN_NAINE/KIELINE ;
+	:%{H%} D_NAINE ;
 
 LEXICON PRON_TOINE !!≈ @CODE@ toine:to
-:%{H%} NMN_TOINE ;
+	:%{H%} D_TOINE-BASE ;
 
 LEXICON PRON_KAI !!≈ @CODE@ requires developing
 :%{H%} PRON_KAI_01 ;
@@ -460,7 +460,7 @@ LEXICON PRON_KAI_01
 +Sg+Abl:kelpäi K ;
 
 LEXICON PRON_ENÄMBI !!≈ @CODE@ enämbi:enämb
-:%{H%} NMN_PAREMBI/ENÄMBI ;
+	:%{H%} D_ENÄMBI ;
 
 
 ! vim: set ft=xfst-lexc:

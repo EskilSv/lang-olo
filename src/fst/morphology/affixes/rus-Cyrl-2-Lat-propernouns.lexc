@@ -50,7 +50,7 @@ LEXICON PropNameMaleDer-Ovich
 !!!!!!!!!!!!!!!!!!!!!!!!!!!
 !! Abdʼejev:Abdʼejev
 LEXICON Deriv-RUS-V_SURMAL
-+Sem/Sur-Mal: NMN_ABRAMOV ;
+	+Sem/Sur-Mal: D_ABRAMOV ;
 :a PROP_KUDO_SURFEM ;
 
 !! Bagrij:Bagr
@@ -80,14 +80,14 @@ LEXICON PROP_KAL_SURMAL
 
 LEXICON PROP_KUDO_SURFEM
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Sur-Fem: NMN_KALA ;
+	+Sem/Sur-Fem: D_KALA ;
 
 LEXICON PROP_OSTAI_FEM
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Fem:%>%{ijPRC%} NMN_OSTAI ;
+	+Sem/Fem:%>%{ijPRC%} D_OSTAI ;
 LEXICON PROP_OSTAI_MAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Mal:%>%{ijPRC%} NMN_OSTAI ;
+	+Sem/Mal:%>%{ijPRC%} D_OSTAI ;
 
 LEXICON CYRL-CONS_SUR
  PROP_KAL_SUR ;
@@ -106,21 +106,21 @@ LEXICON CYRL-SIBILANT_SUR
 
 LEXICON PROP_OŠ_SUR
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Sur: NMN_ABRAMOV ;
+	+Sem/Sur: D_ABRAMOV ;
 
 LEXICON CYRL-A_SUR
  PROP_KUDO_SUR ;
 
 LEXICON PROP_KUDO_SUR
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Sur: NMN_KALA ;
+	+Sem/Sur: D_KALA ;
 
 LEXICON PROP_PAGIZII_MAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Mal: NMN_PAGIZII ;
+	+Sem/Mal: D_PAGIZII ;
 
 !LEXICON PROP_PAGIZII_SURMAL
-!+Sem/Sur-Mal: NMN_PAGIZII ;
+!+Sem/Sur-Mal: D_PAGIZII ;
 
 
 
@@ -128,125 +128,125 @@ LEXICON PROP_PAGIZII_MAL
 !! PLACE NAMES FROM TEMPLATES !!
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 !LEXICON PROP-PLC_KAL
-!+Sem/Plc: NMN_ABRAMOV ;
+!+Sem/Plc: D_ABRAMOV ;
 
 !LEXICON PROP-PLC_KIT
-!+Sem/Plc: NMN_ABRAMOV ;
+!+Sem/Plc: D_ABRAMOV ;
 
 !LEXICON PROP-PLC_OŠ
-!+Sem/Plc: NMN_ABRAMOV ;
+!+Sem/Plc: D_ABRAMOV ;
 
 !LEXICON PROP-PLC_KUDO
-!+Sem/Plc: NMN_KALA ;
+!+Sem/Plc: D_KALA ;
 
 !!!!!!!!!!!!!!!!!!!!!!!
 !! Erzya settlements !!
 !!!!!!!!!!!!!!!!!!!!!!!
 !LEXICON PROP-SETTLEMENT_KAL
-!+Sem/Plc: NMN_ABRAMOV ;
+!+Sem/Plc: D_ABRAMOV ;
 
 !LEXICON PROP-SETTLEMENT_KIT
-!+Sem/Plc: NMN_ABRAMOV ;
+!+Sem/Plc: D_ABRAMOV ;
 
 !LEXICON PROP-SETTLEMENT_OŠ
-!+Sem/Plc: NMN_ABRAMOV ;
+!+Sem/Plc: D_ABRAMOV ;
 
 !LEXICON PROP-SETTLEMENT_PANGO
-!+Sem/Plc: NMN_RUNO/HÖRÖ ;
+!+Sem/Plc: D_RUNO ;
 
 !LEXICON PROP-SETTLEMENT_KUDO
-!+Sem/Plc: NMN_KALA ;
+!+Sem/Plc: D_KALA ;
 
 !!!!!!!!!!!!!!!!
 !! Divinities !!
 !!!!!!!!!!!!!!!!
 !LEXICON PROP_KAL_DIVINITY
-!+Sem/Divinity: NMN_ABRAMOV ;
+!+Sem/Divinity: D_ABRAMOV ;
 
 !LEXICON PROP_OŠ_DIVINITY
-!+Sem/Divinity: NMN_ABRAMOV ;
+!+Sem/Divinity: D_ABRAMOV ;
 
 !LEXICON PROP_PANGO_DIVINITY
-!+Sem/Divinity: NMN_RUNO/HÖRÖ ;
+!+Sem/Divinity: D_RUNO ;
 
 !LEXICON PROP_KUDO_DIVINITY
-!+Sem/Divinity: NMN_KALA ;
+!+Sem/Divinity: D_KALA ;
 
 !!!!!!!!!!!!!!!!!!!!
 !! Constellations !!
 !!!!!!!!!!!!!!!!!!!!
 !LEXICON PROP_KAL_CONSTELLATION
-!+Sem/Constellation: NMN_ABRAMOV ;
+!+Sem/Constellation: D_ABRAMOV ;
 
 !LEXICON PROP_OŠ_CONSTELLATION
-!+Sem/Constellation: NMN_ABRAMOV  ;
+!+Sem/Constellation: D_ABRAMOV  ;
 
 !LEXICON PROP_OŠ-PL_CONSTELLATION
-!+Sem/Constellation+Pl: NMN_ABRAMOV-PL ;
+!+Sem/Constellation+Pl: D_ABRAMOV-PL ;
 
 !LEXICON PROP_PANGO_CONSTELLATION
-!+Sem/Constellation: NMN_RUNO/HÖRÖ ;
+!+Sem/Constellation: D_RUNO ;
 
 !LEXICON PROP_KUDO_CONSTELLATION
-!+Sem/Constellation: NMN_KALA ;
+!+Sem/Constellation: D_KALA ;
 
 !LEXICON PROP_KUDO-PL_CONSTELLATION
-!+Sem/Constellation+Pl: NMN_KALA-PL ; 
+!+Sem/Constellation+Pl: D_KALA-PL ; 
 
 !LEXICON PROP_TJeŠTJe_CONSTELLATION
-!+Sem/Constellation: NMN_RUNO/HÖRÖ ;
+!+Sem/Constellation: D_RUNO ;
 
 
 !!!!!!!!!!!!!!!!
 !! TEXT NAMES !!
 !!!!!!!!!!!!!!!!
 !LEXICON PROP_KAL_TXT
-!+Sem/Txt: NMN_ABRAMOV ;
+!+Sem/Txt: D_ABRAMOV ;
 
 !LEXICON PROP_OŠ_TXT
-!+Sem/Txt: NMN_ABRAMOV  ;
+!+Sem/Txt: D_ABRAMOV  ;
 
 !LEXICON PROP_KUDO_TXT
-!+Sem/Txt: NMN_KALA ;
+!+Sem/Txt: D_KALA ;
 
 !!!!!!!!!!!!!!
 !! HOLIDAYS !!
 !!!!!!!!!!!!!!
 !LEXICON PROP_KAL_HOLIDAY
-!+Sem/Event: NMN_ABRAMOV ;
+!+Sem/Event: D_ABRAMOV ;
 
 !LEXICON PROP_OŠ_HOLIDAY
-!+Sem/Event: NMN_ABRAMOV  ;
+!+Sem/Event: D_ABRAMOV  ;
 
 !LEXICON PROP_KUDO_HOLIDAY
-!+Sem/Event: NMN_KALA ;
+!+Sem/Event: D_KALA ;
 
 
 !!!!!!!!!!!!!!!!!
 !! RIVER NAMES !!
 !!!!!!!!!!!!!!!!!
 !LEXICON PROP_KAL_RIVERS
-!+Rvr: NMN_ABRAMOV ;
+!+Rvr: D_ABRAMOV ;
 
 !LEXICON PROP_OŠ_RIVERS
-!+Rvr: NMN_ABRAMOV  ;
+!+Rvr: D_ABRAMOV  ;
 
 !LEXICON PROP_KUDO_RIVERS
-!+Rvr: NMN_KALA ;
+!+Rvr: D_KALA ;
 
 
 !!
 !LEXICON PROP_KAL
-!+Prop: NMN_ABRAMOV ;
+!+Prop: D_ABRAMOV ;
 
 !LEXICON PROP_LAK
-!+Prop: NMN_ABRAMOV ;
+!+Prop: D_ABRAMOV ;
 
 !LEXICON PROP_KIT
-!+Prop: NMN_ABRAMOV ;
+!+Prop: D_ABRAMOV ;
 
 !LEXICON PROP_OŠ
-!+Prop: NMN_ABRAMOV ;
+!+Prop: D_ABRAMOV ;
 
 !LEXICON PROP_TJeŠTJe
 ! N_RUNO ;
@@ -255,47 +255,47 @@ LEXICON PROP_PAGIZII_MAL
 ! N_RUNO ;
 
 !LEXICON PROP_PANGO
-!+Prop: NMN_RUNO/HÖRÖ ;
+!+Prop: D_RUNO ;
 
 !LEXICON PROP_KUDO
-!+Prop: NMN_KALA ;
+!+Prop: D_KALA ;
 
 
 
 LEXICON PROP_ABRAMOV_MAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Mal: NMN_ABRAMOV ;
+	+Sem/Mal: D_ABRAMOV ;
 LEXICON PROP_ABRAMOV_FEM
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Fem: NMN_ABRAMOV ;
+	+Sem/Fem: D_ABRAMOV ;
 
 LEXICON PROP_KUDO_MAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Mal: NMN_KALA ;
+	+Sem/Mal: D_KALA ;
 
 !LEXICON PROP_KAL_FEM
-!+Sem/Fem: NMN_ABRAMOV ;
+!+Sem/Fem: D_ABRAMOV ;
 
 !LEXICON PROP_LAK_FEM
-!+Sem/Fem: NMN_ABRAMOV ;
+!+Sem/Fem: D_ABRAMOV ;
 
 LEXICON PROP_KUDO_FEM
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Fem: NMN_KALA ;
+	+Sem/Fem: D_KALA ;
 
 
 LEXICON PROP_OŠ_PATRMAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Patr-Mal: NMN_ABRAMOV ;
+	+Sem/Patr-Mal: D_ABRAMOV ;
 
 LEXICON PROP_KUDO_PATRFEM
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-+Sem/Patr-Fem: NMN_KALA ;
+	+Sem/Patr-Fem: D_KALA ;
 
 !! DECLENSION LIMITATIONS
 
 !LEXICON PROP_KUDO-PL
-!+Pl: NMN_KALA-PL ;
+!+Pl: D_KALA-PL ;
 
 !LEXICON PROP_KUDO_SUB
 !+Err/Orth: PROP_KUDO ;
