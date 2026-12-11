@@ -3,6 +3,78 @@
 !! The LIVVI KARELIAN language proper nouns inflect in the same cases as regular
 !! nouns, but sometimes with a colon (':') as separator.
 
+
+!! ## Proper-noun wrappers: one per declension (meaning tags are on the entry line)
+
+LEXICON PROP_ABRAMOV
+	:%{H%} D_ABRAMOV ;
+
+LEXICON PROP_AKKU-BASE
+	:%{H%} D_AKKU-BASE ;
+
+LEXICON PROP_HANGI
+	:%{H%} D_HANGI ;
+
+LEXICON PROP_HÄKKI
+	:%{H%} D_HÄKKI ;
+
+LEXICON PROP_ILVES
+	:%{H%} D_ILVES ;
+
+LEXICON PROP_KALA
+	:%{H%} D_KALA ;
+
+LEXICON PROP_KARJAL
+	:%{H%} D_KARJAL ;
+
+LEXICON PROP_KNIIGU
+	:%{H%} D_KNIIGU ;
+
+LEXICON PROP_KNIIGU-PL
+	:%{H%} D_KNIIGU-PL ;
+
+LEXICON PROP_KOIRU
+	:%{H%} D_KOIRU ;
+
+LEXICON PROP_KOIVU
+	:%{H%} D_KOIVU ;
+
+LEXICON PROP_KONDII
+	:%{H%} D_KONDII ;
+
+LEXICON PROP_KYNDÖ
+	:%{H%} D_KYNDÖ ;
+
+LEXICON PROP_OSTAI
+	:%{H%} D_OSTAI ;
+
+LEXICON PROP_OZA
+	:%{H%} D_OZA ;
+
+LEXICON PROP_PAGIZII
+	:%{H%} D_PAGIZII ;
+
+LEXICON PROP_REBOI
+	:%{H%} D_REBOI ;
+
+LEXICON PROP_RUNO
+	:%{H%} D_RUNO ;
+
+LEXICON PROP_SUARI-BASE
+	:%{H%} D_SUARI-BASE ;
+
+LEXICON PROP_TAIGIN-BASE
+	:%{H%} D_TAIGIN-BASE ;
+
+LEXICON PROP_TOVESTEH
+	:%{H%} D_TOVESTEH ;
+
+LEXICON PROP_TVER
+	:%{H%} D_TVER ;
+
+LEXICON PROP_VIDEL
+	:%{H%} D_VIDEL ;
+
 LEXICON PROP_ !!≈ @CODE@ 
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
 +TYÄ: N_ ;
@@ -12,237 +84,27 @@ LEXICON PROP_ !!≈ @CODE@
 !:%{H%} D_PII ;
 LEXICON PROP_OZA_FEM !!≈ @CODE@
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Fem:%{H%} D_OZA ;
+	+Sem/Fem: PROP_OZA ;
 +Sem/Fem: HUMAN-PROP-DERIVATION ;
-
-LEXICON PROP-PLC_OZA !!≈ @CODE@
-	+Sem/Plc:%{H%} D_OZA ;
-
-
-
-LEXICON PROP-PLC_KALA !!≈ @CODE@ 
-	+Sem/Plc:%{H%} D_KALA ;
-
-
-
-!LEXICON PROP_KALA_SURMAL !!≈ @CODE@ 
-!+Sem/Sur+Sem/Mal:%{H%} D_KALA ;
-
-
-LEXICON PROP-PLC_PAPPI !!≈ @CODE@ 
-	+Sem/Plc:%{H%} D_HÄKKI ;
-
-LEXICON PROP_NIMI !!≈ @CODE@ nimi:nim
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-!! Gradation NA
-!! Front vowel
-!! Stem	 vowel i/e
-!! Plural stem in i
-	:%{H%} D_HANGI ;
-
-!LEXICON PROP-PLC_NIMI !!≈ @CODE@ nimi:nim
-!+Sem/Plc:%{H%} D_HANGI ;
-
-LEXICON PROP_SUARI !!≈ @CODE@ suari:suar
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-!! Gradation NA
-!! Vowel Harmony Back
-!! Stem Vowel i/0/e
-!! Plural stem in i
-	:%{H%} D_SUARI-BASE ;
-
-!LEXICON PROP-PLC_SUARI !!≈ @CODE@ suari:suar
-!+Sem/Plc:%{H%} D_SUARI-BASE ;
-
-!LEXICON PROP_UKSI !!≈ @CODE@ uksi:uks
-!!! Gradation NA 
-!!! Vowel Harmony Back
-!!! Stem Vowel i/0/e
-!!! Plural stem in i
-! PROP_UKSI-SG ;
-! PROP_UKSI-PL ;
-
-!LEXICON PROP_UKSI-SG !!≈ @CODE@
-!:%{H%} NMN_UKSI-SG ;
-!LEXICON PROP_UKSI-PL !!≈ @CODE@
-!:%{H%} NMN_UKSI-PL ;
-
-LEXICON PROP_REBOI !!≈ @CODE@ reboi:reboi
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-!! Gradation NA
-!! Vowel Harmony Back
-!! Stem Vowel oi/o
-!! Plural stem in oloi
-	:%{H%} D_REBOI ;
-
-!LEXICON PROP_REBOI_MAL !!≈ @CODE@ reboi:reboi
-!+Sem/Mal:%{H%} D_REBOI ;
-!+Sem/Mal: HUMAN-PROP-DERIVATION ;
-
-!LEXICON PROP_JÄNÖI !!≈ @CODE@ jänöi:jänöi
-!!! Gradation NA
-!!! Vowel Harmony Back
-!!! Stem Vowel oi/o
-!!! Plural stem in oloi
-!:%{H%} D_REBOI ;
-
-!LEXICON PROP_JÄNÖI_MAL !!≈ @CODE@ jänöi:jänöi
-!+Sem/Mal:%{H%} D_REBOI ;
-!+Sem/Mal: HUMAN-PROP-DERIVATION ;
-
-LEXICON PROP-PLC_KOIRU !!≈ @CODE@ koiru:koira
-	+Sem/Plc:%{H%} D_KOIRU ;
-
-
-LEXICON PROP-PLC_KNIIGU !!≈ @CODE@ kniigu:kniiga
-!! Gradation No (looks like it should have gradation)
-!! Vowel Harmony Back
-!! Stem Vowel u/a
-!! Plural stem in oi
-	+Sem/Plc:%{H%} D_KNIIGU ;
-
-LEXICON PROP-PLC_MUARJU-PL
-	+Sem/Plc:%{H%} D_KNIIGU-PL ;
-
-!LEXICON PROP_PIÄSTÄNDY !!≈ @CODE@ piäständy:piäständä
-!!! Gradation NA
-!!! Vowel Harmony Back
-!!! Stem Vowel u:a
-!!! Plural stem in o
-! PROP_PIÄSTÄNDY-SG ;
-! PROP_PIÄSTÄNDY-PL ;
-
-!LEXICON PROP_PIÄSTÄNDY-SG
-!:%{H%} NMN_MUARJU/PIÄSTÄNDY-SG ;
-!LEXICON PROP_PIÄSTÄNDY-PL
-!:%{H%} NMN_MUARJU/PIÄSTÄNDY-PL ;
-
-!LEXICON PROP-PLC_PIÄSTÄNDY !!≈ @CODE@ piäständy:piäständä
-!+Sem/Plc:%{H%} NMN_MUARJU/PIÄSTÄNDY ;
-!LEXICON PROP-PLC_PIÄSTÄNDY-PL
-!+Sem/Plc:%{H%} NMN_MUARJU/PIÄSTÄNDY-PL ;
-
-LEXICON PROP-MAL_AKKU
-	+Sem/Mal:%{H%} D_AKKU-BASE ;
-LEXICON PROP-PLC_AKKU
-	+Sem/Plc:%{H%} D_AKKU-BASE ;
-
-LEXICON PROP_HERY
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	:%{H%} D_KOIVU ;
-
-
-LEXICON PROP-PLC_KOIVU
-	+Sem/Plc:%{H%} D_KOIVU ;
-
-LEXICON PROP_RUNO !!≈ @CODE@ runo:runo
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-!! Back	vowel
-!! Gradation NA
-!! Stem vowel o
-!! Plural stem in loi
-	:%{H%} D_RUNO ;
-!LEXICON PROP-PLC_RUNO !!≈ @CODE@ runo:runo
-!+Sem/Plc:%{H%} D_RUNO ;
-
-LEXICON PROP-PLC_RUADO !!≈ @CODE@ ruado:ruado
-	+Sem/Plc:%{H%} D_KYNDÖ ;
-
-LEXICON PROP_KYNDÖ !!≈ @CODE@ kyndö:kyndö
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-!! Front vowel
-!! Gradation Yes
-!! Stem vowel o
-!! Plural stem in loi
-	:%{H%} D_KYNDÖ ;
-
-!LEXICON PROP-PLC_KYNDÖ !!≈ @CODE@ kyndö:kyndö
-!+Sem/Plc:%{H%} D_KYNDÖ ;
-
-LEXICON PROP_KARJAL !!≈ @CODE@ karjal:karjal
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-!! Back vowel
-!! Gradation NA
-!! Singular stem vowel 0/a
-!! Plural stem vowel o
-	:%{H%} D_KARJAL ;
-
-!LEXICON PROP-PLC_KARJAL !!≈ @CODE@ karjal:karjal
-!+Sem/Plc:%{H%} D_KARJAL ;
-
-LEXICON PROP-MAL_KARJAL !!≈ @CODE@ 
-	+Sem/Mal:%{H%} D_KARJAL ;
-
-LEXICON PROP-PLC_TVER !!≈ **@CODE@** Tver:Tver
-	+Sem/Plc:%{H%} D_TVER ;
-
-LEXICON PROP_TAIGIN
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	:%{H%} D_TAIGIN-BASE ;
-!LEXICON PROP-MAL_TAIGIN
-!+Sem/Mal:   D_TAIGIN-BASE  ;
-
-LEXICON PROP-PLC_TAIGIN !!≈ **@CODE@**
-	+Sem/Plc:%{H%} D_TAIGIN-BASE ;
-
-!LEXICON PROP-PLC_TOVESTEH !!≈ __@CODE@__ tovesteh:tovesteh
-!+Sem/Plc:%{H%} D_TOVESTEH ;
-!LEXICON PROP_TOVESTEH !!≈ __@CODE@__ tovesteh:tovesteh
-!:%{H%} D_TOVESTEH ;
-
-!LEXICON PROP-PLC_PEREH !!≈ __@CODE@__ pereh:pereh
-!+Sem/Plc:%{H%} D_TOVESTEH ;
-LEXICON PROP_PEREH !!≈ **@CODE@** pereh:pereh
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	:%{H%} D_TOVESTEH ;
-
-!LEXICON	 PROP-PLC_VIDEL !!≈ __@CODE@__ videl:videl
-!+Sem/Plc:%{H%} D_VIDEL ;
-
-LEXICON PROP_VIDEL !!≈ **@CODE@** videl:videl
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	:%{H%} D_VIDEL ;
 
 LEXICON PROP_RUS-IN_SUR
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-:a PROP_KALA_SURFEM     ;
-	+Sem/Sur+Sem/Mal:%{H%} D_TAIGIN-BASE ;
+	+Sem/Sur+Sem/Fem:a PROP_KALA ;
+	+Sem/Sur+Sem/Mal: PROP_TAIGIN-BASE ;
 
 LEXICON PROP_RUS-VIČ_PATR !! * @CODE@ Pavlovič:Pavlov
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-:na PROP_KALA_PATRFEM	;
-	+Patr+Sem/Mal:%{H%}ič D_TAIGIN-BASE ;
+	+Patr+Sem/Fem:na PROP_KALA ;
+	+Patr+Sem/Mal:ič PROP_TAIGIN-BASE ;
  PROP_RUS-V_SUR ; 
 
 LEXICON PROP_RUS-V_SUR
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-:a PROP_KALA_SURFEM	;
-	+Sem/Sur+Sem/Mal:%{H%} D_ABRAMOV ;
+	+Sem/Sur+Sem/Fem:a PROP_KALA ;
+	+Sem/Sur+Sem/Mal: PROP_ABRAMOV ;
 
-LEXICON PROP-PLC_ALUS !!≈ @CODE@ Alus:Aluks
-	+Sem/Plc:%{H%} D_ILVES ;
-
-LEXICON PROP_ALUS !!≈ @CODE@ Alus:Aluks
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	:%{H%} D_ILVES ;
-
-LEXICON PROP-PLC_KONDII
-	+Sem/Plc:%{H%} D_KONDII ;
-LEXICON PROP_KONDII !!≈ @CODE@ kondii:kondi
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	:%{H%} D_KONDII ;
-
-!LEXICON PROP-PLC_STIPENDII
-!+Sem/Plc:%{H%} D_KONDII ;
 LEXICON HUMAN-PROP-DERIVATION
 %-nimelline:%-#nimelli A_KIELINE ;
 
 ! vim: set ft=xfst-lexc:
 
-LEXICON PROP_KALA_PATRFEM !!≈ @CODE@ 
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Patr+Sem/Fem:%{H%} D_KALA ;
-
-LEXICON PROP_KALA_SURFEM !!≈ @CODE@ 
-! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
-	+Sem/Sur+Sem/Fem:%{H%} D_KALA ;
