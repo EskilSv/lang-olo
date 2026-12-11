@@ -71,9 +71,6 @@ LEXICON Deriv-RUS-HIJ_SURMAL
 :šʼ PROP_KAL_SURMAL ;
 	+Sem/Sur-Fem:aja PROP_PADA ;
 
-LEXICON Deriv-RUS-AN_SURMAL
- Deriv-RUS-V_SURMAL ;
-
 LEXICON PROP_KAL_SURMAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
 +Sem/Sur-Mal: # ;
@@ -85,17 +82,11 @@ LEXICON PROP_OSTAI_MAL
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
 	+Sem/Mal:%>%{ijPRC%} PROP_OSTAI ;
 
-LEXICON CYRL-CONS_SUR
- PROP_KAL_SUR ;
-
 LEXICON PROP_KAL_SUR
 ! JUNK 2026-12-11: copy of a noun declension for names; names go to the noun classes through a proper-noun wrapper (plan step 5)
 +Sem/Sur: # ;
 
 
-
-LEXICON CYRL-K_SUR
- CYRL-CONS_SUR ;
 
 LEXICON CYRL-SIBILANT_SUR
  +Sem/Sur: PROP_ABRAMOV ;

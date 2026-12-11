@@ -113,7 +113,7 @@ LEXICON VR_TIEDIÄ_01
 :edä     VR_01-Harm-Neutr-LONGSTEM-USUALLY-STRONG_ ;
 :ijä     VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK ;  
 :ij     VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK-VOWEL-LOSS ;  
-:ed     VR_01-BACK-LONGSTEM-USUALLY-STRONG-VOWEL-LOSS ;  
+:ed     VR_INDPRTSG3 ;  
 :edä     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-STRONG_ ;
 :ijä     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-WEAK_ ;
 :edä INF-RC_Akseh ;
@@ -125,10 +125,6 @@ LEXICON  V_PIDIÄ !!≈ * **@CODE@** pidiä:pidä
 
 !! -ua/iä polysyllabic stem
 
-LEXICON V_ALENDUA !!≈ * **@CODE@** alendua:alenda
-!! Harmony: Back
-! = V1_A_LONG without gradation (alendan, alendannus; VepKar) (2026-12-09)
-:%{H%} V1_A_LONG ;
 
 LEXICON V_LIIKUTTUA !!≈ * **@CODE@** liikuttua:liikutta
 !! Harmony: Back
@@ -461,9 +457,9 @@ LEXICON VR_EČČIE !!≈ * **@CODE@** kiäriekseh:kiäri
 LEXICON VR_PIDIÄ !!≈ * **@CODE@** pidiäkseh:pidä
 :%{H%} VR_PIDIÄ_01 ;
 LEXICON VR_PIDIÄ_01 !!≈ * **@CODE@** pidiäkseh:pidä
-:     VR_01-FRONT-LONGSTEM-USUALLY-STRONG_ ;
+:     VR_CONDPRS_IZ_FRONT ;
 :%^WGStem     VR_01-FRONT-LONGSTEM-USUALLY-WEAK_ ;  
-:%^RmVow     VR_01-BACK-LONGSTEM-USUALLY-STRONG-VOWEL-LOSS ;  
+:%^RmVow     VR_INDPRTSG3 ;  
 :     VR_01-FRONT-SHORTSTEM-USUALLY-STRONG_ ;
 :%^WGStem     VR_01-FRONT-SHORTSTEM-USUALLY-WEAK_ ;
 +Inf+Rfl:%^A2UÄ2I%>%{aä%}kseh K ;
@@ -476,7 +472,7 @@ LEXICON VR_OTTUA/HEITTIÄ_01 !!≈ * **@CODE@** ottuakseh:otta
 :     VR_01-Harm-Neutr-LONGSTEM-USUALLY-STRONG_ ;
 :%^WGStem     VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK ;  
 :%^WGStem%^RmVow     VR_01-Harm-Neutr-LONGSTEM-USUALLY-WEAK-VOWEL-LOSS ;  
-:%^RmVow     VR_01-BACK-LONGSTEM-USUALLY-STRONG-VOWEL-LOSS ;  
+:%^RmVow     VR_INDPRTSG3 ;  
 :     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-STRONG_ ;
 :%^WGStem     VR_01-Harm-Neutr-SHORTSTEM-USUALLY-WEAK_ ;
 INF-RC_Akseh ;
@@ -1218,21 +1214,6 @@ LEXICON VR_01-Harm-Neutr-SHORTSTEM-USUALLY-WEAK_
 
 
 
-LEXICON VR_01-BACK-LONGSTEM-USUALLY-STRONG-VOWEL-LOSS
- VR_INDPRTSG3 ;
-
-
-
-!! HOW WILL THESE WORK
-! ACT-PRSPRC_PEZII ;
-! PSS-PRSPRC_EttAvU ;
-! ACT-PRFPRC_nUH ;
-! PSS-PRFPRC_EttU ;
-! M-INF        ;
-!+Inf:%>%{aäDiph%} K ;
-
-
-!3!3!
 LEXICON VR_01-FRONT-LONGSTEM-USUALLY-WEAK_
  VR_INDPRSSG1_FRONT ;	! ammummos
  VR_INDPRSSG2_FRONT ;	! ammuttos
@@ -1246,9 +1227,6 @@ LEXICON VR_01-FRONT-LONGSTEM-USUALLY-WEAK_
  VR_INDPRTPL1_FRONT ;
  VR_INDPRTPL2_FRONT ;
  VR_INDPRSCONNEG ;
-
-LEXICON VR_01-FRONT-LONGSTEM-USUALLY-STRONG_
- VR_CONDPRS_IZ_FRONT ;
 
 LEXICON VR_01-FRONT-SHORTSTEM-USUALLY-STRONG_
  VR_INDPRTCONNEG_nUhes ;
@@ -2008,7 +1986,7 @@ LEXICON  ACT-PRSPRC_KANDAI
 !! harmony already set by the verb: inflects as N_KANDAI / N_KERIÄJY / N_AVUAJU. (Replaces ACT-PRSPRC_AVUAJU and
 !! ACT-PRSPRC_KERIÄJY, which set the harmony a second time.)
 	+Act+PrsPrc: D_KANDAI-SG ;
-	+Act+PrsPrc: D_KANDAI-PL-BASE ;
+	+Act+PrsPrc: D_KANDAI-PL ;
 !D_KOIRU 2015-05-13
 
 LEXICON PSS-PRSPRC_DAvU

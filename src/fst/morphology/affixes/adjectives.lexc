@@ -88,7 +88,7 @@ LEXICON A_KUURNIS !!≈ @CODE@ kuurnis:kuurne
 	+Pos:%{H%} D_KUURNIS ;
 
 LEXICON A_PUHTAHUS !!≈ @CODE@ puhtahus:puhtahu
-	+Pos:%{H%} D_PUHTAHUS-SG ;
+	+Pos:%{H%} D_VÄHYS-SG ;
 	+Pos:%{H%} D_PUHTAHUS-PL ;
 !LEXICON A_VÄHYS !!≈ @CODE@ vähys:vähy
 !:%{H%}	D_VÄHYS ;
@@ -97,9 +97,6 @@ LEXICON A_OLUT !!≈ @CODE@ olut:olu
 	+Pos:%{H%} D_OLUT ;
 
 !! ### TWO-SYLLABLE VOWEL-FINAL STEM WITH UNIQUE +Nom+Sg VOWEL
-LEXICON A_MUARJU !!≈ @CODE@ muarju:muarja
-: A_AKKU ; ! as A_AKKU without consonant gradation
-
 LEXICON A_AKKU !!≈ @CODE@ akku:akka
 	+Pos:%{H%} D_AKKU ;
 	:%{H%} CMP_OZA ;
@@ -140,8 +137,8 @@ LEXICON A_KESTÄY !!≈ @CODE@ kestäy:kestä
 
 !! ### THREE-SYLLABLE VOWEL-FINAL STEMS
 LEXICON A_PAREMBI !!≈ @CODE@ parembi:paremb
-	+Pos:%{H%} D_PAREMBI ;
-	+Der/MWN:%{H%}%{H%} D_PAREMBI ;
+	+Pos:%{H%} D_ENÄMBI ;
+	+Der/MWN:%{H%}%{H%} D_ENÄMBI ;
 !+N:%{aä%} Adj-NB-i ; !2012-09-27 unknown -loi vs -i
 
 LEXICON A_HUOLETOI !!≈ @CODE@ huoletoi:huolet
@@ -221,9 +218,6 @@ LEXICON A_VUOZI !!≈ @CODE@ vuozi:vuod
 
 LEXICON A_VEZI !!≈ @CODE@ vezi:ved
 	+Pos:%{H%} D_VEZI ;
-
-LEXICON A_NIMI !!≈ @CODE@ nimi:nim
-: A_JÄLGI ; ! as A_JÄLGI without consonant gradation
 
 LEXICON A_JÄLGI  !!≈ @CODE@ jälgi:jälg
 !! front vowel

@@ -425,13 +425,13 @@ LEXICON PRON-REFL_IS-SG-PAR
 +Refl+Sg+Par+PxSg3:däh K ;
 
 LEXICON PRON_ARMAS !!≈ @CODE@ armas:arma
-	:%{H%} D_EVAES ;
+	:%{H%} D_ARMAS ;
 
 LEXICON PRON_OZA !!≈ @CODE@ oza:oza
 	:%{H%} D_OZA ;
 
 LEXICON PRON-QNT_KIELI !!≈ @CODE@ kieli:kiel
-	+Qnt:%{H%} D_SUARI-BASE ;
+	+Qnt:%{H%} D_SUARI ;
 
 LEXICON PRON_KARJALAINE
 	:%{H%} D_LIYGILÄINE ;
